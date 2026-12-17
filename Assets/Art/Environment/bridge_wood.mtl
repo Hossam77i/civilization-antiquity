@@ -1,0 +1,12 @@
+newmtl woodBark
+Kd 0.8863 0.5137 0.3412
+d 1.0
+
+newmtl wood
+Kd 1.0000 0.5569 0.3843
+d 1.0
+
+newmtl stone
+Kd 0.7216 0.8863 0.9098
+d 1.0
+

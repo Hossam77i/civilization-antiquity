@@ -1,0 +1,65 @@
+Civilization: Antiquity — CC0 Audio Asset Registry & Sources
+All audio assets in Assets/Resources/Audio/ are Creative Commons Zero (CC0 1.0 Universal, Public Domain).
+
+Sources:
+1. Egyptian Meditation Music (v312.ogg)
+   Source: https://opengameart.org/content/egyptian-meditation-music
+   License: CC0
+   Used for: Music/ThemeNormalCivilization.ogg
+
+2. Hidden Temple (hidden_temple-3d_0.mp3)
+   Source: https://opengameart.org/content/hidden-temple
+   License: CC0
+   Used for: Music/ThemeRoyalCourt.ogg
+
+3. Desert Run / Drum Theme (7_drum_theme.mp3)
+   Source: https://opengameart.org/content/2-midi-songs-desert-run-drum-theme
+   License: CC0
+   Used for: Music/ThemeCrisisFamine.ogg
+
+4. Sea and River Wave Sounds (VistulaShort.mp3)
+   Source: https://opengameart.org/content/sea-and-river-wave-sounds
+   License: CC0
+   Used for: Water/NileFlow.ogg
+
+5. Windy Ambient Noise (windy_ambiance.ogg)
+   Source: https://opengameart.org/content/windy-ambient-noise
+   License: CC0
+   Used for: Ambience/DesertWind.ogg
+
+6. Bird Chirping Sounds (birdchirping071414.mp3)
+   Source: https://opengameart.org/content/bird-chirping-sounds
+   License: CC0
+   Used for: Ambience/WetlandWildlife.ogg
+
+7. Crowd Shouting/Speaking Ambience (crowd_shouting.ogg)
+   Source: https://opengameart.org/content/crowd-shoutingspeaking-ambience
+   License: CC0
+   Used for: Settlement/MarketBazaar.ogg, Settlement/CrowdMurmur.ogg
+
+8. Fantozzi's Footsteps (Grass/Sand & Stone) (Fantozzi-SandL1, Fantozzi-SandR2, Fantozzi-StoneL1)
+   Source: https://opengameart.org/content/fantozzis-footsteps-grasssand-stone
+   License: CC0
+   Used for: Merchant/FootstepSand1.ogg, Merchant/FootstepSand2.ogg, Military/MarchCadence.ogg
+
+9. Kenney 50 RPG Sound Effects (RPGsounds_Kenney.zip)
+   Source: https://opengameart.org/content/50-rpg-sound-effects (Kenney Vleugels, www.kenney.nl)
+   License: CC0
+   Used for: Merchant/CoinsTrade.ogg, Merchant/CargoLoad.ogg, Merchant/CartCreak.ogg,
+             Settlement/GrainThreshing.ogg, Construction/HaulingChant.ogg, Military/ChariotRattle.ogg,
+             UI/NotificationAlert.ogg
+
+10. Kenney Interface Sounds (kenney_interfaceSounds.zip)
+    Source: https://opengameart.org/content/interface-sounds (Kenney Vleugels, www.kenney.nl)
+    License: CC0
+    Used for: UI/ButtonHover.ogg, UI/ButtonSelect.ogg, UI/ConfirmOrder.ogg, UI/ButtonCancel.ogg,
+              UI/Warning.ogg, UI/Error.ogg, Construction/MonumentComplete.ogg, Military/VictoryHorns.ogg,
+              Ceremonial/ArchedHarpStrum.ogg, Merchant/MissionComplete.ogg
+
+11. 100 CC0 SFX v2 (sfx_100_v2.zip)
+    Source: https://opengameart.org/content/100-cc0-sfx-2
+    License: CC0
+    Used for: Water/FloodSurge.ogg, Water/IrrigationLock.ogg, Ambience/NightInsects.ogg,
+              Settlement/WorkshopCopperChisel.ogg, Construction/StoneHammer.ogg,
+              Military/BronzeBattleClatter.ogg, Maritime/OarStroke.ogg, Maritime/QuayCargoUnload.ogg,
+              Ceremonial/SistrumRattle.ogg, Merchant/BoatWater.ogg

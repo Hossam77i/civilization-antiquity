@@ -1,0 +1,8 @@
+newmtl leafsFall
+Kd 1.0000 0.5725 0.2549
+d 1.0
+
+newmtl wood
+Kd 1.0000 0.5569 0.3843
+d 1.0
+
