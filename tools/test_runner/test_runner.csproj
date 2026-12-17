@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <IsPackable>false</IsPackable>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="../../Assets/_Game/Core/**/*.cs" />
+    <Compile Include="../../Assets/_Game/Time/**/*.cs" />
+    <Compile Include="../../Assets/_Game/Economy/**/*.cs" />
+    <Compile Include="../../Assets/_Game/International/**/*.cs" />
+    <Compile Include="../../Assets/_Game/Agronomy/**/*.cs" />
+    <Compile Include="../../Assets/_Game/Science/**/*.cs" />
+    <Compile Include="../../Assets/_Game/Simulation/**/*.cs" />
+    <Compile Include="../../Assets/_Game/Presentation/**/*.cs" />
+    <Compile Include="../../Assets/_Game/Audio/**/*.cs" />
+    <Compile Include="../../Assets/_Game/Gameplay/**/*.cs" />
+    <Compile Include="../../Assets/_Game/Runtime/**/*.cs" />
+    <Compile Include="../../Assets/_Game/Content/**/*.cs" />
+    <Compile Include="../../Assets/_Game/UI/**/*.cs" />
+    <Compile Include="../../Assets/_Game/Tests/EditMode/**/*.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.1.0" />
+    <PackageReference Include="NUnit" Version="3.13.3" />
+    <PackageReference Include="NUnit3TestAdapter" Version="4.2.1" />
+    <PackageReference Include="NUnit.Analyzers" Version="3.3.0" />
+    <PackageReference Include="coverlet.collector" Version="3.1.2" />
+  </ItemGroup>
+
+</Project>

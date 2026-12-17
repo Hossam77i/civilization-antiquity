@@ -1,0 +1,136 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &5269147794777797563
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1676727920732671631}
+  m_Layer: 0
+  m_Name: GranaryHouse
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1676727920732671631
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5269147794777797563}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 5162932021738781325}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &4624302007002848614
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1676727920732671631}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 6abb570ee3c065e73a43ba0ca9bd4b01, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 63.969303
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6abb570ee3c065e73a43ba0ca9bd4b01, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 63.969303
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6abb570ee3c065e73a43ba0ca9bd4b01, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 63.969303
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6abb570ee3c065e73a43ba0ca9bd4b01, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.48097405
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6abb570ee3c065e73a43ba0ca9bd4b01, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.03049016
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6abb570ee3c065e73a43ba0ca9bd4b01, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.057849433
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6abb570ee3c065e73a43ba0ca9bd4b01, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6abb570ee3c065e73a43ba0ca9bd4b01, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6abb570ee3c065e73a43ba0ca9bd4b01, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6abb570ee3c065e73a43ba0ca9bd4b01, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6abb570ee3c065e73a43ba0ca9bd4b01, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6abb570ee3c065e73a43ba0ca9bd4b01, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6abb570ee3c065e73a43ba0ca9bd4b01, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 6abb570ee3c065e73a43ba0ca9bd4b01, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: d0060417517cdb799b0a07af4c41d8c9, type: 2}
+    - target: {fileID: -7511558181221131132, guid: 6abb570ee3c065e73a43ba0ca9bd4b01, type: 3}
+      propertyPath: m_Materials.Array.data[1]
+      value: 
+      objectReference: {fileID: 2100000, guid: 7cf4fb9561061d8dda68d4562ddc1265, type: 2}
+    - target: {fileID: -7511558181221131132, guid: 6abb570ee3c065e73a43ba0ca9bd4b01, type: 3}
+      propertyPath: m_Materials.Array.data[2]
+      value: 
+      objectReference: {fileID: 2100000, guid: 3aa171499b0a0e6acbe7de159633f659, type: 2}
+    - target: {fileID: -7511558181221131132, guid: 6abb570ee3c065e73a43ba0ca9bd4b01, type: 3}
+      propertyPath: m_Materials.Array.data[3]
+      value: 
+      objectReference: {fileID: 2100000, guid: 8cac3012ac381ac7b906285b534b1ddd, type: 2}
+    - target: {fileID: -7511558181221131132, guid: 6abb570ee3c065e73a43ba0ca9bd4b01, type: 3}
+      propertyPath: m_Materials.Array.data[4]
+      value: 
+      objectReference: {fileID: 2100000, guid: da7d1791d6d90c43598e69aa4ecb1de9, type: 2}
+    - target: {fileID: -7511558181221131132, guid: 6abb570ee3c065e73a43ba0ca9bd4b01, type: 3}
+      propertyPath: m_Materials.Array.data[5]
+      value: 
+      objectReference: {fileID: 2100000, guid: 428b94d88081f73119726c37858e00fd, type: 2}
+    - target: {fileID: -7511558181221131132, guid: 6abb570ee3c065e73a43ba0ca9bd4b01, type: 3}
+      propertyPath: m_Materials.Array.data[6]
+      value: 
+      objectReference: {fileID: 2100000, guid: 6aa0225bed381be8aa76631e5aebaf92, type: 2}
+    - target: {fileID: 919132149155446097, guid: 6abb570ee3c065e73a43ba0ca9bd4b01, type: 3}
+      propertyPath: m_Name
+      value: GranaryHouse
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 6abb570ee3c065e73a43ba0ca9bd4b01, type: 3}
+--- !u!4 &5162932021738781325 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 6abb570ee3c065e73a43ba0ca9bd4b01, type: 3}
+  m_PrefabInstance: {fileID: 4624302007002848614}
+  m_PrefabAsset: {fileID: 0}

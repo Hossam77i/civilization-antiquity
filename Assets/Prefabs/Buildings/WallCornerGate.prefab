@@ -1,0 +1,120 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &311958090781073385
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8121747980408475780}
+  m_Layer: 0
+  m_Name: WallCornerGate
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8121747980408475780
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 311958090781073385}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 158622538253176610}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &412417082728048841
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 8121747980408475780}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: c5e5971784c44f116a927fe20587a048, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 4.381289
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c5e5971784c44f116a927fe20587a048, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 4.381289
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c5e5971784c44f116a927fe20587a048, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 4.381289
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c5e5971784c44f116a927fe20587a048, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.5262008
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c5e5971784c44f116a927fe20587a048, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.21906495
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c5e5971784c44f116a927fe20587a048, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 1.3133583
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c5e5971784c44f116a927fe20587a048, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c5e5971784c44f116a927fe20587a048, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.00000008146034
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c5e5971784c44f116a927fe20587a048, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c5e5971784c44f116a927fe20587a048, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c5e5971784c44f116a927fe20587a048, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c5e5971784c44f116a927fe20587a048, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c5e5971784c44f116a927fe20587a048, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: c5e5971784c44f116a927fe20587a048, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 054685a2bf8b553058676c0eb4fb43b8, type: 2}
+    - target: {fileID: 919132149155446097, guid: c5e5971784c44f116a927fe20587a048, type: 3}
+      propertyPath: m_Name
+      value: wall_corner_A_gate
+      objectReference: {fileID: 0}
+    - target: {fileID: 6281047388470381502, guid: c5e5971784c44f116a927fe20587a048, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 054685a2bf8b553058676c0eb4fb43b8, type: 2}
+    - target: {fileID: 8754981482221879514, guid: c5e5971784c44f116a927fe20587a048, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 054685a2bf8b553058676c0eb4fb43b8, type: 2}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: c5e5971784c44f116a927fe20587a048, type: 3}
+--- !u!4 &158622538253176610 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: c5e5971784c44f116a927fe20587a048, type: 3}
+  m_PrefabInstance: {fileID: 412417082728048841}
+  m_PrefabAsset: {fileID: 0}

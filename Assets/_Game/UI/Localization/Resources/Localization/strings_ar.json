@@ -1,0 +1,4156 @@
+{
+  "entries": [
+    {
+      "key": "card.ag.access",
+      "value": "التدفق"
+    },
+    {
+      "key": "card.ag.active_plots",
+      "value": "مزروعة"
+    },
+    {
+      "key": "card.ag.barley_desc",
+      "value": "شعير برونزي مقاوم للملوحة يلائم المخبوزات ومؤن الجنود."
+    },
+    {
+      "key": "card.ag.basin_desc",
+      "value": "حوض زراعي في وادي النيل؛ تحدد الرطوبة وخصوبة الطمي حجم الحصاد."
+    },
+    {
+      "key": "card.ag.basin_title",
+      "value": "حوض زراعي نيلي"
+    },
+    {
+      "key": "card.ag.chain_desc",
+      "value": "تمد حقول النيل الصوامع والأسواق؛ ويمول الفائض أسطول جبيل ونحاس سيناء. الإيمر للخبز والشعير يتحمل الملوحة."
+    },
+    {
+      "key": "card.ag.chain_title",
+      "value": "سلسلة الإنتاج: الحقل ← الصومعة ← السوق"
+    },
+    {
+      "key": "card.ag.crop",
+      "value": "المحصول"
+    },
+    {
+      "key": "card.ag.flood_high",
+      "value": "فيضان عارم"
+    },
+    {
+      "key": "card.ag.flood_low",
+      "value": "جفاف منخفض"
+    },
+    {
+      "key": "card.ag.flood_ok",
+      "value": "مثالي"
+    },
+    {
+      "key": "card.ag.granary_desc",
+      "value": "صوامع طوب لبن لحفظ الغلال لمواسم الجفاف وتوزيع الإغاثة."
+    },
+    {
+      "key": "card.ag.granary_title",
+      "value": "مخزون الصومعة الملكية"
+    },
+    {
+      "key": "card.ag.hardiness",
+      "value": "الصلابة"
+    },
+    {
+      "key": "card.ag.inspect_silo",
+      "value": "فحص صومعة الغلال"
+    },
+    {
+      "key": "card.ag.market_grain",
+      "value": "السوق"
+    },
+    {
+      "key": "card.ag.next_parcel",
+      "value": "الحوض التالي"
+    },
+    {
+      "key": "card.ag.oxen_desc",
+      "value": "ثيران الحرث الملكية لتقليب طمي الفيضان قبل موسم البذر."
+    },
+    {
+      "key": "card.ag.oxen_title",
+      "value": "ثيران الحرث والزراعة"
+    },
+    {
+      "key": "card.ag.plots_sown",
+      "value": "أحواض مزروعة"
+    },
+    {
+      "key": "card.ag.relief",
+      "value": "إغاثة الحبوب"
+    },
+    {
+      "key": "card.ag.sluice_desc",
+      "value": "تشغيل بوابات الري والشادوف لرفع رطوبة الحقول وغسل الأملاح."
+    },
+    {
+      "key": "card.ag.sluice_title",
+      "value": "الشادوف وقناة الري"
+    },
+    {
+      "key": "card.ag.soil",
+      "value": "طمي خصيب"
+    },
+    {
+      "key": "card.ag.stage.fallow",
+      "value": "أرض مستريحة"
+    },
+    {
+      "key": "card.ag.stage.flower",
+      "value": "مرحلة الإزهار"
+    },
+    {
+      "key": "card.ag.stage.germ",
+      "value": "بداية الإنبات"
+    },
+    {
+      "key": "card.ag.stage.harvest",
+      "value": "جاهز للحصاد"
+    },
+    {
+      "key": "card.ag.stage.harvested",
+      "value": "تم الحصاد"
+    },
+    {
+      "key": "card.ag.stage.ripe",
+      "value": "مرحلة النضج"
+    },
+    {
+      "key": "card.ag.stage.seedling",
+      "value": "شتلات خضراء"
+    },
+    {
+      "key": "card.ag.stage.sown",
+      "value": "تم البذر"
+    },
+    {
+      "key": "card.ag.stage.veg",
+      "value": "نمو الخضرة"
+    },
+    {
+      "key": "card.ag.stock",
+      "value": "الحبوب"
+    },
+    {
+      "key": "card.ag.wheat",
+      "value": "القمح"
+    },
+    {
+      "key": "card.ag.wheat_desc",
+      "value": "قمح الإيمر الأساسي؛ يزدهر في أحواض الفيضان مع انتظام الري."
+    },
+    {
+      "key": "card.chain.tag",
+      "value": "سلسلة الإمداد"
+    },
+    {
+      "key": "card.chr.causal",
+      "value": "تحليل سببي"
+    },
+    {
+      "key": "card.chr.glossary",
+      "value": "المعجم الملكي"
+    },
+    {
+      "key": "card.chr.grain_desc",
+      "value": "منسوب فيضان النيل الموسمي ورطوبة الأحواض ومخزون الصوامع."
+    },
+    {
+      "key": "card.chr.inspect_court",
+      "value": "فتح البلاط الملكي"
+    },
+    {
+      "key": "card.chr.inspect_farms",
+      "value": "فتح الأراضي الزراعية"
+    },
+    {
+      "key": "card.chr.legit_desc",
+      "value": "رعاية المعابد والأمن الغذائي واستقرار النظام والأطراف."
+    },
+    {
+      "key": "card.chr.next_term",
+      "value": "المفهوم التالي"
+    },
+    {
+      "key": "card.chr.record",
+      "value": "ختم ملكي"
+    },
+    {
+      "key": "card.chr.restore_alerts",
+      "value": "استعادة تنبيهات الوزير"
+    },
+    {
+      "key": "card.comm.bread",
+      "value": "خبز"
+    },
+    {
+      "key": "card.comm.bronze",
+      "value": "برونز"
+    },
+    {
+      "key": "card.comm.cedar",
+      "value": "أرز"
+    },
+    {
+      "key": "card.comm.copper",
+      "value": "نحاس"
+    },
+    {
+      "key": "card.comm.flax",
+      "value": "كتان"
+    },
+    {
+      "key": "card.comm.flour",
+      "value": "دقيق"
+    },
+    {
+      "key": "card.comm.linen",
+      "value": "أقمشة كتان"
+    },
+    {
+      "key": "card.comm.meat",
+      "value": "لحم محفوظ"
+    },
+    {
+      "key": "card.comm.papyrus",
+      "value": "بردي"
+    },
+    {
+      "key": "card.comm.pottery",
+      "value": "فخار"
+    },
+    {
+      "key": "card.compare.tag",
+      "value": "مقارنة المسارات"
+    },
+    {
+      "key": "card.con.active_desc",
+      "value": "موقع بناء ملكي نشط بإشراف كبار المهندسين والبنائين."
+    },
+    {
+      "key": "card.con.add_masons",
+      "value": "تخصيص +50 بنّاءً"
+    },
+    {
+      "key": "card.con.budget",
+      "value": "الميزانية"
+    },
+    {
+      "key": "card.con.chain_desc",
+      "value": "تدعم أزاميل نحاس سيناء وأخشاب أرز جبيل والعمالة الموسمية تشييد الصروح والصوامع."
+    },
+    {
+      "key": "card.con.chain_title",
+      "value": "المحاجر ← المخازن ← العمال ← الصروح"
+    },
+    {
+      "key": "card.con.chain_warn",
+      "value": "مخزون النحاس أو خشب الأرز منخفض؛ تاجر مع جبيل أو تمنع لإمداد الورش والسقالات."
+    },
+    {
+      "key": "card.con.commission",
+      "value": "بدء التشييد"
+    },
+    {
+      "key": "card.con.districts",
+      "value": "أحياء"
+    },
+    {
+      "key": "card.con.evol_blocker",
+      "value": "الأولوية"
+    },
+    {
+      "key": "card.con.evol_score",
+      "value": "التقدم"
+    },
+    {
+      "key": "card.con.evol_title",
+      "value": "تطور المدينة والأحياء العمرانية"
+    },
+    {
+      "key": "card.con.foundry_desc",
+      "value": "مسبك لصهر نحاس سيناء والقصدير وإنتاج الأدوات والأسلحة البرونزية."
+    },
+    {
+      "key": "card.con.granary_desc",
+      "value": "صوامع مقببة من الطوب اللبن لتوسيع سعة الحبوب وحماية المدينة."
+    },
+    {
+      "key": "card.con.integrity",
+      "value": "المتانة"
+    },
+    {
+      "key": "card.con.market",
+      "value": "إنشاء سوق تجاري"
+    },
+    {
+      "key": "card.con.market_desc",
+      "value": "سوق مرصوف يعزز التبادل التجاري ويزيد عوائد الخزانة."
+    },
+    {
+      "key": "card.con.monument_default",
+      "value": "صرح ملكي"
+    },
+    {
+      "key": "card.con.monument_desc",
+      "value": "صرح حجري ملكي يشرف عليه كبار البنائين ويستعين بعمال المحاجر والبرونز."
+    },
+    {
+      "key": "card.con.place_map",
+      "value": "وضع على الخريطة"
+    },
+    {
+      "key": "card.con.progress",
+      "value": "الإنجاز"
+    },
+    {
+      "key": "card.con.temple_desc",
+      "value": "معبد صرحي من الحجر الجيري يعزز شرعية العرش ووقار المملكة."
+    },
+    {
+      "key": "card.con.upgrade_civic",
+      "value": "توسيع المنشأة"
+    },
+    {
+      "key": "card.cost",
+      "value": "التكلفة"
+    },
+    {
+      "key": "card.cost.120d",
+      "value": "120 دبن"
+    },
+    {
+      "key": "card.cost.40d",
+      "value": "40 دبن"
+    },
+    {
+      "key": "card.cost.authority_70",
+      "value": "النفوذ >= 70%"
+    },
+    {
+      "key": "card.cost.edict",
+      "value": "مرسوم ملكي"
+    },
+    {
+      "key": "card.cul.fest_running",
+      "value": "المهرجان قائم"
+    },
+    {
+      "key": "card.cul.festivals",
+      "value": "الاحتفالات"
+    },
+    {
+      "key": "card.cul.found_temple",
+      "value": "تدشين معبد"
+    },
+    {
+      "key": "card.cul.host_fest",
+      "value": "مهرجان النيل"
+    },
+    {
+      "key": "card.cul.prestige",
+      "value": "الهيبة"
+    },
+    {
+      "key": "card.cul.temple_desc",
+      "value": "يبني معبداً دائماً للكهنة يضاعف الإشعاع الثقافي وجذب الحجاج وارتقاء المدينة."
+    },
+    {
+      "key": "card.cul.temple_title",
+      "value": "تدشين معبد مقدس"
+    },
+    {
+      "key": "card.cul.temples",
+      "value": "معابد"
+    },
+    {
+      "key": "card.diplo.active_pacts",
+      "value": "معاهدات سارية"
+    },
+    {
+      "key": "card.diplo.desc",
+      "value": "تفاوض على مواثيق التجارة والتحالف أو أرسل هدايا دبلوماسية لتوثيق الصلات."
+    },
+    {
+      "key": "card.diplo.envoy_desc",
+      "value": "أرسل مبعوثي الرسائل الملكية لتوطيد الأخوّة وتأمين طرق الأرز والفيروز."
+    },
+    {
+      "key": "card.diplo.envoy_title",
+      "value": "السفراء والبعثات الملكية"
+    },
+    {
+      "key": "card.diplo.next_partner",
+      "value": "المملكة التالية"
+    },
+    {
+      "key": "card.diplo.send_envoy",
+      "value": "إرسال مبعوث"
+    },
+    {
+      "key": "card.diplo.tariff_lbl",
+      "value": "تعريفة"
+    },
+    {
+      "key": "card.econ.dashboard_title",
+      "value": "اقتصاد المملكة والمخازن"
+    },
+    {
+      "key": "card.econ.delta_grain",
+      "value": "تغيّر الغلال"
+    },
+    {
+      "key": "card.econ.delta_silver",
+      "value": "تغيّر الفضة"
+    },
+    {
+      "key": "card.econ.ok_desc",
+      "value": "يعكس صافي التغيّر اليومي الضرائب وعوائد التجارة والأجور وتموين الخبز."
+    },
+    {
+      "key": "card.econ.real_wage",
+      "value": "الأجر الحقيقي"
+    },
+    {
+      "key": "card.econ.warehouse",
+      "value": "المخازن"
+    },
+    {
+      "key": "card.econ.warn_grain",
+      "value": "انخفض مخزون الصومعة عن 150 طن! ازرع الأحواض وافتح القناطر فوراً."
+    },
+    {
+      "key": "card.ent.ani_horse",
+      "value": "جواد العجلة الملكية"
+    },
+    {
+      "key": "card.ent.ani_ox",
+      "value": "ثور الحراثة النيلي"
+    },
+    {
+      "key": "card.ent.ani_sheep",
+      "value": "قطيع الأغنام"
+    },
+    {
+      "key": "card.ent.bldg_archive",
+      "value": "قصر دار السجلات"
+    },
+    {
+      "key": "card.ent.bldg_barracks",
+      "value": "ثكنات الحامية النيلية"
+    },
+    {
+      "key": "card.ent.bldg_foundry",
+      "value": "ورشة صهر البرونز"
+    },
+    {
+      "key": "card.ent.bldg_granary",
+      "value": "صومعة الغلال الملكية"
+    },
+    {
+      "key": "card.ent.bldg_harbor",
+      "value": "رصيف الميناء النيلي"
+    },
+    {
+      "key": "card.ent.bldg_temple",
+      "value": "معبد الصرح الشمسي"
+    },
+    {
+      "key": "card.ent.budget_spent",
+      "value": "المخصص"
+    },
+    {
+      "key": "card.ent.cit_artisan",
+      "value": "حرفي وعامل حقول"
+    },
+    {
+      "key": "card.ent.cit_desc",
+      "value": "مواطن يعمل في دورة الحياة اليومية بين الصوامع والورش وأرصفة النيل."
+    },
+    {
+      "key": "card.ent.cit_guard",
+      "value": "حارس الميدجاي بالمدينة"
+    },
+    {
+      "key": "card.ent.cit_porter",
+      "value": "حمال الميناء التجاري"
+    },
+    {
+      "key": "card.ent.cit_scribe",
+      "value": "كاتب الديوان الملكي"
+    },
+    {
+      "key": "card.ent.city_desc",
+      "value": "حاضرة كبرى على ممر الحضارة في العصر البرونزي."
+    },
+    {
+      "key": "card.ent.depot",
+      "value": "مستودع الإمداد النيلي"
+    },
+    {
+      "key": "card.ent.depot_city",
+      "value": "مركز الإقليم"
+    },
+    {
+      "key": "card.ent.desc_archive",
+      "value": "ينسق أعمال الكتبة وسجلات الضرائب والإدارة الإقليمية."
+    },
+    {
+      "key": "card.ent.desc_barracks",
+      "value": "يحشد ويدرب ويمون مشاة الحامية الملكية."
+    },
+    {
+      "key": "card.ent.desc_foundry",
+      "value": "يسبك الفؤوس النحاسية ورؤوس الرماح البرونزية من خام سيناء."
+    },
+    {
+      "key": "card.ent.desc_granary",
+      "value": "يخزن عشور القمح والشعير للتحوط من الجفاف والمجاعات."
+    },
+    {
+      "key": "card.ent.desc_harbor",
+      "value": "يحمل مراكب الغلال النيلية ويستقبل سفن أرز جبيل."
+    },
+    {
+      "key": "card.ent.desc_temple",
+      "value": "يصون الماعت والشرعية الملكية ومخازن القرابين."
+    },
+    {
+      "key": "card.ent.fayum",
+      "value": "واحة الفيوم الخصبة"
+    },
+    {
+      "key": "card.ent.fayum_desc",
+      "value": "حوض بحيرة قارون المغذي لضفاف الغلال والحدائق الملكية."
+    },
+    {
+      "key": "card.ent.horse_desc",
+      "value": "جواد حربي مدرّب لجر العجلات الحربية الفرعونية."
+    },
+    {
+      "key": "card.ent.infra_desc",
+      "value": "مركز إمداد نهري يربط الأسواق الحضرية بأحواض الري."
+    },
+    {
+      "key": "card.ent.landmark",
+      "value": "معلم نيلي"
+    },
+    {
+      "key": "card.ent.maritime_vessel",
+      "value": "مركب ملكي وبحري"
+    },
+    {
+      "key": "card.ent.mil_warn",
+      "value": "الجاهزية أو التماسك دون المستوى المطلوب؛ درّب الفوج في المعسكر."
+    },
+    {
+      "key": "card.ent.oasis_fert",
+      "value": "طمي خصيب"
+    },
+    {
+      "key": "card.ent.open_build",
+      "value": "فتح البناء"
+    },
+    {
+      "key": "card.ent.open_mil",
+      "value": "فتح العسكرية"
+    },
+    {
+      "key": "card.ent.open_realm",
+      "value": "فتح الديوان والشعب"
+    },
+    {
+      "key": "card.ent.open_trade",
+      "value": "فتح التجارة"
+    },
+    {
+      "key": "card.ent.overlay_infra",
+      "value": "عدسة الري"
+    },
+    {
+      "key": "card.ent.ox_desc",
+      "value": "ثور حراثة يشق أخاديد الطمي استعداداً لبذر القمح."
+    },
+    {
+      "key": "card.ent.parcel_warn",
+      "value": "التربة جافة أو بور؛ افتح القناطر أو ازرع القمح قبل انحسار الفيضان."
+    },
+    {
+      "key": "card.ent.return_est",
+      "value": "العائد المتوقع"
+    },
+    {
+      "key": "card.ent.sacred_quarry",
+      "value": "حجر مقدس"
+    },
+    {
+      "key": "card.ent.saqqara",
+      "value": "منف وجبانة سقارة"
+    },
+    {
+      "key": "card.ent.saqqara_desc",
+      "value": "منطقة الهرم المدرج وورش النحت والجدران البيضاء قرب منف."
+    },
+    {
+      "key": "card.ent.sheep_desc",
+      "value": "قطيع رعوي يمد المدينة بالصوف والألبان وسماد التربة."
+    },
+    {
+      "key": "card.ent.vessel_desc",
+      "value": "مركب شحن مسطح القاع ينقل القمح إلى جبيل ويعود بالفضة والأرز."
+    },
+    {
+      "key": "card.ent.workshops",
+      "value": "الورش"
+    },
+    {
+      "key": "card.evt.desc",
+      "value": "رسالة عاجلة من البلاط تتطلب قراراً ملكياً حاسماً."
+    },
+    {
+      "key": "card.evt.royal_petition",
+      "value": "عريضة ملكية"
+    },
+    {
+      "key": "card.evt.tag",
+      "value": "حدث ملكي"
+    },
+    {
+      "key": "card.evt.urgent",
+      "value": "بانتظار الختم"
+    },
+    {
+      "key": "card.focus_city",
+      "value": "تركيز على"
+    },
+    {
+      "key": "card.goal.current",
+      "value": "الحالي"
+    },
+    {
+      "key": "card.goal.done",
+      "value": "مكتمل"
+    },
+    {
+      "key": "card.goal.failed",
+      "value": "أخفق"
+    },
+    {
+      "key": "card.goal.open_advisor",
+      "value": "فتح القسم المختص"
+    },
+    {
+      "key": "card.goal.royal_mandate",
+      "value": "هدف ملكي"
+    },
+    {
+      "key": "card.goal.target",
+      "value": "المستهدف"
+    },
+    {
+      "key": "card.locate_map",
+      "value": "عرض في الخريطة"
+    },
+    {
+      "key": "card.mil.chain_desc",
+      "value": "يمد السكان الفوج بالمجندين، ويزوده نحاس سيناء بالرماح، وتموله الصوامع عند التعبئة."
+    },
+    {
+      "key": "card.mil.chain_title",
+      "value": "التجنيد ← التدريب ← الحامية ← الحدود"
+    },
+    {
+      "key": "card.mil.chariot_desc",
+      "value": "سرايا العجلات الحربية السريعة لحماية القوافل وممرات الحدود."
+    },
+    {
+      "key": "card.mil.chariot_title",
+      "value": "العجلات وكشافة الصحراء"
+    },
+    {
+      "key": "card.mil.chariots",
+      "value": "عجلات"
+    },
+    {
+      "key": "card.mil.cohesion",
+      "value": "التماسك"
+    },
+    {
+      "key": "card.mil.combat_ready",
+      "value": "جاهز للقتال"
+    },
+    {
+      "key": "card.mil.drill_cost",
+      "value": "تدريب 14 يوماً"
+    },
+    {
+      "key": "card.mil.drill_desc",
+      "value": "تدريبات قتالية مكثفة بالرماح والتروس لرفع الجاهزية والانضباط."
+    },
+    {
+      "key": "card.mil.field_camp",
+      "value": "معسكر ميداني"
+    },
+    {
+      "key": "card.mil.fort_desc",
+      "value": "إقامة أبراج مراقبة وخنادق دفاعية على تخوم سيناء وضفاف النيل."
+    },
+    {
+      "key": "card.mil.fortified",
+      "value": "محصّن"
+    },
+    {
+      "key": "card.mil.gear",
+      "value": "أسلحة برونزية"
+    },
+    {
+      "key": "card.mil.guard_desc",
+      "value": "فرقة حرس الميدجاي النظامية المكلفة بحماية الحصون والمعابد."
+    },
+    {
+      "key": "card.mil.guard_title",
+      "value": "الحرس الملكي والقيادة"
+    },
+    {
+      "key": "card.mil.infantry_desc",
+      "value": "تجنيد حملة الرماح البرونزية والتروس من أبناء الأقاليم للخدمة الفعلية."
+    },
+    {
+      "key": "card.mil.mobilize",
+      "value": "استنفار الحامية"
+    },
+    {
+      "key": "card.mil.next_regiment",
+      "value": "الفرقة التالية"
+    },
+    {
+      "key": "card.mil.power",
+      "value": "القوة"
+    },
+    {
+      "key": "card.mil.regiment_desc",
+      "value": "الفوج الميداني الرئيسي المكلف بحماية حدود الصعيد والقوافل."
+    },
+    {
+      "key": "card.need_100_deben",
+      "value": "يتطلب 100 دبن"
+    },
+    {
+      "key": "card.need_120_deben",
+      "value": "يتطلب 120 دبن لصيانة القناطر"
+    },
+    {
+      "key": "card.need_40_deben",
+      "value": "يتطلب 40 دبن من الخزانة للبذار"
+    },
+    {
+      "key": "card.need_50t_grain",
+      "value": "يتطلب 50 طناً من مخزون الصومعة الملكية"
+    },
+    {
+      "key": "card.need_75_deben",
+      "value": "يتطلب 75 دبن"
+    },
+    {
+      "key": "card.need_authority_70",
+      "value": "يتطلب نفوذاً ملكياً 70% فأكثر"
+    },
+    {
+      "key": "card.need_treasury",
+      "value": "يتطلب"
+    },
+    {
+      "key": "card.needs.gap_prefix",
+      "value": "العجز الأساسي للأسرة"
+    },
+    {
+      "key": "card.needs.goods",
+      "value": "مستلزمات منزلية"
+    },
+    {
+      "key": "card.needs.literacy",
+      "value": "القراءة والكتابة"
+    },
+    {
+      "key": "card.needs.ok_desc",
+      "value": "توفّر الخبز والمسكن والكتان والفخار والأدوات والمعابد يحفظ رضا الأسر ويخفّض السخط."
+    },
+    {
+      "key": "card.needs.satisfied",
+      "value": "مُلبّاة"
+    },
+    {
+      "key": "card.needs.title",
+      "value": "حاجات الأسر ومحو الأمية"
+    },
+    {
+      "key": "card.needs.tools",
+      "value": "أدوات وكتان"
+    },
+    {
+      "key": "card.next_city",
+      "value": "المدينة التالية"
+    },
+    {
+      "key": "card.prod.blocked",
+      "value": "معطل"
+    },
+    {
+      "key": "card.prod.ok_desc",
+      "value": "تعمل سلاسل الدقيق والخبز والكتان والبرونز والفخار والأخشاب بكفاءة تامة."
+    },
+    {
+      "key": "card.prod.operating",
+      "value": "نشط"
+    },
+    {
+      "key": "card.prod.stalled",
+      "value": "متوقف"
+    },
+    {
+      "key": "card.prod.title",
+      "value": "سلاسل الإنتاج والاختناقات"
+    },
+    {
+      "key": "card.realm.admin_desc",
+      "value": "نطاق الإدارة الإقليمية ودقة السجلات وكفاءة القضاء الملكي."
+    },
+    {
+      "key": "card.realm.admin_title",
+      "value": "ديوان حكام الأقاليم"
+    },
+    {
+      "key": "card.realm.artisan_desc",
+      "value": "الحرفيون والنساجون والحدادون ونحاتو الحجر لرفع ثروة المدينة."
+    },
+    {
+      "key": "card.realm.artisan_title",
+      "value": "الحرفيون والنقابات"
+    },
+    {
+      "key": "card.realm.capacity",
+      "value": "القدرة"
+    },
+    {
+      "key": "card.realm.herds_desc",
+      "value": "قطعان الدلتا والواحات لتوفير الصوف والجلود وقرابين المعابد."
+    },
+    {
+      "key": "card.realm.herds_title",
+      "value": "قطعان الرعي والمواشي"
+    },
+    {
+      "key": "card.realm.housing_desc",
+      "value": "الأحياء السكنية ودوريات الميدجاي لحفظ النظام والسكينة العامة."
+    },
+    {
+      "key": "card.realm.housing_title",
+      "value": "الأحياء السكنية والأمن"
+    },
+    {
+      "key": "card.realm.metal_desc",
+      "value": "توحيد أفران الصهر وسبائك البرونز لأدوات ورماح أشد صلابة."
+    },
+    {
+      "key": "card.realm.metallurgy",
+      "value": "علم المعادن"
+    },
+    {
+      "key": "card.realm.peasant_desc",
+      "value": "عماد الزراعة والري في الوادي؛ توزيع الغلال الطارئ يدرأ المجاعة."
+    },
+    {
+      "key": "card.realm.peasant_title",
+      "value": "الفلاحون وعُمال الري"
+    },
+    {
+      "key": "card.realm.reform_desc",
+      "value": "إرسال مفتشي البلاط لمكافحة الفساد الإداري وترسيخ استقرار العرش."
+    },
+    {
+      "key": "card.realm.research_desc",
+      "value": "تطوير المخطوطات العلمية والتجارب العملية في الري والفلك والقانون."
+    },
+    {
+      "key": "card.realm.school_desc",
+      "value": "تأهيل الكتبة الجدد في الحساب الهيراطي ومسح الأراضي والطب."
+    },
+    {
+      "key": "card.realm.skill",
+      "value": "المهارة"
+    },
+    {
+      "key": "card.realm.tab_people",
+      "value": "الشعب"
+    },
+    {
+      "key": "card.realm.tab_scribes",
+      "value": "الكتبة"
+    },
+    {
+      "key": "card.realm.tax_gentle",
+      "value": "استقرار عالٍ"
+    },
+    {
+      "key": "card.realm.tax_high_desc",
+      "value": "تعظيم جباية الفضة الملكية لتمويل الجيوش والمعابد الكبرى مع الضغط على الأهالي."
+    },
+    {
+      "key": "card.realm.tax_low_desc",
+      "value": "يدعم رخاء الفلاحين ونمو الأسواق التجارية مقابل جباية معتدلة."
+    },
+    {
+      "key": "card.realm.tax_royal",
+      "value": "عائد مرتفع"
+    },
+    {
+      "key": "card.realm.trust",
+      "value": "الثقة"
+    },
+    {
+      "key": "card.region.crown",
+      "value": "التاج الملكي"
+    },
+    {
+      "key": "card.region.foreign_desc",
+      "value": "حليف تجاري يزود المملكة بأخشاب الأرز أو خام نحاس سيناء."
+    },
+    {
+      "key": "card.region.home_desc",
+      "value": "إقليم مصري أصيل تحت الإدارة والجباية والري المباشر."
+    },
+    {
+      "key": "card.region.neighbor",
+      "value": "جار تجاري"
+    },
+    {
+      "key": "card.set.audio_desc",
+      "value": "الموسيقى التصويرية وأصوات النيل والمؤثرات الملكية."
+    },
+    {
+      "key": "card.set.audio_tag",
+      "value": "الصوت"
+    },
+    {
+      "key": "card.set.cam_desc",
+      "value": "يضبط سرعة تحريك الكاميرا واستجابة التقريب باللمس."
+    },
+    {
+      "key": "card.set.cam_tag",
+      "value": "التحكم"
+    },
+    {
+      "key": "card.set.haptics_desc",
+      "value": "اهتزاز لطيف عند إصدار المراسيم وإتمام الصروح وتنبيهات المعارك."
+    },
+    {
+      "key": "card.set.haptics_tag",
+      "value": "استجابة"
+    },
+    {
+      "key": "card.set.lang_desc",
+      "value": "التبديل بين العربية والإنجليزية مع عكس اتجاه الواجهة بالكامل."
+    },
+    {
+      "key": "card.set.lang_tag",
+      "value": "اللغة"
+    },
+    {
+      "key": "card.set.layout_tag",
+      "value": "الوضوح"
+    },
+    {
+      "key": "card.set.notif_desc",
+      "value": "يحدد عرض كافة فرص الوزير أم الأزمات العاجلة فقط."
+    },
+    {
+      "key": "card.set.notif_tag",
+      "value": "التنبيهات"
+    },
+    {
+      "key": "card.set.pause_desc",
+      "value": "إيقاف الزمن تلقائياً عند اندلاع الأزمات الكبرى في المملكة."
+    },
+    {
+      "key": "card.set.pause_tag",
+      "value": "أمان"
+    },
+    {
+      "key": "card.set.qual_desc",
+      "value": "ضبط جودة الرسوميات والتفاصيل الثلاثية الأبعاد وكفاءة الأداء."
+    },
+    {
+      "key": "card.set.qual_tag",
+      "value": "الرسوم"
+    },
+    {
+      "key": "card.set.save_desc",
+      "value": "حفظ حالة المملكة في سجل الجهاز أو استعادتها فوراً."
+    },
+    {
+      "key": "card.set.save_tag",
+      "value": "الأرشيف"
+    },
+    {
+      "key": "card.set.shad_desc",
+      "value": "تفعيل الظلال الشمسية الحية للمسلات والمعابد والنخيل."
+    },
+    {
+      "key": "card.set.shad_tag",
+      "value": "الإضاءة"
+    },
+    {
+      "key": "card.set.slot1",
+      "value": "الخانة 1"
+    },
+    {
+      "key": "card.set.switch_lang",
+      "value": "تبديل اللغة"
+    },
+    {
+      "key": "card.set.uiscale_desc",
+      "value": "يكبّر أو يصغّر الأشرطة والبطاقات والصور لملاءمة الشاشة."
+    },
+    {
+      "key": "card.status.active",
+      "value": "نشط"
+    },
+    {
+      "key": "card.status.chartered",
+      "value": "مؤسّس"
+    },
+    {
+      "key": "card.status.content",
+      "value": "مستقر"
+    },
+    {
+      "key": "card.status.healthy",
+      "value": "سليم"
+    },
+    {
+      "key": "card.status.idle",
+      "value": "راسي"
+    },
+    {
+      "key": "card.status.low_funds",
+      "value": "نقص فضة"
+    },
+    {
+      "key": "card.status.ok",
+      "value": "مستقر"
+    },
+    {
+      "key": "card.status.operational",
+      "value": "قيد التشغيل"
+    },
+    {
+      "key": "card.status.ready",
+      "value": "متاح"
+    },
+    {
+      "key": "card.status.sailing",
+      "value": "في الملاحة"
+    },
+    {
+      "key": "card.tech.active_bonus",
+      "value": "تأثير مفعّل"
+    },
+    {
+      "key": "card.tech.commission",
+      "value": "بحث التقنية"
+    },
+    {
+      "key": "card.tech.locked",
+      "value": "تتطلب تقنية سابقة"
+    },
+    {
+      "key": "card.tech.requires",
+      "value": "تتطلب"
+    },
+    {
+      "key": "card.tech.unlocked",
+      "value": "مُتاحة"
+    },
+    {
+      "key": "card.trd.avail_orig",
+      "value": "المتاح"
+    },
+    {
+      "key": "card.trd.byblos_desc",
+      "value": "إبحار الأسطول التجاري إلى جبيل لمقايضة قمح النيل بخشب الأرز الثمين."
+    },
+    {
+      "key": "card.trd.cedar",
+      "value": "الأرز"
+    },
+    {
+      "key": "card.trd.compare_desc",
+      "value": "أسطول جبيل يجلب 540 دبن مقابل 220 طن قمح (عائد كبير)، وقافلة سيناء تجلب 280 دبن مقابل 80 طناً (أعلى عائد للطن وأقل مخاطرة)."
+    },
+    {
+      "key": "card.trd.compare_title",
+      "value": "مقارنة مسارات التجارة"
+    },
+    {
+      "key": "card.trd.copper",
+      "value": "النحاس"
+    },
+    {
+      "key": "card.trd.cost_risk",
+      "value": "التكلفة/الخطر"
+    },
+    {
+      "key": "card.trd.cycle_route",
+      "value": "تبديل المسار والحمولة"
+    },
+    {
+      "key": "card.trd.deben_per_ton",
+      "value": "دبن/طن"
+    },
+    {
+      "key": "card.trd.dispatch_byblos",
+      "value": "أسطول قمح جبيل"
+    },
+    {
+      "key": "card.trd.dispatch_route",
+      "value": "إطلاق القافلة"
+    },
+    {
+      "key": "card.trd.expected_gain",
+      "value": "العائد"
+    },
+    {
+      "key": "card.trd.fleet_desc",
+      "value": "فلوكات وصنادل الحبوب وسفن الحراسة المبحرة بين طيبة ومنف وبر-رمسيس."
+    },
+    {
+      "key": "card.trd.fleet_title",
+      "value": "الأسطول النيلي الملكي"
+    },
+    {
+      "key": "card.trd.focus_byblos",
+      "value": "معاينة الساحل"
+    },
+    {
+      "key": "card.trd.focus_sinai",
+      "value": "معاينة تمنة"
+    },
+    {
+      "key": "card.trd.gdp",
+      "value": "الناتج"
+    },
+    {
+      "key": "card.trd.in_transit",
+      "value": "في الطريق"
+    },
+    {
+      "key": "card.trd.need_220t",
+      "value": "يتطلب فائض 220 طناً من القمح"
+    },
+    {
+      "key": "card.trd.need_80t",
+      "value": "يتطلب 80 طناً من القمح"
+    },
+    {
+      "key": "card.trd.no_transit",
+      "value": "لا توجد شحنات مرسلة حالياً في المسارات النيلية."
+    },
+    {
+      "key": "card.trd.on_arrival",
+      "value": "عند الوصول"
+    },
+    {
+      "key": "card.trd.open_commerce",
+      "value": "فتح قائمة التجارة"
+    },
+    {
+      "key": "card.trd.origin_silo",
+      "value": "الصومعة الملكية"
+    },
+    {
+      "key": "card.trd.risk_lbl",
+      "value": "مخاطرة"
+    },
+    {
+      "key": "card.trd.river_active",
+      "value": "قيد الإبحار"
+    },
+    {
+      "key": "card.trd.sail_byblos",
+      "value": "إبحار إلى جبيل"
+    },
+    {
+      "key": "card.trd.send_sinai",
+      "value": "إرسال قافلة"
+    },
+    {
+      "key": "card.trd.sinai_desc",
+      "value": "قافلة صحراوية تزود عمال مناجم تمنة بالقمح مقابل سبائك النحاس."
+    },
+    {
+      "key": "card.trd.step_cargo",
+      "value": "4.الحمولة"
+    },
+    {
+      "key": "card.trd.step_dest",
+      "value": "2.الوجهة"
+    },
+    {
+      "key": "card.trd.step_orig",
+      "value": "1.المنطلق"
+    },
+    {
+      "key": "card.trd.step_trans",
+      "value": "3.الوسيلة"
+    },
+    {
+      "key": "card.trd.tracker_title",
+      "value": "الشحنات ومسارات الإمداد النشطة"
+    },
+    {
+      "key": "card.trd.transport_barge",
+      "value": "بارجة نيلية"
+    },
+    {
+      "key": "card.trd.transport_land",
+      "value": "قافلة سيناء البرية"
+    },
+    {
+      "key": "card.trd.transport_ox",
+      "value": "عربة ثيران"
+    },
+    {
+      "key": "card.trd.transport_sea",
+      "value": "أسطول سفن جبيل"
+    },
+    {
+      "key": "card.trd.vessels",
+      "value": "السفن"
+    },
+    {
+      "key": "card.trd.voyage_tag",
+      "value": "مسار بحري"
+    },
+    {
+      "key": "card.trd.vs",
+      "value": "مقابل"
+    },
+    {
+      "key": "card.trd.wheat_price",
+      "value": "سعر القمح"
+    },
+    {
+      "key": "card.trd.wizard_title",
+      "value": "تخطيط مسار تجاري موجّه"
+    },
+    {
+      "key": "card.unit.ton",
+      "value": "طن"
+    },
+    {
+      "key": "card.warn.bottleneck",
+      "value": "نقص مواد البناء"
+    },
+    {
+      "key": "card.warn.low_silo",
+      "value": "عجز في الغلال"
+    },
+    {
+      "key": "card.warn.needs_care",
+      "value": "يحتاج ماء أو بذار"
+    },
+    {
+      "key": "card.warn.needs_drill",
+      "value": "يحتاج تدريباً"
+    },
+    {
+      "key": "card.warn.silo_full",
+      "value": "المخازن شبه ممتلئة"
+    },
+    {
+      "key": "card.warn.unrest",
+      "value": "اضطراب أمني"
+    },
+    {
+      "key": "card.wf.crafts",
+      "value": "حرف"
+    },
+    {
+      "key": "card.wf.employed",
+      "value": "عامل موظف"
+    },
+    {
+      "key": "card.wf.farms",
+      "value": "زراعة"
+    },
+    {
+      "key": "card.wf.focus_agri",
+      "value": "زراعية"
+    },
+    {
+      "key": "card.wf.focus_bal",
+      "value": "متوازنة"
+    },
+    {
+      "key": "card.wf.focus_ind",
+      "value": "صناعية"
+    },
+    {
+      "key": "card.wf.focus_mil",
+      "value": "دفاعية"
+    },
+    {
+      "key": "card.wf.focus_mon",
+      "value": "معمارية"
+    },
+    {
+      "key": "card.wf.focus_trd",
+      "value": "تجارية"
+    },
+    {
+      "key": "card.wf.idle",
+      "value": "متاح"
+    },
+    {
+      "key": "card.wf.priests",
+      "value": "الكهنة"
+    },
+    {
+      "key": "card.wf.scribes",
+      "value": "الكتبة"
+    },
+    {
+      "key": "card.wf.scribes_priests",
+      "value": "كهنة/كتبة"
+    },
+    {
+      "key": "card.wf.shift_focus",
+      "value": "الأولوية"
+    },
+    {
+      "key": "card.wf.soldiers",
+      "value": "جيش"
+    },
+    {
+      "key": "card.wf.title",
+      "value": "ميثاق القوى العاملة الملكي"
+    },
+    {
+      "key": "card.wf.trade_admin",
+      "value": "تجارة/إدارة"
+    },
+    {
+      "key": "card.wf.works",
+      "value": "إنشاء"
+    },
+    {
+      "key": "glossary.ar.Akhet",
+      "value": "موسم الفيضان (يوليو–أكتوبر): تغمر المياه السهول فتودع الطمي ويعمل الفلاحون في بناء الصروح."
+    },
+    {
+      "key": "glossary.ar.Corvée",
+      "value": "خدمة موسمية للري وشق الترع وصيانة المعابد مقابل حصص خبز وجعة ملكية يومية."
+    },
+    {
+      "key": "glossary.ar.Deben",
+      "value": "وحدة وزن وتبادل في المملكة الحديثة (~91 جم نحاس/فضة) لقياس قيم الحبوب والسلع."
+    },
+    {
+      "key": "glossary.ar.Fellah",
+      "value": "الفلاح المصري الذي يفلح أحواض النيل ويشكل العماد السكاني والغذائي للمملكة."
+    },
+    {
+      "key": "glossary.ar.Kemet",
+      "value": "الأرض السوداء: اسم مصر القديم نسبة إلى طمي النيل الخصيب في مقابل الأرض الحمراء الصحراوية."
+    },
+    {
+      "key": "glossary.ar.Ma'at",
+      "value": "العدل والحق والتوازن الكوني الذي يقوم الملك بصيانته ودفع الفوضى والقحط عن البلاد."
+    },
+    {
+      "key": "glossary.ar.Malqaf",
+      "value": "ملقف هوائي مائل على الأسطح لالتقاط نسيم الشمال اللطيف وتبريد المنازل صيفاً."
+    },
+    {
+      "key": "glossary.ar.Peret",
+      "value": "موسم الإنبات والزراعة (نوفمبر–فبراير): تنحسر المياه وتُحرث الأحواض لبذر قمح الإيمر والشعير."
+    },
+    {
+      "key": "glossary.ar.Shaduf",
+      "value": "رافعة يدوية لرفع مياه النيل إلى المدرجات والحقول المرتفعة باستخدام دلو وثقل موازن."
+    },
+    {
+      "key": "glossary.ar.Shemu",
+      "value": "موسم الحصاد وانخفاض النهر (مارس–يونيو): تُحصد الغلال بالمناجل وتُخزن في الصوامع الملكية."
+    },
+    {
+      "key": "glossary.ar.Tabun",
+      "value": "فرن طيني مخروطي في أفنية الدور لخبز الخبز البلدي المصنوع من قمح الإيمر."
+    },
+    {
+      "key": "prev.ag.barley_eff",
+      "value": "يزرع الشعير المقاوم للملوحة في الأحواض النيلية."
+    },
+    {
+      "key": "prev.ag.barley_risk",
+      "value": "أكثر تحملاً للجفاف والملوحة من القمح."
+    },
+    {
+      "key": "prev.ag.relief_eff",
+      "value": "يصرف 50 طن قمح من الصومعة الملكية لتهدئة المجاعة."
+    },
+    {
+      "key": "prev.ag.relief_risk",
+      "value": "يقلل فائض القوافل المتاح للتصدير."
+    },
+    {
+      "key": "prev.ag.sluice_eff",
+      "value": "يرفع منسوب الري ويغسل ملوحة التربة."
+    },
+    {
+      "key": "prev.ag.sluice_risk",
+      "value": "يظهر الأثر الكامل في محصول الموسم القادم."
+    },
+    {
+      "key": "prev.ag.sow_eff",
+      "value": "يخصص عمال الحقل وبذار الإيمر لحصاد وفير."
+    },
+    {
+      "key": "prev.ag.sow_risk",
+      "value": "نقص الرطوبة يضعف الغلة دون فتح القناطر."
+    },
+    {
+      "key": "prev.ag.wheat_eff",
+      "value": "يبذر قمح الإيمر في الأحواض البور المروية."
+    },
+    {
+      "key": "prev.ag.wheat_risk",
+      "value": "غزير الإنتاج في الطمي الرطب وحساس للجفاف."
+    },
+    {
+      "key": "prev.con.civic_eff",
+      "value": "يوسع طاقة الورش والخدمات العامة بالمدينة."
+    },
+    {
+      "key": "prev.con.eff",
+      "value": "يرفع القدرة التخزينية أو الإنتاجية بالمدينة."
+    },
+    {
+      "key": "prev.con.market_eff",
+      "value": "ينشط الحركة التجارية ورسوم الجمارك."
+    },
+    {
+      "key": "prev.con.masons_eff",
+      "value": "يوجّه 50 بنّاءً موسمياً لتسريع وتيرة تشييد الصرح."
+    },
+    {
+      "key": "prev.con.masons_risk",
+      "value": "يزيد استهلاك حصص الحبوب أثناء عمل المحجر."
+    },
+    {
+      "key": "prev.con.risk",
+      "value": "يستنزف جزءاً من الفضة ويتطلب عمال بناء."
+    },
+    {
+      "key": "prev.cul.temple_eff",
+      "value": "يرفع الهيبة الثقافية وعدد الكهنة وعوائد الضيافة."
+    },
+    {
+      "key": "prev.cul.temple_risk",
+      "value": "يضيف 8 دبن كصيانة شهرية للمعبد."
+    },
+    {
+      "key": "prev.dip.envoy_eff",
+      "value": "يفتتح بعثة دبلوماسية رفيعة لرفع الثقة والهيبة الملكية."
+    },
+    {
+      "key": "prev.dip.gift_eff",
+      "value": "يرسل هدية ذهبية بقيمة 120 دبن إلى البلاط الشقيق."
+    },
+    {
+      "key": "prev.dip.gift_risk",
+      "value": "يمهّد لقبول المعاهدات ويزيد حسن النية."
+    },
+    {
+      "key": "prev.dip.pact_eff",
+      "value": "يبرم ميثاق تجارة 180 يوماً ويخفض التعريفة 15%."
+    },
+    {
+      "key": "prev.dip.pact_risk",
+      "value": "يتطلب القبول مستوى ثقة دبلوماسية كافياً."
+    },
+    {
+      "key": "prev.mil.drill_eff",
+      "value": "يرفع الجاهزية القتالية وتماسك صفوف الحرس."
+    },
+    {
+      "key": "prev.mil.drill_risk",
+      "value": "يسبب إرهاقاً مؤقتاً أثناء المناورة لـ14 يوماً."
+    },
+    {
+      "key": "prev.mil.fort_eff",
+      "value": "يبني أبراج مراقبة وخنادق دفاعية على التخوم."
+    },
+    {
+      "key": "prev.mil.fort_risk",
+      "value": "ينفق 140 دبن فضة من الخزانة الحربية."
+    },
+    {
+      "key": "prev.mil.mob_eff",
+      "value": "يرفع تأهب الحامية وتكثيف دوريات التخوم."
+    },
+    {
+      "key": "prev.mil.mob_risk",
+      "value": "يزيد استهلاك التموين أثناء الاستنفار الكامل."
+    },
+    {
+      "key": "prev.mil.rec_eff",
+      "value": "يجنّد 25 رماحاً بالعتاد البرونزي في الفوج."
+    },
+    {
+      "key": "prev.mil.rec_risk",
+      "value": "المجندون الجدد يخفضون متوسط الجاهزية حتى يتدربوا."
+    },
+    {
+      "key": "prev.mil.recruit_eff",
+      "value": "إضافة 25 جندياً مشاة إلى الفوج المختار."
+    },
+    {
+      "key": "prev.mil.recruit_risk",
+      "value": "يزيد استهلاك الخبز ويحتاج لتدريب لاحق."
+    },
+    {
+      "key": "prev.pol.reform_eff",
+      "value": "يعزز استقرار الديوان ويقلص الهدر الإداري."
+    },
+    {
+      "key": "prev.pol.reform_risk",
+      "value": "يتطلب تفويضاً ملكياً عالياً لمواجهة مقاومة الأقاليم."
+    },
+    {
+      "key": "prev.pol.tax15_eff",
+      "value": "يرفع العشور إلى 15% لتمويل الصروح والدفاع."
+    },
+    {
+      "key": "prev.pol.tax15_risk",
+      "value": "الضريبة المرتفعة قد تزيد التذمر وتبطئ التجارة."
+    },
+    {
+      "key": "prev.pol.tax6_eff",
+      "value": "يخفض الضريبة إلى 6% لإنعاش الأسواق ورضا العامة."
+    },
+    {
+      "key": "prev.pol.tax6_risk",
+      "value": "يقلل العائد اليومي للفضة مقارنة بنسبة 15%."
+    },
+    {
+      "key": "prev.pop.relief_eff",
+      "value": "يوزع 50 طناً من الغلال لخفض الجوع والغضب."
+    },
+    {
+      "key": "prev.pop.relief_risk",
+      "value": "ينقص مخزون الصومعة الاحتياطي بمقدار 50 طناً."
+    },
+    {
+      "key": "prev.pop.school_eff",
+      "value": "يخرج الكتبة الملكيين ويفتح مسارات البحث والتقويم."
+    },
+    {
+      "key": "prev.pop.school_risk",
+      "value": "يرتب نفقة إدارية شهرية مستمرة."
+    },
+    {
+      "key": "prev.res.fund_eff",
+      "value": "يموّل منحة بحثية بـ90 دبن في الهندسة والري."
+    },
+    {
+      "key": "prev.res.fund_risk",
+      "value": "يتحقق التقدم البحثي تدريجياً خلال الأشهر القادمة."
+    },
+    {
+      "key": "prev.res.school_eff",
+      "value": "يؤسس ديوان بيت الحياة الدائم للبحث والتوثيق."
+    },
+    {
+      "key": "prev.res.school_risk",
+      "value": "يرتب صيانة إدارية معتدلة كل شهر."
+    },
+    {
+      "key": "prev.time.10d",
+      "value": "~10 أيام براً"
+    },
+    {
+      "key": "prev.time.14d",
+      "value": "~14 يوماً"
+    },
+    {
+      "key": "prev.time.15d",
+      "value": "~15 يوماً إبحاراً"
+    },
+    {
+      "key": "prev.time.30d",
+      "value": "~30 يوماً"
+    },
+    {
+      "key": "prev.time.45d",
+      "value": "~45 يوماً"
+    },
+    {
+      "key": "prev.time.60d",
+      "value": "~60 يوماً"
+    },
+    {
+      "key": "prev.time.85d",
+      "value": "~85 يوماً للحصاد"
+    },
+    {
+      "key": "prev.time.90d",
+      "value": "~90 يوماً للحصاد"
+    },
+    {
+      "key": "prev.time.instant",
+      "value": "فوري"
+    },
+    {
+      "key": "prev.time.now",
+      "value": "فوري"
+    },
+    {
+      "key": "prev.trd.byblos_eff",
+      "value": "يصدر 220 طن قمح ويجلب بضائع وفضة بقيمة +540 دبن."
+    },
+    {
+      "key": "prev.trd.byblos_risk",
+      "value": "تأكد من وفرة مخزون الصومعة قبل التصدير الكبير."
+    },
+    {
+      "key": "prev.trd.mkt_eff",
+      "value": "يوسع دكاكين السوق ويرفع عوائد الجباية."
+    },
+    {
+      "key": "prev.trd.mkt_risk",
+      "value": "يستقطع 100 دبن من الخزانة لتأسيس السوق."
+    },
+    {
+      "key": "prev.trd.risk",
+      "value": "يقلص الاحتياطي المحلي للحبوب؛ راجع توقع الحصاد."
+    },
+    {
+      "key": "prev.trd.sinai_eff",
+      "value": "يزود عمال مناجم تمنع بـ80 طن قمح مقابل +280 دبن نحاس."
+    },
+    {
+      "key": "prev.trd.sinai_risk",
+      "value": "شحنة معتدلة مثالية عند الحفاظ على المخزون."
+    },
+    {
+      "key": "prev.wf.eff",
+      "value": "يعيد توزيع السكان دون ازدواجية نحو القطاع الملكي المختار."
+    },
+    {
+      "key": "prev.wf.risk",
+      "value": "قد تعاني القطاعات الثانوية نقص العمالة عند شح السكان."
+    },
+    {
+      "key": "prog.banner.new_chapter",
+      "value": "فصل جديد من المسيرة"
+    },
+    {
+      "key": "prog.banner.relief",
+      "value": "إغاثة ملكية"
+    },
+    {
+      "key": "prog.banner.task_done",
+      "value": "أُنجزت المهمة"
+    },
+    {
+      "key": "prog.banner.unlocked",
+      "value": "تم فتح"
+    },
+    {
+      "key": "prog.btn.claim",
+      "value": "استلام المكافأة"
+    },
+    {
+      "key": "prog.btn.focus",
+      "value": "انتقال وتركيز"
+    },
+    {
+      "key": "prog.btn.relief",
+      "value": "إغاثة ملكية"
+    },
+    {
+      "key": "prog.ch1.sub",
+      "value": "استطلع ضفاف واسط الفتية وازرع حوضك النيلي الأول."
+    },
+    {
+      "key": "prog.ch1.title",
+      "value": "الفصل ١: المستوطنة الأولى"
+    },
+    {
+      "key": "prog.ch1.village_title",
+      "value": "قرية واسط — ضفاف النيل"
+    },
+    {
+      "key": "prog.ch10.sub",
+      "value": "جنّد الحرس الملكي ودربهم وحصّن الثغور الحدودية."
+    },
+    {
+      "key": "prog.ch10.title",
+      "value": "الفصل ١٠: الأمن والدفاع"
+    },
+    {
+      "key": "prog.ch11.sub",
+      "value": "نسّق بين الورش المتعددة والأحياء الحضرية والحرف المتقدمة."
+    },
+    {
+      "key": "prog.ch11.title",
+      "value": "الفصل ١١: مملكة متكاملة"
+    },
+    {
+      "key": "prog.ch12.sub",
+      "value": "شيّد الصروح الخالدة وتوّج حضارة برونزية مزدهرة."
+    },
+    {
+      "key": "prog.ch12.title",
+      "value": "الفصل ١٢: المملكة الصاعدة"
+    },
+    {
+      "key": "prog.ch2.sub",
+      "value": "نظّف قنوات الري ووسّع الزراعة وشيد صومعة غلال مقببة."
+    },
+    {
+      "key": "prog.ch2.title",
+      "value": "الفصل ٢: الغذاء والمياه"
+    },
+    {
+      "key": "prog.ch3.sub",
+      "value": "شيّد المساكن للأسر المتنامية وعزّز القوى العاملة والزراعة."
+    },
+    {
+      "key": "prog.ch3.title",
+      "value": "الفصل ٣: المساكن والناس"
+    },
+    {
+      "key": "prog.ch4.sub",
+      "value": "اصهر الأدوات النحاسية وخزّن أخشاب الأرز والحجر الجيري للأعمال المدنية."
+    },
+    {
+      "key": "prog.ch4.title",
+      "value": "الفصل ٤: الخشب والحجر والأدوات"
+    },
+    {
+      "key": "prog.ch5.sub",
+      "value": "أنشئ سوق القرية وأرسل أول قافلة نيلية أو صحراوية."
+    },
+    {
+      "key": "prog.ch5.title",
+      "value": "الفصل ٥: الأسواق والتجارة"
+    },
+    {
+      "key": "prog.ch6.sub",
+      "value": "وازن بين الأمن الغذائي والضرائب العادلة والاستقرار العام."
+    },
+    {
+      "key": "prog.ch6.title",
+      "value": "الفصل ٦: الحاجات والنظام"
+    },
+    {
+      "key": "prog.ch7.sub",
+      "value": "أنشئ مدرسة بيت الحياة للكتبة وأتقن التقنيات الأساسية."
+    },
+    {
+      "key": "prog.ch7.title",
+      "value": "الفصل ٧: التعليم والتقنية"
+    },
+    {
+      "key": "prog.ch8.sub",
+      "value": "شيّد معبداً مقدساً واجمع السكان في الأعياد النيلية."
+    },
+    {
+      "key": "prog.ch8.title",
+      "value": "الفصل ٨: الثقافة والمعابد"
+    },
+    {
+      "key": "prog.ch9.sub",
+      "value": "أرسل السفراء الملكيين وأبرم المواثيق التجارية مع جبيل."
+    },
+    {
+      "key": "prog.ch9.title",
+      "value": "الفصل ٩: الشبكات والدبلوماسية"
+    },
+    {
+      "key": "prog.chapter",
+      "value": "الفصل"
+    },
+    {
+      "key": "prog.chronicle_done",
+      "value": "اكتملت الفصول الاثنا عشر!"
+    },
+    {
+      "key": "prog.chronicle_done_sub",
+      "value": "استمتع بإدارة مملكتك البرونزية بحرية كاملة."
+    },
+    {
+      "key": "prog.con.housing",
+      "value": "مساكن العمال الطينية"
+    },
+    {
+      "key": "prog.con.housing_desc",
+      "value": "يوسّع سعة المساكن العائلية ويمنع الاكتظاظ الحضري."
+    },
+    {
+      "key": "prog.diff.challenging",
+      "value": "صعب"
+    },
+    {
+      "key": "prog.diff.relaxed",
+      "value": "ميسّر"
+    },
+    {
+      "key": "prog.diff.standard",
+      "value": "قياسي"
+    },
+    {
+      "key": "prog.feat.cul",
+      "value": "المعابد والأعياد"
+    },
+    {
+      "key": "prog.feat.diplo",
+      "value": "الدبلوماسية والسفراء"
+    },
+    {
+      "key": "prog.feat.gov",
+      "value": "الديوان والضرائب"
+    },
+    {
+      "key": "prog.feat.irrig",
+      "value": "الري وزراعة الشعير"
+    },
+    {
+      "key": "prog.feat.mon",
+      "value": "الصروح الملكية"
+    },
+    {
+      "key": "prog.feat.res",
+      "value": "الكتبة والبحوث"
+    },
+    {
+      "key": "prog.health.alert_body",
+      "value": "تراجعت احتياطيات المستوطنة إلى مستوى حرج."
+    },
+    {
+      "key": "prog.health.alert_hdr",
+      "value": "إنذار اقتصادي ملكي"
+    },
+    {
+      "key": "prog.health.l0",
+      "value": "مستقر (مستوى ٠)"
+    },
+    {
+      "key": "prog.health.l1",
+      "value": "يتطلب متابعة (مستوى ١)"
+    },
+    {
+      "key": "prog.health.l2",
+      "value": "تعافٍ موجّه (مستوى ٢)"
+    },
+    {
+      "key": "prog.health.l3",
+      "value": "طوارئ وإغاثة (مستوى ٣)"
+    },
+    {
+      "key": "prog.how_prefix",
+      "value": "التالي"
+    },
+    {
+      "key": "prog.mode.guided",
+      "value": "الحملة الموجّهة"
+    },
+    {
+      "key": "prog.mode.guided_hint",
+      "value": "ابدأ كقرية نيلية متواضعة واكتشف الزراعة والحرف والتجارة والدبلوماسية تدريجياً عبر ١٢ فصلاً."
+    },
+    {
+      "key": "prog.mode.guided_rec",
+      "value": "الحملة الموجّهة (موصى به)"
+    },
+    {
+      "key": "prog.mode.sandbox",
+      "value": "الوضع الحر (ساندبوكس)"
+    },
+    {
+      "key": "prog.mode.sandbox_hint",
+      "value": "مملكة برونزية مكتملة تتيح جميع الأنظمة المدنية والتجارية والدبلوماسية والعسكرية منذ البداية."
+    },
+    {
+      "key": "prog.ms.commerce",
+      "value": "نهضة التجارة النيلية"
+    },
+    {
+      "key": "prog.ms.culture",
+      "value": "المعابد المقدسة في واسط"
+    },
+    {
+      "key": "prog.ms.defense",
+      "value": "درع حدود النيل"
+    },
+    {
+      "key": "prog.ms.governance",
+      "value": "ترسيخ نظام الماعت والإدارة"
+    },
+    {
+      "key": "prog.ms.granary",
+      "value": "إنجاز الصوامع الملكية المقببة"
+    },
+    {
+      "key": "prog.ms.sovereign",
+      "value": "تاج الأرضين المزدهر"
+    },
+    {
+      "key": "prog.opt_barley.desc",
+      "value": "ازرع الشعير في حوض جاف واحد على الأقل لتأمين المحصول وقت الجفاف."
+    },
+    {
+      "key": "prog.opt_barley.how",
+      "value": "ازرع الشعير السداسي من قائمة الزراعة."
+    },
+    {
+      "key": "prog.opt_barley.title",
+      "value": "اختياري: زراعة الشعير المقاوم"
+    },
+    {
+      "key": "prog.opt_barley.why",
+      "value": "يتحمل الشعير التربة المالحة والجافة أكثر من القمح."
+    },
+    {
+      "key": "prog.opt_sothic.desc",
+      "value": "موّل جلسات الكتبة أو اعتمد الإدارة الهيروغليفية وتقويم سوتيس."
+    },
+    {
+      "key": "prog.opt_sothic.how",
+      "value": "موّل أبحاث البرديات في قسم الكتبة."
+    },
+    {
+      "key": "prog.opt_sothic.title",
+      "value": "اختياري: رفع المعرفة لـ ١٨٪+"
+    },
+    {
+      "key": "prog.opt_sothic.why",
+      "value": "زيادة المتعلمين تسرّع جميع الأبحاث القادمة."
+    },
+    {
+      "key": "prog.opt_vault.desc",
+      "value": "اجمع 400 طن قمح في الصوامع و400 دبن فضة في الخزانة في آن واحد."
+    },
+    {
+      "key": "prog.opt_vault.how",
+      "value": "اجمع ٤٠٠ طن غلال و٤٠٠ دبن فضة معاً."
+    },
+    {
+      "key": "prog.opt_vault.title",
+      "value": "اختياري: احتياطي ٤٠٠/٤٠٠"
+    },
+    {
+      "key": "prog.opt_vault.why",
+      "value": "تحمي الاحتياطيات الكبرى المملكة من سنوات الجفاف."
+    },
+    {
+      "key": "prog.optional",
+      "value": "اختيارية"
+    },
+    {
+      "key": "prog.path_title",
+      "value": "مسيرة الحضارة"
+    },
+    {
+      "key": "prog.rec_chain.desc",
+      "value": "زوّد الورش المتوقفة بالنحاس أو الخشب عبر الإغاثة أو التعدين أو التجارة."
+    },
+    {
+      "key": "prog.rec_chain.how",
+      "value": "استدع الإغاثة الملكية أو استورد النحاس والخشب."
+    },
+    {
+      "key": "prog.rec_chain.title",
+      "value": "طوارئ: تشغيل الورش المتوقفة"
+    },
+    {
+      "key": "prog.rec_chain.why",
+      "value": "توقف المصاهر يقطع إنتاج الأدوات البرونزية."
+    },
+    {
+      "key": "prog.rec_food.desc",
+      "value": "ازرع الأحواض البور أو اطلب الإغاثة الملكية لإعادة المخزون فوق 60 طناً."
+    },
+    {
+      "key": "prog.rec_food.how",
+      "value": "ازرع حقول القمح أو اطلب الإغاثة الملكية."
+    },
+    {
+      "key": "prog.rec_food.title",
+      "value": "طوارئ: تأمين الغذاء"
+    },
+    {
+      "key": "prog.rec_food.why",
+      "value": "انخفاض المخزون يهدد بالمجاعة والاضطرابات."
+    },
+    {
+      "key": "prog.rec_silver.desc",
+      "value": "استعد السيولة فوق 60 دبن عبر القوافل أو الضرائب أو الإغاثة الملكية."
+    },
+    {
+      "key": "prog.rec_silver.how",
+      "value": "اطلب الإغاثة الملكية أو أرسل قافلة تجارية."
+    },
+    {
+      "key": "prog.rec_silver.title",
+      "value": "طوارئ: إنقاذ الخزانة"
+    },
+    {
+      "key": "prog.rec_silver.why",
+      "value": "نضوب الفضة يعطّل الصيانة والبحث العلمي."
+    },
+    {
+      "key": "prog.rec_unrest.desc",
+      "value": "اخفض السخط الشعبي دون 35٪ عبر إغاثة القمح أو خفض الضرائب أو الاحتفالات."
+    },
+    {
+      "key": "prog.rec_unrest.how",
+      "value": "أفرج عن الحبوب أو خفّض الضرائب فوراً."
+    },
+    {
+      "key": "prog.rec_unrest.title",
+      "value": "طوارئ: تهدئة الاضطرابات"
+    },
+    {
+      "key": "prog.rec_unrest.why",
+      "value": "ارتفاع السخط يضعف الاستقرار والإنتاج."
+    },
+    {
+      "key": "prog.relief.banner_body",
+      "value": "وصول إمدادات الإغاثة الطارئة لتثبيت مخزون القرية."
+    },
+    {
+      "key": "prog.relief.card_title",
+      "value": "صحة الاقتصاد والإغاثة الملكية"
+    },
+    {
+      "key": "prog.relief.cd",
+      "value": "الإغاثة"
+    },
+    {
+      "key": "prog.relief.delivered_title",
+      "value": "وصلت قافلة الإغاثة الملكية العاجلة"
+    },
+    {
+      "key": "prog.relief.left",
+      "value": "حزم الإغاثة"
+    },
+    {
+      "key": "prog.relief.ok_desc",
+      "value": "مخزون الغذاء والخزانة والورش تعمل بانتظام دون أزمات."
+    },
+    {
+      "key": "prog.relief.reserved",
+      "value": "الوضع مستقر"
+    },
+    {
+      "key": "prog.relief.toast_ok",
+      "value": "وصلت قافلة الإغاثة الملكية العاجلة!"
+    },
+    {
+      "key": "prog.relief.urgent",
+      "value": "استشفاء"
+    },
+    {
+      "key": "prog.relief.used",
+      "value": "استُنفدت"
+    },
+    {
+      "key": "prog.relief.warn_desc",
+      "value": "يوجد نقص حقيقي في القوت أو الخزانة أو المواد. اطلب الإغاثة الملكية عند الحاجة."
+    },
+    {
+      "key": "prog.reward.artisans",
+      "value": "حرفياً"
+    },
+    {
+      "key": "prog.reward.citizens",
+      "value": "مواطناً"
+    },
+    {
+      "key": "prog.reward.crowned",
+      "value": "تتويج المملكة المزدهرة!"
+    },
+    {
+      "key": "prog.reward.legitimacy",
+      "value": "شرعية"
+    },
+    {
+      "key": "prog.reward.literacy",
+      "value": "محو الأمية"
+    },
+    {
+      "key": "prog.reward.research",
+      "value": "تقدم بحثي"
+    },
+    {
+      "key": "prog.reward.scribes",
+      "value": "كاتباً"
+    },
+    {
+      "key": "prog.reward.stability",
+      "value": "استقرار"
+    },
+    {
+      "key": "prog.reward.unlocks",
+      "value": "يفتح"
+    },
+    {
+      "key": "prog.reward.unrest",
+      "value": "سخط"
+    },
+    {
+      "key": "prog.runway",
+      "value": "كفاية القوت"
+    },
+    {
+      "key": "prog.set.mode_desc",
+      "value": "ابدأ قرية الحملة الموجّهة الجديدة (١٢ فصلاً) أو مملكة حرة."
+    },
+    {
+      "key": "prog.set.mode_title",
+      "value": "نمط الحملة وبداية جديدة"
+    },
+    {
+      "key": "prog.set.qa_desc",
+      "value": "يكشف مؤقتاً القوائم والعدسات المغلقة للمعاينة دون تزييف التقدم."
+    },
+    {
+      "key": "prog.set.qa_hide",
+      "value": "إعادة التدرج"
+    },
+    {
+      "key": "prog.set.qa_show",
+      "value": "كشف الكل"
+    },
+    {
+      "key": "prog.set.qa_tag",
+      "value": "فحص"
+    },
+    {
+      "key": "prog.set.qa_title",
+      "value": "أداة الفحص: كشف كل الأنظمة"
+    },
+    {
+      "key": "prog.set.start_guided",
+      "value": "حملة موجّهة"
+    },
+    {
+      "key": "prog.set.start_sandbox",
+      "value": "وضع حر"
+    },
+    {
+      "key": "prog.t10_1.desc",
+      "value": "جنّد رماحة إضافيين لحماية طرق القوافل والوصول إلى 75 جندياً فأكثر."
+    },
+    {
+      "key": "prog.t10_1.how",
+      "value": "افتح الجيش وجنّد رماحة جدداً."
+    },
+    {
+      "key": "prog.t10_1.title",
+      "value": "حشد ٧٥ حارساً نظامياً"
+    },
+    {
+      "key": "prog.t10_1.why",
+      "value": "يردع الجند النظاميون الغارات ويحمون القوافل."
+    },
+    {
+      "key": "prog.t10_2.desc",
+      "value": "درّب الجنود لجاهزية 70٪ فأكثر وشيّد تحصينات الحدود."
+    },
+    {
+      "key": "prog.t10_2.how",
+      "value": "درّب الفوج وحصّن المعسكر في قائمة الجيش."
+    },
+    {
+      "key": "prog.t10_2.title",
+      "value": "تدريب الفوج وتحصين الثغر"
+    },
+    {
+      "key": "prog.t10_2.why",
+      "value": "الجند المدربون والحصون يحفظون أمن المملكة."
+    },
+    {
+      "key": "prog.t11_1.desc",
+      "value": "حافظ على 700 نسمة و180 طن قمح وورشتين حرفيتين نشطتين على الأقل."
+    },
+    {
+      "key": "prog.t11_1.how",
+      "value": "حقق ٧٠٠ نسمة و١٨٠ طن حبوب وورشتين عاملتين."
+    },
+    {
+      "key": "prog.t11_1.title",
+      "value": "إعالة ٧٠٠+ نسمة والورش"
+    },
+    {
+      "key": "prog.t11_1.why",
+      "value": "تزدهر المملكة المتوازنة في الحقول والورش معاً."
+    },
+    {
+      "key": "prog.t11_2.desc",
+      "value": "أتمّ تقنيتين على الأقل ووسّع مشاريعك العمرانية عبر الأحياء."
+    },
+    {
+      "key": "prog.t11_2.how",
+      "value": "أتمم بحثاً واعتماد تقنية ثانية."
+    },
+    {
+      "key": "prog.t11_2.title",
+      "value": "اعتماد تقنيتين برونزيتين"
+    },
+    {
+      "key": "prog.t11_2.why",
+      "value": "العمق التقني يميّز المملكة المتقدمة."
+    },
+    {
+      "key": "prog.t12_1.desc",
+      "value": "أمر بتشييد أو تمويل صرح حجري ملكي خالد أو مجمع معابد."
+    },
+    {
+      "key": "prog.t12_1.how",
+      "value": "افتح البناء وموّل مشروع الصرح الملكي."
+    },
+    {
+      "key": "prog.t12_1.title",
+      "value": "تشييد صرح ملكي خالد"
+    },
+    {
+      "key": "prog.t12_1.why",
+      "value": "تجمع الصروح الحجرية القوى العاملة والهيبة الملكية."
+    },
+    {
+      "key": "prog.t12_2.desc",
+      "value": "حقق 850 نسمة و350 دبن واستقراراً 70٪ مع تجارة ودفاع نشطين."
+    },
+    {
+      "key": "prog.t12_2.how",
+      "value": "حقق ٨٥٠ نسمة و٣٥٠ دبن واستقرار ٧٠٪+ و٧٥ جندياً."
+    },
+    {
+      "key": "prog.t12_2.title",
+      "value": "تتويج الحضارة المزدهرة"
+    },
+    {
+      "key": "prog.t12_2.why",
+      "value": "أصبحت مستوطنتك مملكة برونزية راسخة الأركان."
+    },
+    {
+      "key": "prog.t1_1.desc",
+      "value": "تفقّد قريتك ودع تقويم النيل يتقدم ليوم واحد على الأقل."
+    },
+    {
+      "key": "prog.t1_1.how",
+      "value": "اضغط ١x أو +١ يوم في الشريط العلوي."
+    },
+    {
+      "key": "prog.t1_1.title",
+      "value": "استطلع واسط وابدأ السجل"
+    },
+    {
+      "key": "prog.t1_1.why",
+      "value": "ينبغي على الحاكم تفقد التوقيت النيلي ومخزون القرية أولاً."
+    },
+    {
+      "key": "prog.t1_2.desc",
+      "value": "وجّه القرويين لزراعة قمح الإيمر في حوض خصب على سهل النيل."
+    },
+    {
+      "key": "prog.t1_2.how",
+      "value": "افتح الزراعة واضغط بذار قمح الإيمر."
+    },
+    {
+      "key": "prog.t1_2.title",
+      "value": "ازرع حقل قمح الإيمر الأول"
+    },
+    {
+      "key": "prog.t1_2.why",
+      "value": "الطمي غير المزروع لا ينبت غلة؛ البذار المبكر يؤمّن القوت."
+    },
+    {
+      "key": "prog.t2_1.desc",
+      "value": "احرص على زراعة حوضين زراعيين على الأقل بالمحاصيل."
+    },
+    {
+      "key": "prog.t2_1.how",
+      "value": "انتقل للحوض رقم ٢ في الزراعة وازرعه."
+    },
+    {
+      "key": "prog.t2_1.title",
+      "value": "ازرع حوضين نيليين نشطين"
+    },
+    {
+      "key": "prog.t2_1.why",
+      "value": "لا يكفي حقل واحد لإعالة القرية عند شح الفيضان."
+    },
+    {
+      "key": "prog.t2_2.desc",
+      "value": "افتح قنطرة ري أو طوّر وصول المياه للحفاظ على رطوبة الطمي."
+    },
+    {
+      "key": "prog.t2_2.how",
+      "value": "افتح الزراعة واضغط فتح قناطر الري."
+    },
+    {
+      "key": "prog.t2_2.title",
+      "value": "افتح قناطر الري الحوضي"
+    },
+    {
+      "key": "prog.t2_2.why",
+      "value": "قنوات الشادوف تضاعف موثوقية الحصاد وتقلل الملوحة."
+    },
+    {
+      "key": "prog.t2_3.desc",
+      "value": "شيّد أو وسّع مخازن الصوامع في قائمة البناء لحفظ الغلال من التلف."
+    },
+    {
+      "key": "prog.t2_3.how",
+      "value": "افتح البناء وشيّد الصومعة الملكية."
+    },
+    {
+      "key": "prog.t2_3.title",
+      "value": "ابنِ صومعة غلال مقببة"
+    },
+    {
+      "key": "prog.t2_3.why",
+      "value": "تحمي الصوامع المقببة فائض القمح من التلف والجفاف."
+    },
+    {
+      "key": "prog.t3_1.desc",
+      "value": "شيّد مساكن طوبية في قائمة البناء لاستيعاب الأسر الوافدة."
+    },
+    {
+      "key": "prog.t3_1.how",
+      "value": "افتح البناء وشيّد مساكن العمال."
+    },
+    {
+      "key": "prog.t3_1.title",
+      "value": "توسيع المساكن الطينية"
+    },
+    {
+      "key": "prog.t3_1.why",
+      "value": "توفر المساكن الكافية نمواً سكانياً وصحة للعمال."
+    },
+    {
+      "key": "prog.t3_2.desc",
+      "value": "نمِّ سكان قريتك وثبّت حصص الغلال اليومية."
+    },
+    {
+      "key": "prog.t3_2.how",
+      "value": "حافظ على وفرة الغلال وتابع نمو السكان."
+    },
+    {
+      "key": "prog.t3_2.title",
+      "value": "الوصول إلى ٥٦٠ مواطناً"
+    },
+    {
+      "key": "prog.t3_2.why",
+      "value": "يتيح السكان الأكثر تشغيل الحقول والمصاهر معاً."
+    },
+    {
+      "key": "prog.t4_1.desc",
+      "value": "ادعم الورش الحرفية أو اجمع 15 طناً من أدوات وسبائك البرونز."
+    },
+    {
+      "key": "prog.t4_1.how",
+      "value": "موّل أو ابنِ مسبك البرونز من البناء."
+    },
+    {
+      "key": "prog.t4_1.title",
+      "value": "تشغيل مسبك النحاس الملكي"
+    },
+    {
+      "key": "prog.t4_1.why",
+      "value": "ترفع أدوات البرونز إنتاج الحرفيين والبناء."
+    },
+    {
+      "key": "prog.t4_2.desc",
+      "value": "وفّر مخزوناً من أخشاب الأرز والحجر الجيري في السوق المحلي."
+    },
+    {
+      "key": "prog.t4_2.how",
+      "value": "راكم ٤٥ طن أخشاب و٤٥ طن حجر في السوق."
+    },
+    {
+      "key": "prog.t4_2.title",
+      "value": "تخزين الخشب والحجر"
+    },
+    {
+      "key": "prog.t4_2.why",
+      "value": "تحتاج الأسواق والموانئ والمعابد إلى خشب الأرز والحجر."
+    },
+    {
+      "key": "prog.t5_1.desc",
+      "value": "أسس سوقاً منظماً في قائمة التجارة أو البناء."
+    },
+    {
+      "key": "prog.t5_1.how",
+      "value": "افتح التجارة واضغط تأسيس السوق."
+    },
+    {
+      "key": "prog.t5_1.title",
+      "value": "افتتاح سوق القرية"
+    },
+    {
+      "key": "prog.t5_1.why",
+      "value": "ينشّط السوق تبادل السلع ويزيد عوائد الجمارك."
+    },
+    {
+      "key": "prog.t5_2.desc",
+      "value": "أرسل قافلة حبوب أو سلع إقليمية عبر النيل أو طريق سيناء."
+    },
+    {
+      "key": "prog.t5_2.how",
+      "value": "أرسل قافلة سيناء أو شحنة من التجارة."
+    },
+    {
+      "key": "prog.t5_2.title",
+      "value": "إرسال أول قافلة تجارية"
+    },
+    {
+      "key": "prog.t5_2.why",
+      "value": "تحول القوافل فائض القمح إلى فضة ونحاس."
+    },
+    {
+      "key": "prog.t6_1.desc",
+      "value": "حافظ على انخفاض السخط الشعبي وبقاء احتياطي الصومعة فوق 120 طناً."
+    },
+    {
+      "key": "prog.t6_1.how",
+      "value": "حافظ على الاستقرار ٦٨٪+ والمخزون ١٢٠ طن+."
+    },
+    {
+      "key": "prog.t6_1.title",
+      "value": "تعزيز الاستقرار والغذاء"
+    },
+    {
+      "key": "prog.t6_1.why",
+      "value": "الرعية الراضية تنتج باستقرار وتلتزم بالجباية."
+    },
+    {
+      "key": "prog.t6_2.desc",
+      "value": "عدّل سياسة الضرائب أو سنّ إصلاحاً إدارياً في الديوان الملكي."
+    },
+    {
+      "key": "prog.t6_2.how",
+      "value": "افتح المملكة -> الديوان وعدّل الضرائب أو سنّ إصلاحاً."
+    },
+    {
+      "key": "prog.t6_2.title",
+      "value": "سنّ سياسة مالية أو إصلاح"
+    },
+    {
+      "key": "prog.t6_2.why",
+      "value": "الضرائب المتوازنة تموّل الدولة دون إرهاق الفلاحين."
+    },
+    {
+      "key": "prog.t7_1.desc",
+      "value": "أسس مدرسة بيت الحياة للكتبة لتدريب الإداريين والباحثين."
+    },
+    {
+      "key": "prog.t7_1.how",
+      "value": "افتح المملكة -> الكتبة وأسس بيت الحياة."
+    },
+    {
+      "key": "prog.t7_1.title",
+      "value": "تأسيس مدرسة بيت الحياة"
+    },
+    {
+      "key": "prog.t7_1.why",
+      "value": "يرفع الكتبة كفاءة البحث العلمي وإدارة الصوامع."
+    },
+    {
+      "key": "prog.t7_2.desc",
+      "value": "موّل وأتمّ اعتماد أول تقنية من تقنيات العصر البرونزي."
+    },
+    {
+      "key": "prog.t7_2.how",
+      "value": "افتح الكتبة وموّل البحث ثم اعتمد تقنية جاهزة."
+    },
+    {
+      "key": "prog.t7_2.title",
+      "value": "إقرار أول تقنية برونزية"
+    },
+    {
+      "key": "prog.t7_2.why",
+      "value": "التقنيات المعتمدة ترفع إنتاج الحقول والورش دائماً."
+    },
+    {
+      "key": "prog.t8_1.desc",
+      "value": "شيّد معبداً مقدساً لترسيخ الإشعاع الروحي وهيبة المدينة."
+    },
+    {
+      "key": "prog.t8_1.how",
+      "value": "افتح البناء أو الديوان وشيد معبداً مقدساً."
+    },
+    {
+      "key": "prog.t8_1.title",
+      "value": "تشييد معبد مقدس"
+    },
+    {
+      "key": "prog.t8_1.why",
+      "value": "المعابد تعزز الشرعية الملكية والوحدة الروحية."
+    },
+    {
+      "key": "prog.t8_2.desc",
+      "value": "ارعَ احتفالاً مقدساً للنيل أو الحصاد لتعزيز وحدة السكان."
+    },
+    {
+      "key": "prog.t8_2.how",
+      "value": "افتح الديوان وأقم احتفالاً دينياً."
+    },
+    {
+      "key": "prog.t8_2.title",
+      "value": "رعاية عيد نيلي مقدس"
+    },
+    {
+      "key": "prog.t8_2.why",
+      "value": "تخفف الأعياد التذمر الشعبي وترفع الهيبة الثقافية."
+    },
+    {
+      "key": "prog.t9_1.desc",
+      "value": "افتح القنوات الدبلوماسية مع جبيل أو بر رمسيس أو تمنع عبر مبعوث أو هدية."
+    },
+    {
+      "key": "prog.t9_1.how",
+      "value": "افتح التجارة -> الدبلوماسية وأرسل مبعوثاً."
+    },
+    {
+      "key": "prog.t9_1.title",
+      "value": "إيفاد سفير ملكي للخارج"
+    },
+    {
+      "key": "prog.t9_1.why",
+      "value": "تضمن العلاقات الطيبة الممرات البحرية ومناجم النحاس."
+    },
+    {
+      "key": "prog.t9_2.desc",
+      "value": "وقّع ميثاقاً تجارياً ثنائياً وأرسل شحنة بحرية أو قافلة إضافية."
+    },
+    {
+      "key": "prog.t9_2.how",
+      "value": "اقترح ميثاقاً تجارياً وأرسل رحلتين تجاريتين."
+    },
+    {
+      "key": "prog.t9_2.title",
+      "value": "توقيع ميثاق تجاري وإبحار"
+    },
+    {
+      "key": "prog.t9_2.why",
+      "value": "تخفض الاتفاقيات الجمارك وتوسّع تجارة الأرز."
+    },
+    {
+      "key": "prog.tasks",
+      "value": "المهام"
+    },
+    {
+      "key": "prog.toast.claimed",
+      "value": "تم استلام مكافأة المهمة!"
+    },
+    {
+      "key": "prog.toast.guided_started",
+      "value": "بدأت الحملة الموجّهة الجديدة."
+    },
+    {
+      "key": "prog.toast.qa_toggled",
+      "value": "تم تبديل إظهار الأنظمة."
+    },
+    {
+      "key": "prog.toast.sandbox_started",
+      "value": "بدأ الوضع الحر الجديد."
+    },
+    {
+      "key": "prog.unit.day_short",
+      "value": "ي"
+    },
+    {
+      "key": "prog.unit.meter_short",
+      "value": "م"
+    },
+    {
+      "key": "prog.unlocked_lbl",
+      "value": "الأنظمة"
+    },
+    {
+      "key": "ui.adv.bottleneck_title",
+      "value": "اختناق إمدادات الورش"
+    },
+    {
+      "key": "ui.adv.diplo_opp",
+      "value": "فرصة: تعزيز معاهدة جبيل"
+    },
+    {
+      "key": "ui.adv.dry_title",
+      "value": "تحذير: جفاف تربة الحقل"
+    },
+    {
+      "key": "ui.adv.famine_title",
+      "value": "أزمة: نفاد مخزون الصوامع"
+    },
+    {
+      "key": "ui.adv.food_low_title",
+      "value": "تحذير: انخفاض مخزون الغلال"
+    },
+    {
+      "key": "ui.adv.high_flood",
+      "value": "تنبيه: ارتفاع منسوب الفيضان"
+    },
+    {
+      "key": "ui.adv.infra_title",
+      "value": "تنبيه: صيانة القناطر والري"
+    },
+    {
+      "key": "ui.adv.inspect_btn",
+      "value": "معاينة وتنفيذ"
+    },
+    {
+      "key": "ui.adv.low_flood",
+      "value": "تحذير: فيضان نيلي ضعيف"
+    },
+    {
+      "key": "ui.adv.mil_ready_title",
+      "value": "تنبيه: تدريب وجاهزية الفوج"
+    },
+    {
+      "key": "ui.adv.mil_threat_title",
+      "value": "تحذير: هشاشة التخوم الحدودية"
+    },
+    {
+      "key": "ui.adv.needs_gap",
+      "value": "حاجات الأسر تتطلب اهتماماً"
+    },
+    {
+      "key": "ui.adv.next_btn",
+      "value": "التالي / تخطي"
+    },
+    {
+      "key": "ui.adv.opp_badge",
+      "value": "فرصة"
+    },
+    {
+      "key": "ui.adv.pending_dec_title",
+      "value": "عريضة ملكية بانتظار الختم"
+    },
+    {
+      "key": "ui.adv.royal_relief_title",
+      "value": "توفر الإغاثة الملكية العاجلة"
+    },
+    {
+      "key": "ui.adv.settlement_evol",
+      "value": "معلم الارتقاء العمراني"
+    },
+    {
+      "key": "ui.adv.sinai_opp",
+      "value": "فرصة: قافلة نحاس سيناء"
+    },
+    {
+      "key": "ui.adv.tech_idle",
+      "value": "بيت الحياة بانتظار مرسوم البحث"
+    },
+    {
+      "key": "ui.adv.unrest_title",
+      "value": "تحذير: اضطراب داخلي"
+    },
+    {
+      "key": "ui.adv.urgent_badge",
+      "value": "عاجل"
+    },
+    {
+      "key": "ui.adv.watch_badge",
+      "value": "تنبيه"
+    },
+    {
+      "key": "ui.advisor.construct_btn",
+      "value": "بناء صومعة"
+    },
+    {
+      "key": "ui.advisor.construct_obj",
+      "value": "ابنِ مخازن جديدة لحماية فائض المحصول من التلف."
+    },
+    {
+      "key": "ui.advisor.construct_title",
+      "value": "2. التوسع العمراني: وسّع صوامع الغلال الملكية"
+    },
+    {
+      "key": "ui.advisor.farmland_btn",
+      "value": "زراعة الحقل"
+    },
+    {
+      "key": "ui.advisor.farmland_obj",
+      "value": "اختر حقلًا أو افتح الزراعة لبذر القمح أو الشعير."
+    },
+    {
+      "key": "ui.advisor.farmland_title",
+      "value": "1. أراضي النيل: ازرع الأحواض قبل انحسار الفيضان"
+    },
+    {
+      "key": "ui.advisor.pop_btn",
+      "value": "مدرسة الكتبة"
+    },
+    {
+      "key": "ui.advisor.pop_obj",
+      "value": "تفقّد أحوال سكان طيبة وأنشئ دارًا لتعليم الكتبة."
+    },
+    {
+      "key": "ui.advisor.pop_title",
+      "value": "3. الرعية والكتبة: افتح مدرسة بيت الحياة للكتبة"
+    },
+    {
+      "key": "ui.advisor.sandbox_obj",
+      "value": "الصوامع عامرة · قنوات الري تجري · لك كامل حرية الحكم"
+    },
+    {
+      "key": "ui.advisor.sandbox_title",
+      "value": "الحكم الملكي الحر — طيبة · الوضع المفتوح نشط"
+    },
+    {
+      "key": "ui.advisor.skip",
+      "value": "لعب حر"
+    },
+    {
+      "key": "ui.advisor.trade_btn",
+      "value": "ميناء النيل"
+    },
+    {
+      "key": "ui.advisor.trade_obj",
+      "value": "صدّر فائض الحبوب عبر النيل لجلب النحاس وخشب الأرز."
+    },
+    {
+      "key": "ui.advisor.trade_title",
+      "value": "4. التجارة النيلية: أرسل قافلة تجارية إلى جبيل"
+    },
+    {
+      "key": "ui.cam.home",
+      "value": "عودة"
+    },
+    {
+      "key": "ui.cam.rotate",
+      "value": "دور"
+    },
+    {
+      "key": "ui.chron.tab_goals",
+      "value": "الأهداف والأقاليم"
+    },
+    {
+      "key": "ui.chron.tab_history",
+      "value": "الحوليات والأسباب"
+    },
+    {
+      "key": "ui.chronicle.empty",
+      "value": "تنتظر الحوليات المراسيم الملكية ومواسم الفيضان."
+    },
+    {
+      "key": "ui.chronicle.recent_hdr",
+      "value": "أحدث الوقائع"
+    },
+    {
+      "key": "ui.chronicle.title",
+      "value": "الحوليات الملكية وتحليل الأسباب"
+    },
+    {
+      "key": "ui.chronicle.why_grain",
+      "value": "لماذا؟ القمح والفيضان"
+    },
+    {
+      "key": "ui.chronicle.why_grain_btn",
+      "value": "لماذا؟ سعر القمح"
+    },
+    {
+      "key": "ui.chronicle.why_hdr",
+      "value": "لماذا؟ التحليل السببي"
+    },
+    {
+      "key": "ui.chronicle.why_legit",
+      "value": "لماذا؟ شرعية العرش"
+    },
+    {
+      "key": "ui.chronicle.why_legit_btn",
+      "value": "لماذا؟ الشرعية"
+    },
+    {
+      "key": "ui.city.byblos",
+      "value": "جبيل"
+    },
+    {
+      "key": "ui.city.byblos_full",
+      "value": "جبيل (ميناء الأرز)"
+    },
+    {
+      "key": "ui.city.fayum",
+      "value": "واحة الفيوم"
+    },
+    {
+      "key": "ui.city.fayum_full",
+      "value": "واحة الفيوم (بحيرة موريس)"
+    },
+    {
+      "key": "ui.city.memphis",
+      "value": "ممفيس"
+    },
+    {
+      "key": "ui.city.memphis_full",
+      "value": "ممفيس وسقارة"
+    },
+    {
+      "key": "ui.city.ramses",
+      "value": "بر رعمسيس"
+    },
+    {
+      "key": "ui.city.ramses_full",
+      "value": "بر رمسيس (الدلتا)"
+    },
+    {
+      "key": "ui.city.thebes",
+      "value": "طيبة (واست)"
+    },
+    {
+      "key": "ui.city.timna",
+      "value": "تمنة"
+    },
+    {
+      "key": "ui.city.timna_full",
+      "value": "تمنع (مناجم سيناء)"
+    },
+    {
+      "key": "ui.commerce.grain_price",
+      "value": "سعر القمح الفوري"
+    },
+    {
+      "key": "ui.commerce.market_btn",
+      "value": "ترخيص سوق محلي جديد (100 دبن)"
+    },
+    {
+      "key": "ui.commerce.market_short",
+      "value": "سوق المدينة"
+    },
+    {
+      "key": "ui.commerce.sub_diplo",
+      "value": "الدبلوماسية والمعاهدات"
+    },
+    {
+      "key": "ui.commerce.sub_trade",
+      "value": "القوافل والأسواق"
+    },
+    {
+      "key": "ui.commerce.tab_diplo",
+      "value": "الدبلوماسية"
+    },
+    {
+      "key": "ui.commerce.tab_trade",
+      "value": "التجارة والأسواق"
+    },
+    {
+      "key": "ui.commerce.title",
+      "value": "التجارة النيلية والبلاطات الأجنبية"
+    },
+    {
+      "key": "ui.common.active",
+      "value": "نشط"
+    },
+    {
+      "key": "ui.common.causal",
+      "value": "السببية"
+    },
+    {
+      "key": "ui.common.close",
+      "value": "إغلاق"
+    },
+    {
+      "key": "ui.common.confirm",
+      "value": "تأكيد"
+    },
+    {
+      "key": "ui.common.decrees",
+      "value": "المراسيم"
+    },
+    {
+      "key": "ui.common.done",
+      "value": "مكتمل"
+    },
+    {
+      "key": "ui.common.guide",
+      "value": "الدليل"
+    },
+    {
+      "key": "ui.common.load",
+      "value": "تحميل"
+    },
+    {
+      "key": "ui.common.menu",
+      "value": "القائمة"
+    },
+    {
+      "key": "ui.common.realm",
+      "value": "المملكة"
+    },
+    {
+      "key": "ui.common.resume",
+      "value": "متابعة اللعب"
+    },
+    {
+      "key": "ui.common.save",
+      "value": "حفظ"
+    },
+    {
+      "key": "ui.common.settings",
+      "value": "الإعدادات"
+    },
+    {
+      "key": "ui.con.condition",
+      "value": "سلامة البناء"
+    },
+    {
+      "key": "ui.con.phase",
+      "value": "المرحلة"
+    },
+    {
+      "key": "ui.con.stone_stock",
+      "value": "الحجر"
+    },
+    {
+      "key": "ui.con.workers",
+      "value": "بنّاؤون"
+    },
+    {
+      "key": "ui.construction.desc",
+      "value": "يخصص البناؤون والأخشاب لتشييد الصروح الحجرية والطوب اللبن في الإقليم."
+    },
+    {
+      "key": "ui.construction.foundry",
+      "value": "مسبك البرونز"
+    },
+    {
+      "key": "ui.construction.foundry_btn",
+      "value": "بناء مسبك البرونز الملكي (180 دبن)"
+    },
+    {
+      "key": "ui.construction.granary",
+      "value": "صومعة الحبوب"
+    },
+    {
+      "key": "ui.construction.granary_btn",
+      "value": "تشييد توسعة الصومعة الملكية (150 دبن)"
+    },
+    {
+      "key": "ui.construction.granary_done",
+      "value": "تم تكليف الصومعة الملكية"
+    },
+    {
+      "key": "ui.construction.grand_monument_btn",
+      "value": "تشييد معبد وصرح ملكي (250 دبن)"
+    },
+    {
+      "key": "ui.construction.monuments_hdr",
+      "value": "الصروح الكبرى"
+    },
+    {
+      "key": "ui.construction.obelisk_btn",
+      "value": "نحت وإقامة مسلة شمسية (250 دبن)"
+    },
+    {
+      "key": "ui.construction.sanctuary",
+      "value": "مقصورة المعبد الملكي"
+    },
+    {
+      "key": "ui.construction.title",
+      "value": "المشاريع العمرانية والمعابد"
+    },
+    {
+      "key": "ui.date.bce",
+      "value": "ق.م"
+    },
+    {
+      "key": "ui.diplo.alliance_btn",
+      "value": "تحالف دفاعي مشترك (360 يوماً)"
+    },
+    {
+      "key": "ui.diplo.gift",
+      "value": "إهداء ملكي"
+    },
+    {
+      "key": "ui.diplo.gift_btn",
+      "value": "إهداء ذهب ومرمر ملكي (120 دبن)"
+    },
+    {
+      "key": "ui.diplo.hostility",
+      "value": "العداء"
+    },
+    {
+      "key": "ui.diplo.propose_pact",
+      "value": "اقتراح ميثاق تجاري"
+    },
+    {
+      "key": "ui.diplo.renew_pact",
+      "value": "توسيع الاتفاق التجاري"
+    },
+    {
+      "key": "ui.diplo.respect",
+      "value": "الهيبة"
+    },
+    {
+      "key": "ui.diplo.standing",
+      "value": "الثقة / الاحترام / العداء"
+    },
+    {
+      "key": "ui.diplo.trade_pact_btn",
+      "value": "معاهدة تجارة وجمرك (180 يوماً)"
+    },
+    {
+      "key": "ui.diplo.treaties",
+      "value": "المعاهدات السارية"
+    },
+    {
+      "key": "ui.diplo.trust",
+      "value": "الثقة"
+    },
+    {
+      "key": "ui.farmland.actions",
+      "value": "إجراءات الفلاحة"
+    },
+    {
+      "key": "ui.farmland.barley",
+      "value": "شعير سداسي"
+    },
+    {
+      "key": "ui.farmland.close",
+      "value": "إغلاق الحقل"
+    },
+    {
+      "key": "ui.farmland.conditions",
+      "value": "حالة التربة والري"
+    },
+    {
+      "key": "ui.farmland.consequence",
+      "value": "الأثر المتوقع"
+    },
+    {
+      "key": "ui.farmland.consequence_body",
+      "value": "تُحشد الأيدي العاملة وينتقل الحقل من البور إلى البذر، ثم ينضج المحصول عبر موسم برت حتى حصاد شمو."
+    },
+    {
+      "key": "ui.farmland.crop",
+      "value": "المحصول"
+    },
+    {
+      "key": "ui.farmland.fallow",
+      "value": "أرض بور"
+    },
+    {
+      "key": "ui.farmland.fertility",
+      "value": "الخصوبة"
+    },
+    {
+      "key": "ui.farmland.flood",
+      "value": "غمر الفيضان"
+    },
+    {
+      "key": "ui.farmland.granary",
+      "value": "الصومعة الملكية"
+    },
+    {
+      "key": "ui.farmland.irrig_access",
+      "value": "نطاق الري"
+    },
+    {
+      "key": "ui.farmland.irrigate",
+      "value": "فتح القناطر"
+    },
+    {
+      "key": "ui.farmland.irrigation",
+      "value": "حفر قناة وبوابة ري (120 دبن)"
+    },
+    {
+      "key": "ui.farmland.irrigation_short",
+      "value": "الري"
+    },
+    {
+      "key": "ui.farmland.moisture",
+      "value": "الرطوبة"
+    },
+    {
+      "key": "ui.farmland.parcel",
+      "value": "الحوض"
+    },
+    {
+      "key": "ui.farmland.plant_barley",
+      "value": "زرع الشعير السداسي"
+    },
+    {
+      "key": "ui.farmland.plant_barley_done",
+      "value": "تم زرع الشعير"
+    },
+    {
+      "key": "ui.farmland.plant_wheat",
+      "value": "زرع قمح الإمّر"
+    },
+    {
+      "key": "ui.farmland.plant_wheat_done",
+      "value": "تم زرع القمح"
+    },
+    {
+      "key": "ui.farmland.salinity",
+      "value": "الملوحة"
+    },
+    {
+      "key": "ui.farmland.season",
+      "value": "الموسم"
+    },
+    {
+      "key": "ui.farmland.sow_barley",
+      "value": "زراعة الشعير"
+    },
+    {
+      "key": "ui.farmland.sow_wheat",
+      "value": "زراعة قمح الإيمر"
+    },
+    {
+      "key": "ui.farmland.stage",
+      "value": "المرحلة"
+    },
+    {
+      "key": "ui.farmland.title",
+      "value": "حقل حوض النيل"
+    },
+    {
+      "key": "ui.farmland.wheat",
+      "value": "قمح الإمّر"
+    },
+    {
+      "key": "ui.gov.discontent",
+      "value": "السخط الشعبي"
+    },
+    {
+      "key": "ui.gov.stability",
+      "value": "الاستقرار"
+    },
+    {
+      "key": "ui.hud.armed",
+      "value": "جاهز"
+    },
+    {
+      "key": "ui.hud.date_fmt",
+      "value": "{0} ق.م. · الشهر {1}، اليوم {2}"
+    },
+    {
+      "key": "ui.hud.deben",
+      "value": "دبن"
+    },
+    {
+      "key": "ui.hud.deben_short",
+      "value": "د"
+    },
+    {
+      "key": "ui.hud.food",
+      "value": "الغلال"
+    },
+    {
+      "key": "ui.hud.kingdom_title",
+      "value": "مملكة كيميت — طيبة"
+    },
+    {
+      "key": "ui.hud.pop",
+      "value": "السكان"
+    },
+    {
+      "key": "ui.hud.stability",
+      "value": "الاستقرار"
+    },
+    {
+      "key": "ui.hud.tons",
+      "value": "طن"
+    },
+    {
+      "key": "ui.hud.treasury",
+      "value": "الخزانة"
+    },
+    {
+      "key": "ui.hud.troops",
+      "value": "الجنود"
+    },
+    {
+      "key": "ui.inspector.title",
+      "value": "معاينة العنصر في العالم"
+    },
+    {
+      "key": "ui.inspector.world_entity",
+      "value": "معاينة العنصر في العالم"
+    },
+    {
+      "key": "ui.irrig.canalditch",
+      "value": "بوابة قناة ري"
+    },
+    {
+      "key": "ui.irrig.canalditchnetwork",
+      "value": "شبكة قنوات ري"
+    },
+    {
+      "key": "ui.irrig.naturalbasin",
+      "value": "حوض فيضان طبيعي"
+    },
+    {
+      "key": "ui.irrig.none",
+      "value": "بدون ري"
+    },
+    {
+      "key": "ui.irrig.shadoof",
+      "value": "ري بالشادوف"
+    },
+    {
+      "key": "ui.kingdom.kemet_short",
+      "value": "مملكة كيميت"
+    },
+    {
+      "key": "ui.lang.arabic",
+      "value": "العربية"
+    },
+    {
+      "key": "ui.lang.confirm",
+      "value": "تأكيد والدخول إلى المملكة"
+    },
+    {
+      "key": "ui.lang.current",
+      "value": "اللغة"
+    },
+    {
+      "key": "ui.lang.english",
+      "value": "English"
+    },
+    {
+      "key": "ui.lang.subtitle",
+      "value": "اختر لغة اللعب المفضلة قبل دخول مملكة مصر القديمة"
+    },
+    {
+      "key": "ui.lang.title",
+      "value": "اختر اللغة / Language"
+    },
+    {
+      "key": "ui.layers.agriculture",
+      "value": "المحاصيل"
+    },
+    {
+      "key": "ui.layers.citizens_short",
+      "value": "السكان"
+    },
+    {
+      "key": "ui.layers.environment",
+      "value": "الطبيعة"
+    },
+    {
+      "key": "ui.layers.mil_short",
+      "value": "الجيش"
+    },
+    {
+      "key": "ui.layers.military",
+      "value": "الجيش"
+    },
+    {
+      "key": "ui.layers.population",
+      "value": "المواطنون"
+    },
+    {
+      "key": "ui.layers.title",
+      "value": "طبقات الخريطة"
+    },
+    {
+      "key": "ui.layers.trade",
+      "value": "التجارة"
+    },
+    {
+      "key": "ui.mil.cohesion",
+      "value": "التماسك"
+    },
+    {
+      "key": "ui.mil.drill",
+      "value": "التدريب"
+    },
+    {
+      "key": "ui.mil.morale",
+      "value": "المعنويات"
+    },
+    {
+      "key": "ui.mil.readiness",
+      "value": "الجاهزية"
+    },
+    {
+      "key": "ui.mil.recruit",
+      "value": "تجنيد +25"
+    },
+    {
+      "key": "ui.mil.strength",
+      "value": "القوام"
+    },
+    {
+      "key": "ui.military.drill",
+      "value": "ميدان التدريب"
+    },
+    {
+      "key": "ui.military.drill_btn",
+      "value": "تدريب الرماح 14 يوماً (+15٪)"
+    },
+    {
+      "key": "ui.military.focus",
+      "value": "التركيز على المعسكر"
+    },
+    {
+      "key": "ui.military.focus_btn",
+      "value": "تركيز الكاميرا على الفوج"
+    },
+    {
+      "key": "ui.military.fortified",
+      "value": "معسكر محصن"
+    },
+    {
+      "key": "ui.military.fortify",
+      "value": "تحصين الحدود والأبراج"
+    },
+    {
+      "key": "ui.military.fortify_btn",
+      "value": "تحصين المعسكر وأمر القتال (140 دبن)"
+    },
+    {
+      "key": "ui.military.headcount",
+      "value": "قوام الفوج"
+    },
+    {
+      "key": "ui.military.morale",
+      "value": "المعنويات"
+    },
+    {
+      "key": "ui.military.open_field",
+      "value": "معسكر ميداني"
+    },
+    {
+      "key": "ui.military.readiness",
+      "value": "الجاهزية"
+    },
+    {
+      "key": "ui.military.recruit",
+      "value": "تجنيد رماحة (+25)"
+    },
+    {
+      "key": "ui.military.recruit_btn",
+      "value": "تجنيد 25 رماحاً (100 دبن)"
+    },
+    {
+      "key": "ui.military.recruits",
+      "value": "مجندون"
+    },
+    {
+      "key": "ui.military.soldiers",
+      "value": "جنود"
+    },
+    {
+      "key": "ui.military.supply",
+      "value": "الإمداد"
+    },
+    {
+      "key": "ui.military.title",
+      "value": "الميدجاي والجيوش الملكية"
+    },
+    {
+      "key": "ui.military.trained",
+      "value": "مدرّبون"
+    },
+    {
+      "key": "ui.military.veterans",
+      "value": "مخضرمون"
+    },
+    {
+      "key": "ui.nav.chronicle",
+      "value": "السجل"
+    },
+    {
+      "key": "ui.nav.commerce",
+      "value": "التجارة"
+    },
+    {
+      "key": "ui.nav.construction",
+      "value": "البناء"
+    },
+    {
+      "key": "ui.nav.farmland",
+      "value": "الزراعة"
+    },
+    {
+      "key": "ui.nav.military",
+      "value": "الجيش"
+    },
+    {
+      "key": "ui.nav.population",
+      "value": "السكان"
+    },
+    {
+      "key": "ui.nav.realm",
+      "value": "المملكة"
+    },
+    {
+      "key": "ui.nav.trade",
+      "value": "التجارة"
+    },
+    {
+      "key": "ui.overlay.btn",
+      "value": "العدسات"
+    },
+    {
+      "key": "ui.overlay.build",
+      "value": "الصروح"
+    },
+    {
+      "key": "ui.overlay.clear",
+      "value": "إلغاء"
+    },
+    {
+      "key": "ui.overlay.crops",
+      "value": "الزراعة"
+    },
+    {
+      "key": "ui.overlay.culture",
+      "value": "الثقافة"
+    },
+    {
+      "key": "ui.overlay.diplo",
+      "value": "الدبلوماسية"
+    },
+    {
+      "key": "ui.overlay.econ",
+      "value": "الاقتصاد"
+    },
+    {
+      "key": "ui.overlay.legend_build",
+      "value": "الهالة الفيروزية: مواقع بناء الصروح والمعابد الملكية الجارية"
+    },
+    {
+      "key": "ui.overlay.legend_crops",
+      "value": "أخضر: خصوبة وزرع · ذهبي: في طور النمو · برتقالي: أرض بور"
+    },
+    {
+      "key": "ui.overlay.legend_culture",
+      "value": "هالة ذهبية: المعابد المقدسة والهيبة الثقافية للأقاليم"
+    },
+    {
+      "key": "ui.overlay.legend_diplo",
+      "value": "شريط أخضر: ميثاق تجاري · سماوي: علاقات طيبة · كهرماني: محايد"
+    },
+    {
+      "key": "ui.overlay.legend_econ",
+      "value": "ذهبي: وفرة غلال بالسوق · برتقالي: مخزون منخفض يحتاج تمويناً"
+    },
+    {
+      "key": "ui.overlay.legend_mil",
+      "value": "الهالة القرمزية: نطاق الحاميات ومستوى الجاهزية العسكرية"
+    },
+    {
+      "key": "ui.overlay.legend_none",
+      "value": "اختر عدسة استراتيجية لاستعراض بيانات النيل الحية على الخريطة."
+    },
+    {
+      "key": "ui.overlay.legend_pop",
+      "value": "اتساع الحلقة: الكثافة السكانية · أخضر: استقرار · برتقالي: توتر"
+    },
+    {
+      "key": "ui.overlay.legend_trade",
+      "value": "ذهبي: خط النيل · سماوي: أسطول جبيل · برتقالي: قوافل سيناء"
+    },
+    {
+      "key": "ui.overlay.legend_water",
+      "value": "سماوي: حوض مروي · أحمر: جاف · أزرق: مستودعات الإقليم"
+    },
+    {
+      "key": "ui.overlay.mil",
+      "value": "العسكرية"
+    },
+    {
+      "key": "ui.overlay.off",
+      "value": "إيقاف"
+    },
+    {
+      "key": "ui.overlay.pop",
+      "value": "السكان"
+    },
+    {
+      "key": "ui.overlay.trade",
+      "value": "التجارة"
+    },
+    {
+      "key": "ui.overlay.water",
+      "value": "الري"
+    },
+    {
+      "key": "ui.place.confirm",
+      "value": "شيد هنا"
+    },
+    {
+      "key": "ui.place.err_bounds",
+      "value": "متعذر: خارج نطاق الأراضي الممسوحة"
+    },
+    {
+      "key": "ui.place.err_funds",
+      "value": "متعذر: الفضة في الخزانة لا تكفي"
+    },
+    {
+      "key": "ui.place.err_struct",
+      "value": "متعذر: يتداخل مع مبنى أو سور قائم"
+    },
+    {
+      "key": "ui.place.err_water",
+      "value": "متعذر: قريب جداً من مجرى النيل أو البحر"
+    },
+    {
+      "key": "ui.place.grid_off",
+      "value": "الشبكة: إيقاف"
+    },
+    {
+      "key": "ui.place.grid_on",
+      "value": "الشبكة: مفعلة"
+    },
+    {
+      "key": "ui.place.rotate",
+      "value": "تدوير 45°"
+    },
+    {
+      "key": "ui.place.valid",
+      "value": "موقع صالح · اسحب أو انقر لتحديد الموضع"
+    },
+    {
+      "key": "ui.policy.edicts",
+      "value": "المراسيم"
+    },
+    {
+      "key": "ui.policy.legitimacy",
+      "value": "الشرعية"
+    },
+    {
+      "key": "ui.policy.reform",
+      "value": "إصدار إصلاح ملكي"
+    },
+    {
+      "key": "ui.policy.stability",
+      "value": "الاستقرار"
+    },
+    {
+      "key": "ui.policy.tax_high",
+      "value": "ضريبة ملكية (15%)"
+    },
+    {
+      "key": "ui.policy.tax_low",
+      "value": "ضريبة خفيفة (6%)"
+    },
+    {
+      "key": "ui.preview.blocked",
+      "value": "متعذر التنفيذ"
+    },
+    {
+      "key": "ui.preview.cancel_btn",
+      "value": "إلغاء"
+    },
+    {
+      "key": "ui.preview.confirm_btn",
+      "value": "تأكيد المرسوم"
+    },
+    {
+      "key": "ui.preview.confirm_hint",
+      "value": "راجع التكلفة والأثر المتوقع ثم أكد أو ألغِ."
+    },
+    {
+      "key": "ui.preview.estimate",
+      "value": "تقدير ومخاطر"
+    },
+    {
+      "key": "ui.preview.guaranteed",
+      "value": "أثر مؤكد"
+    },
+    {
+      "key": "ui.preview.header",
+      "value": "معاينة"
+    },
+    {
+      "key": "ui.preview.ready",
+      "value": "مرسوم جاهز للتنفيذ"
+    },
+    {
+      "key": "ui.preview.resources",
+      "value": "الموارد"
+    },
+    {
+      "key": "ui.preview.time",
+      "value": "المدة"
+    },
+    {
+      "key": "ui.realm.adopt_tech_btn",
+      "value": "اعتماد صب البرونز القياسي"
+    },
+    {
+      "key": "ui.realm.authority",
+      "value": "سلطة المراسيم"
+    },
+    {
+      "key": "ui.realm.fund_research_btn",
+      "value": "تمويل أبحاث التعدين (90 دبن)"
+    },
+    {
+      "key": "ui.realm.legitimacy",
+      "value": "الشرعية الملكية"
+    },
+    {
+      "key": "ui.realm.officials",
+      "value": "كبار الموظفين"
+    },
+    {
+      "key": "ui.realm.progress",
+      "value": "التقدم"
+    },
+    {
+      "key": "ui.realm.reach",
+      "value": "الامتداد الإداري"
+    },
+    {
+      "key": "ui.realm.reform_btn",
+      "value": "تعداد الأقاليم الملكي (+8٪ سلطة)"
+    },
+    {
+      "key": "ui.realm.research_bronze",
+      "value": "تعدين وصهر البرونز"
+    },
+    {
+      "key": "ui.realm.sovereign",
+      "value": "العاهل"
+    },
+    {
+      "key": "ui.realm.sub_gov",
+      "value": "البلاط والضرائب"
+    },
+    {
+      "key": "ui.realm.sub_res",
+      "value": "السكان والأبحاث"
+    },
+    {
+      "key": "ui.realm.tab_gov",
+      "value": "البلاط"
+    },
+    {
+      "key": "ui.realm.tax_high_btn",
+      "value": "جباية ملكية (15٪)"
+    },
+    {
+      "key": "ui.realm.tax_low_btn",
+      "value": "ضريبة مخففة (6٪)"
+    },
+    {
+      "key": "ui.realm.tax_rate",
+      "value": "ضريبة السوق"
+    },
+    {
+      "key": "ui.realm.title",
+      "value": "البلاط الملكي والرعية والعلماء"
+    },
+    {
+      "key": "ui.region.byblos",
+      "value": "ساحل جبيل"
+    },
+    {
+      "key": "ui.region.per_ramses",
+      "value": "بر-رمسيس"
+    },
+    {
+      "key": "ui.region.thebes",
+      "value": "طيبة (واست)"
+    },
+    {
+      "key": "ui.region.timna",
+      "value": "تمنة سيناء"
+    },
+    {
+      "key": "ui.research.adopt_tech",
+      "value": "معيار صهر البرونز"
+    },
+    {
+      "key": "ui.research.fund",
+      "value": "تمويل أبحاث البردي"
+    },
+    {
+      "key": "ui.research.practice",
+      "value": "التجربة"
+    },
+    {
+      "key": "ui.research.theory",
+      "value": "النظرية"
+    },
+    {
+      "key": "ui.school.charter",
+      "value": "مدرسة بيت الحياة للكتبة"
+    },
+    {
+      "key": "ui.season.akhet",
+      "value": "موسم أخت (الفيضان)"
+    },
+    {
+      "key": "ui.season.peret",
+      "value": "موسم برت (الزراعة)"
+    },
+    {
+      "key": "ui.season.shemu",
+      "value": "موسم شمو (الحصاد)"
+    },
+    {
+      "key": "ui.settings.advisor_mode",
+      "value": "إشعارات الوزير"
+    },
+    {
+      "key": "ui.settings.audio",
+      "value": "الصوتيات والموسيقى"
+    },
+    {
+      "key": "ui.settings.autopause",
+      "value": "إيقاف تلقائي عند الأزمات"
+    },
+    {
+      "key": "ui.settings.balanced",
+      "value": "متوازنة"
+    },
+    {
+      "key": "ui.settings.cam_sens",
+      "value": "حساسية لمس الكاميرا"
+    },
+    {
+      "key": "ui.settings.cam_sens_btn",
+      "value": "سرعة اللمس"
+    },
+    {
+      "key": "ui.settings.haptics",
+      "value": "الاهتزاز اللمسي"
+    },
+    {
+      "key": "ui.settings.high",
+      "value": "عالية"
+    },
+    {
+      "key": "ui.settings.low",
+      "value": "منخفضة"
+    },
+    {
+      "key": "ui.settings.mode_btn",
+      "value": "المرشح"
+    },
+    {
+      "key": "ui.settings.notif_all",
+      "value": "كافة التنبيهات"
+    },
+    {
+      "key": "ui.settings.notif_crit",
+      "value": "العاجلة فقط"
+    },
+    {
+      "key": "ui.settings.off",
+      "value": "معطّل"
+    },
+    {
+      "key": "ui.settings.on",
+      "value": "مفعّل"
+    },
+    {
+      "key": "ui.settings.quality",
+      "value": "جودة الرسوميات"
+    },
+    {
+      "key": "ui.settings.restore_guide",
+      "value": "إعادة الدليل"
+    },
+    {
+      "key": "ui.settings.scale_lg",
+      "value": "كبير 1.1x"
+    },
+    {
+      "key": "ui.settings.scale_md",
+      "value": "قياسي 1.0x"
+    },
+    {
+      "key": "ui.settings.scale_sm",
+      "value": "مدمج 0.9x"
+    },
+    {
+      "key": "ui.settings.sens_high",
+      "value": "سريع (1.5x)"
+    },
+    {
+      "key": "ui.settings.sens_low",
+      "value": "هادئ (0.7x)"
+    },
+    {
+      "key": "ui.settings.sens_med",
+      "value": "قياسي (1.0x)"
+    },
+    {
+      "key": "ui.settings.shadows",
+      "value": "ظلال الشمس"
+    },
+    {
+      "key": "ui.settings.speed",
+      "value": "توقف تلقائي عند الأزمات"
+    },
+    {
+      "key": "ui.settings.title",
+      "value": "إعدادات المملكة"
+    },
+    {
+      "key": "ui.settings.ui_scale",
+      "value": "مقياس حجم الواجهة"
+    },
+    {
+      "key": "ui.settings.ui_scale_btn",
+      "value": "المقياس"
+    },
+    {
+      "key": "ui.settlement.city",
+      "value": "المدينة"
+    },
+    {
+      "key": "ui.settlement.days",
+      "value": "يومًا"
+    },
+    {
+      "key": "ui.settlement.dredge_btn",
+      "value": "تطهير القنوات (250 دبن)"
+    },
+    {
+      "key": "ui.settlement.granary",
+      "value": "الصومعة"
+    },
+    {
+      "key": "ui.settlement.grievance",
+      "value": "التذمر"
+    },
+    {
+      "key": "ui.settlement.housing",
+      "value": "المساكن"
+    },
+    {
+      "key": "ui.settlement.laborers",
+      "value": "العمال"
+    },
+    {
+      "key": "ui.settlement.order",
+      "value": "النظام"
+    },
+    {
+      "key": "ui.settlement.pop",
+      "value": "السكان"
+    },
+    {
+      "key": "ui.settlement.relief_btn",
+      "value": "إغاثة حبوب (50 طن)"
+    },
+    {
+      "key": "ui.settlement.runway",
+      "value": "كفاية المخزون"
+    },
+    {
+      "key": "ui.settlement.sanitation",
+      "value": "النظافة والصرف"
+    },
+    {
+      "key": "ui.settlement.satisfaction",
+      "value": "رضا الرعية"
+    },
+    {
+      "key": "ui.settlement.school_btn",
+      "value": "تأسيس مدرسة كتبة بيت الحياة (120 دبن)"
+    },
+    {
+      "key": "ui.settlement.school_done",
+      "value": "مدرسة الكتبة عاملة الآن"
+    },
+    {
+      "key": "ui.settlement.title",
+      "value": "إدارة الإقليم والمدينة"
+    },
+    {
+      "key": "ui.settlement.treasury",
+      "value": "الخزانة"
+    },
+    {
+      "key": "ui.settlement.unrest",
+      "value": "التوتر"
+    },
+    {
+      "key": "ui.settlement.workshops",
+      "value": "الورش"
+    },
+    {
+      "key": "ui.soil.alluvialsilt",
+      "value": "طمي النيل الخصب"
+    },
+    {
+      "key": "ui.soil.clayloam",
+      "value": "تربة طينية خصبة"
+    },
+    {
+      "key": "ui.soil.desertsand",
+      "value": "رمال الصحراء"
+    },
+    {
+      "key": "ui.soil.sandyloam",
+      "value": "أرض رملية طينية"
+    },
+    {
+      "key": "ui.speed.1x",
+      "value": "1×"
+    },
+    {
+      "key": "ui.speed.2x",
+      "value": "2×"
+    },
+    {
+      "key": "ui.speed.5x",
+      "value": "5×"
+    },
+    {
+      "key": "ui.speed.day",
+      "value": "+1 يوم"
+    },
+    {
+      "key": "ui.speed.month",
+      "value": "+1 شهر"
+    },
+    {
+      "key": "ui.speed.pause",
+      "value": "إيقاف"
+    },
+    {
+      "key": "ui.stage.fallow",
+      "value": "أرض بور"
+    },
+    {
+      "key": "ui.stage.flowering",
+      "value": "الإزهار"
+    },
+    {
+      "key": "ui.stage.germination",
+      "value": "بداية الإنبات"
+    },
+    {
+      "key": "ui.stage.harvested",
+      "value": "تم الحصاد"
+    },
+    {
+      "key": "ui.stage.harvestready",
+      "value": "جاهز للحصاد"
+    },
+    {
+      "key": "ui.stage.ripening",
+      "value": "نضج السنابل"
+    },
+    {
+      "key": "ui.stage.seedling",
+      "value": "شتلات خضراء"
+    },
+    {
+      "key": "ui.stage.seedsown",
+      "value": "بذور مزروعة"
+    },
+    {
+      "key": "ui.stage.vegetativegrowth",
+      "value": "نمو كثيف"
+    },
+    {
+      "key": "ui.status.paused",
+      "value": "متوقف مؤقتًا"
+    },
+    {
+      "key": "ui.status.running",
+      "value": "قيد التشغيل"
+    },
+    {
+      "key": "ui.tech.charter_school",
+      "value": "مدرسة الكتبة"
+    },
+    {
+      "key": "ui.toast.alerts_restored",
+      "value": "تمت استعادة تنبيهات الوزير."
+    },
+    {
+      "key": "ui.toast.autopause_crisis",
+      "value": "توقف تلقائي لإنذار حرج: "
+    },
+    {
+      "key": "ui.toast.cam_reset",
+      "value": "تم توجيه الكاميرا نحو طيبة."
+    },
+    {
+      "key": "ui.toast.cargo_in_transit",
+      "value": "انطلقت القافلة التجارية في مسار النقل."
+    },
+    {
+      "key": "ui.toast.drilled",
+      "value": "أتم الفوج تدريبه القتالي بنجاح."
+    },
+    {
+      "key": "ui.toast.envoy_sent",
+      "value": "انطلقت البعثة الدبلوماسية الملكية."
+    },
+    {
+      "key": "ui.toast.feature_locked",
+      "value": "هذا النظام مقفل حالياً — تقدّم في فصول السجل لفتحه."
+    },
+    {
+      "key": "ui.toast.festival_held",
+      "value": "أُقيم مهرجان النيل الموسمي بنجاح."
+    },
+    {
+      "key": "ui.toast.fortified",
+      "value": "تم تحصين المعسكر وإصدار أوامر الدفاع."
+    },
+    {
+      "key": "ui.toast.garrison_mobilized",
+      "value": "تم استنفار الحامية وتأمين التخوم."
+    },
+    {
+      "key": "ui.toast.gift_sent",
+      "value": "سُلّمت الهدية الملكية للبلاط المجاور."
+    },
+    {
+      "key": "ui.toast.granary_built",
+      "value": "تم البدء في توسعة الصومعة الملكية."
+    },
+    {
+      "key": "ui.toast.insufficient_auth",
+      "value": "نقص في السلطة الملكية"
+    },
+    {
+      "key": "ui.toast.insufficient_res",
+      "value": "نقص في الخزانة أو الصومعة"
+    },
+    {
+      "key": "ui.toast.invalid_target",
+      "value": "الهدف غير متاح"
+    },
+    {
+      "key": "ui.toast.language_set",
+      "value": "تم تفعيل اللغة العربية."
+    },
+    {
+      "key": "ui.toast.load_failed",
+      "value": "لا يوجد حفظ سابق في الخانة 1."
+    },
+    {
+      "key": "ui.toast.loaded",
+      "value": "تمت استعادة المملكة من الخانة 1."
+    },
+    {
+      "key": "ui.toast.market_built",
+      "value": "تم افتتاح سوق جديد في المدينة."
+    },
+    {
+      "key": "ui.toast.masons_added",
+      "value": "تم توجيه عمال البناء إلى الصرح الملكي."
+    },
+    {
+      "key": "ui.toast.monument_started",
+      "value": "تم تكليف تشييد الصرح الملكي."
+    },
+    {
+      "key": "ui.toast.recruited",
+      "value": "تم تجنيد 25 رماحاً في الفوج الملكي."
+    },
+    {
+      "key": "ui.toast.reform_enacted",
+      "value": "تم إقرار التعداد والإصلاح الإداري."
+    },
+    {
+      "key": "ui.toast.region_focus",
+      "value": "استعراض إقليم: "
+    },
+    {
+      "key": "ui.toast.rejected",
+      "value": "تعذّر تنفيذ الأمر: "
+    },
+    {
+      "key": "ui.toast.research_funded",
+      "value": "تم تمويل أبحاث بيت الحياة."
+    },
+    {
+      "key": "ui.toast.save_failed",
+      "value": "فشل حفظ المملكة."
+    },
+    {
+      "key": "ui.toast.saved",
+      "value": "تم حفظ المملكة في الخانة 1."
+    },
+    {
+      "key": "ui.toast.school_chartered",
+      "value": "تم تأسيس مدرسة الكتبة في بيت الحياة."
+    },
+    {
+      "key": "ui.toast.tax_set",
+      "value": "صدر المرسوم الضريبي للسوق."
+    },
+    {
+      "key": "ui.toast.tech_adopted",
+      "value": "اعتُمِد معيار صب البرونز في المسابك."
+    },
+    {
+      "key": "ui.toast.tech_commissioned",
+      "value": "تولّى كتبة بيت الحياة البحث في التقنية الجديدة."
+    },
+    {
+      "key": "ui.toast.temple_founded",
+      "value": "تم تدشين مجمع المعبد المقدس."
+    },
+    {
+      "key": "ui.toast.trade_dispatched",
+      "value": "أبحرت القافلة التجارية في النيل."
+    },
+    {
+      "key": "ui.toast.trade_pact_signed",
+      "value": "تم التصديق على اتفاقية التجارة والتعريفة الثنائية."
+    },
+    {
+      "key": "ui.toast.treaty_proposed",
+      "value": "أُرسل المبعوث لإبرام المعاهدة."
+    },
+    {
+      "key": "ui.toast.workforce_shifted",
+      "value": "تم تحديث ميثاق القوى العاملة."
+    },
+    {
+      "key": "ui.trade.byblos_btn",
+      "value": "إبحار إلى جبيل: تصدير 100 طن حبوب (+350 دبن)"
+    },
+    {
+      "key": "ui.trade.byblos_short",
+      "value": "أسطول أرز جبيل"
+    },
+    {
+      "key": "ui.trade.desc",
+      "value": "تُحمّل المراكب الشراعية بفائض القمح لمبادلته بخشب الأرز والنحاس الخام."
+    },
+    {
+      "key": "ui.trade.sinai_btn",
+      "value": "قافلة سيناء للنحاس: تصدير 80 طن حبوب (+280 دبن)"
+    },
+    {
+      "key": "ui.trade.sinai_short",
+      "value": "قافلة نحاس سيناء"
+    },
+    {
+      "key": "ui.trade.title",
+      "value": "ميناء طيبة الملكي والتجارة النيلية"
+    }
+  ]
+}

@@ -1,0 +1,4156 @@
+{
+  "entries": [
+    {
+      "key": "card.ag.access",
+      "value": "Reach"
+    },
+    {
+      "key": "card.ag.active_plots",
+      "value": "Active"
+    },
+    {
+      "key": "card.ag.barley_desc",
+      "value": "Hardy Bronze Age grain for brewing and rations; tolerates higher basin salinity."
+    },
+    {
+      "key": "card.ag.basin_desc",
+      "value": "Alluvial Nile basin plot. Moisture and mineral fertility determine seasonal grain yield."
+    },
+    {
+      "key": "card.ag.basin_title",
+      "value": "Nile Basin Parcel"
+    },
+    {
+      "key": "card.ag.chain_desc",
+      "value": "Nile parcels feed municipal granaries & markets; surpluses fund Byblos fleets & Sinai copper. Emmer gives bread yield; Barley tolerates salt."
+    },
+    {
+      "key": "card.ag.chain_title",
+      "value": "Field -> Silo -> Market Chain"
+    },
+    {
+      "key": "card.ag.crop",
+      "value": "Crop"
+    },
+    {
+      "key": "card.ag.flood_high",
+      "value": "High Flood"
+    },
+    {
+      "key": "card.ag.flood_low",
+      "value": "Low Drought"
+    },
+    {
+      "key": "card.ag.flood_ok",
+      "value": "Optimal"
+    },
+    {
+      "key": "card.ag.granary_desc",
+      "value": "Stores mudbrick silo grain reserves for lean seasons and emergency civic distribution."
+    },
+    {
+      "key": "card.ag.granary_title",
+      "value": "Royal Grain Reserve"
+    },
+    {
+      "key": "card.ag.hardiness",
+      "value": "Hardy"
+    },
+    {
+      "key": "card.ag.inspect_silo",
+      "value": "Inspect Grain Silo"
+    },
+    {
+      "key": "card.ag.market_grain",
+      "value": "Market"
+    },
+    {
+      "key": "card.ag.next_parcel",
+      "value": "Next Parcel"
+    },
+    {
+      "key": "card.ag.oxen_desc",
+      "value": "Yoked field oxen deep-till moist river silt ahead of royal sowing cycles."
+    },
+    {
+      "key": "card.ag.oxen_title",
+      "value": "Draft Oxen & Plow Teams"
+    },
+    {
+      "key": "card.ag.plots_sown",
+      "value": "Sown Plots"
+    },
+    {
+      "key": "card.ag.relief",
+      "value": "Grain Relief"
+    },
+    {
+      "key": "card.ag.sluice_desc",
+      "value": "Authorize royal sluice gates and shaduf teams to raise valley moisture and wash salt."
+    },
+    {
+      "key": "card.ag.sluice_title",
+      "value": "Shaduf & Feeder Canal"
+    },
+    {
+      "key": "card.ag.soil",
+      "value": "Silt Loam"
+    },
+    {
+      "key": "card.ag.stage.fallow",
+      "value": "Fallow"
+    },
+    {
+      "key": "card.ag.stage.flower",
+      "value": "Flowering"
+    },
+    {
+      "key": "card.ag.stage.germ",
+      "value": "Sprouting"
+    },
+    {
+      "key": "card.ag.stage.harvest",
+      "value": "Harvest Ready"
+    },
+    {
+      "key": "card.ag.stage.harvested",
+      "value": "Harvested"
+    },
+    {
+      "key": "card.ag.stage.ripe",
+      "value": "Ripening"
+    },
+    {
+      "key": "card.ag.stage.seedling",
+      "value": "Seedling"
+    },
+    {
+      "key": "card.ag.stage.sown",
+      "value": "Seed Sown"
+    },
+    {
+      "key": "card.ag.stage.veg",
+      "value": "Growing"
+    },
+    {
+      "key": "card.ag.stock",
+      "value": "Grain"
+    },
+    {
+      "key": "card.ag.wheat",
+      "value": "Wheat"
+    },
+    {
+      "key": "card.ag.wheat_desc",
+      "value": "Primary Nile bread grain. Thrives in fertile flooded basins with steady irrigation."
+    },
+    {
+      "key": "card.chain.tag",
+      "value": "Supply Chain"
+    },
+    {
+      "key": "card.chr.causal",
+      "value": "Causal Analysis"
+    },
+    {
+      "key": "card.chr.glossary",
+      "value": "Royal Lexicon"
+    },
+    {
+      "key": "card.chr.grain_desc",
+      "value": "Seasonal Nile inundation height, basin moisture, and granary reserve levels."
+    },
+    {
+      "key": "card.chr.inspect_court",
+      "value": "Open Royal Court"
+    },
+    {
+      "key": "card.chr.inspect_farms",
+      "value": "Open Farmland"
+    },
+    {
+      "key": "card.chr.legit_desc",
+      "value": "Temple patronage, civic food security, public order, and border stability."
+    },
+    {
+      "key": "card.chr.next_term",
+      "value": "Next Concept"
+    },
+    {
+      "key": "card.chr.record",
+      "value": "Royal Seal"
+    },
+    {
+      "key": "card.chr.restore_alerts",
+      "value": "Restore Advisor Alerts"
+    },
+    {
+      "key": "card.comm.bread",
+      "value": "Bread"
+    },
+    {
+      "key": "card.comm.bronze",
+      "value": "Bronze"
+    },
+    {
+      "key": "card.comm.cedar",
+      "value": "Cedar"
+    },
+    {
+      "key": "card.comm.copper",
+      "value": "Copper"
+    },
+    {
+      "key": "card.comm.flax",
+      "value": "Flax"
+    },
+    {
+      "key": "card.comm.flour",
+      "value": "Flour"
+    },
+    {
+      "key": "card.comm.linen",
+      "value": "Linen"
+    },
+    {
+      "key": "card.comm.meat",
+      "value": "Meat"
+    },
+    {
+      "key": "card.comm.papyrus",
+      "value": "Papyrus"
+    },
+    {
+      "key": "card.comm.pottery",
+      "value": "Pottery"
+    },
+    {
+      "key": "card.compare.tag",
+      "value": "Route Analysis"
+    },
+    {
+      "key": "card.con.active_desc",
+      "value": "Active monumental stone engineering site managed by royal master masons."
+    },
+    {
+      "key": "card.con.add_masons",
+      "value": "+50 Masons"
+    },
+    {
+      "key": "card.con.budget",
+      "value": "Budget"
+    },
+    {
+      "key": "card.con.chain_desc",
+      "value": "Sinai copper chisels, Levantine cedar beams, and corvee farmers power temples and civic granaries."
+    },
+    {
+      "key": "card.con.chain_title",
+      "value": "Quarries -> Stock -> Masons -> Works"
+    },
+    {
+      "key": "card.con.chain_warn",
+      "value": "Copper or cedar timber stocks are running tight. Trade with Byblos or Timna to sustain foundries and scaffolding."
+    },
+    {
+      "key": "card.con.commission",
+      "value": "Commission"
+    },
+    {
+      "key": "card.con.districts",
+      "value": "Districts"
+    },
+    {
+      "key": "card.con.evol_blocker",
+      "value": "Focus"
+    },
+    {
+      "key": "card.con.evol_score",
+      "value": "Development"
+    },
+    {
+      "key": "card.con.evol_title",
+      "value": "Settlement Evolution & Districts"
+    },
+    {
+      "key": "card.con.foundry_desc",
+      "value": "Smelts Sinai copper and tin into bronze tools, weapons, and trade ingots."
+    },
+    {
+      "key": "card.con.granary_desc",
+      "value": "Domed mudbrick silos expanding city grain storage and famine buffer."
+    },
+    {
+      "key": "card.con.integrity",
+      "value": "Stone"
+    },
+    {
+      "key": "card.con.market",
+      "value": "Establish Bazaar"
+    },
+    {
+      "key": "card.con.market_desc",
+      "value": "Chartered limestone bazaar stalls boosting merchant exchange and tariff revenue."
+    },
+    {
+      "key": "card.con.monument_default",
+      "value": "Royal Monument"
+    },
+    {
+      "key": "card.con.monument_desc",
+      "value": "Active stone monument overseen by royal architects. Draws seasonal quarry labor and bronze tools."
+    },
+    {
+      "key": "card.con.place_map",
+      "value": "Place on Map"
+    },
+    {
+      "key": "card.con.progress",
+      "value": "Progress"
+    },
+    {
+      "key": "card.con.temple_desc",
+      "value": "Limestone pylon temple strengthening crown legitimacy, priesthood harmony, and prestige."
+    },
+    {
+      "key": "card.con.upgrade_civic",
+      "value": "Expand Civic Work"
+    },
+    {
+      "key": "card.cost",
+      "value": "Cost"
+    },
+    {
+      "key": "card.cost.120d",
+      "value": "120 Deben"
+    },
+    {
+      "key": "card.cost.40d",
+      "value": "40 Deben"
+    },
+    {
+      "key": "card.cost.authority_70",
+      "value": "Auth >= 70%"
+    },
+    {
+      "key": "card.cost.edict",
+      "value": "Royal Edict"
+    },
+    {
+      "key": "card.cul.fest_running",
+      "value": "Festival Active"
+    },
+    {
+      "key": "card.cul.festivals",
+      "value": "Ceremony"
+    },
+    {
+      "key": "card.cul.found_temple",
+      "value": "Consecrate Temple"
+    },
+    {
+      "key": "card.cul.host_fest",
+      "value": "Nile Festival"
+    },
+    {
+      "key": "card.cul.prestige",
+      "value": "Prestige"
+    },
+    {
+      "key": "card.cul.temple_desc",
+      "value": "Builds a permanent priesthood sanctuary multiplying cultural diffusion, pilgrimage draw, and settlement evolution."
+    },
+    {
+      "key": "card.cul.temple_title",
+      "value": "Consecrate Sacred Temple"
+    },
+    {
+      "key": "card.cul.temples",
+      "value": "Temples"
+    },
+    {
+      "key": "card.diplo.active_pacts",
+      "value": "Active Pacts"
+    },
+    {
+      "key": "card.diplo.desc",
+      "value": "Negotiate bilateral trade charters, alliances, or deliver ceremonial gifts to strengthen ties."
+    },
+    {
+      "key": "card.diplo.envoy_desc",
+      "value": "Dispatch Amarna-letter scribes to maintain royal brotherhood, deter raiding, and secure Levant cedar & Sinai turquoise lanes."
+    },
+    {
+      "key": "card.diplo.envoy_title",
+      "value": "Royal Envoys & Court Missions"
+    },
+    {
+      "key": "card.diplo.next_partner",
+      "value": "Next Kingdom"
+    },
+    {
+      "key": "card.diplo.send_envoy",
+      "value": "Dispatch Envoy"
+    },
+    {
+      "key": "card.diplo.tariff_lbl",
+      "value": "Tariff"
+    },
+    {
+      "key": "card.econ.dashboard_title",
+      "value": "Kingdom Economy & Storage"
+    },
+    {
+      "key": "card.econ.delta_grain",
+      "value": "Granary Delta"
+    },
+    {
+      "key": "card.econ.delta_silver",
+      "value": "Treasury Delta"
+    },
+    {
+      "key": "card.econ.ok_desc",
+      "value": "Net treasury & grain deltas reflect daily tax receipts, trade tariffs, wages, and grain rations."
+    },
+    {
+      "key": "card.econ.real_wage",
+      "value": "Wage"
+    },
+    {
+      "key": "card.econ.warehouse",
+      "value": "Warehouse"
+    },
+    {
+      "key": "card.econ.warn_grain",
+      "value": "Royal silo buffer fell below 150t! Sow fields and open sluice canals before trade or famine hits."
+    },
+    {
+      "key": "card.ent.ani_horse",
+      "value": "Royal Chariot Steed"
+    },
+    {
+      "key": "card.ent.ani_ox",
+      "value": "Ploughing Nile Ox"
+    },
+    {
+      "key": "card.ent.ani_sheep",
+      "value": "Alluvial Wool Herd"
+    },
+    {
+      "key": "card.ent.bldg_archive",
+      "value": "Nomarch Archive Palace"
+    },
+    {
+      "key": "card.ent.bldg_barracks",
+      "value": "Nile Garrison Barracks"
+    },
+    {
+      "key": "card.ent.bldg_foundry",
+      "value": "Bronze Smelting Workshop"
+    },
+    {
+      "key": "card.ent.bldg_granary",
+      "value": "Royal Grain Silo"
+    },
+    {
+      "key": "card.ent.bldg_harbor",
+      "value": "River Waterfront Quay"
+    },
+    {
+      "key": "card.ent.bldg_temple",
+      "value": "Solar Pylon Temple"
+    },
+    {
+      "key": "card.ent.budget_spent",
+      "value": "Allocated"
+    },
+    {
+      "key": "card.ent.cit_artisan",
+      "value": "Nile Craft & Field Worker"
+    },
+    {
+      "key": "card.ent.cit_desc",
+      "value": "Living citizen carrying out daily tasks between grain silos, workshops, and Nile quays."
+    },
+    {
+      "key": "card.ent.cit_guard",
+      "value": "Medjay City Watchman"
+    },
+    {
+      "key": "card.ent.cit_porter",
+      "value": "River Quay Merchant Porter"
+    },
+    {
+      "key": "card.ent.cit_scribe",
+      "value": "Royal Census Scribe"
+    },
+    {
+      "key": "card.ent.city_desc",
+      "value": "Major settlement along the Bronze Age eastern Mediterranean corridor."
+    },
+    {
+      "key": "card.ent.depot",
+      "value": "River Logistics Depot"
+    },
+    {
+      "key": "card.ent.depot_city",
+      "value": "Nome Hub"
+    },
+    {
+      "key": "card.ent.desc_archive",
+      "value": "Coordinates scribes, census rolls, and royal nome administration."
+    },
+    {
+      "key": "card.ent.desc_barracks",
+      "value": "Musters, drills, and provisions standing garrison infantry."
+    },
+    {
+      "key": "card.ent.desc_foundry",
+      "value": "Forges copper tools and bronze spearheads from imported Sinai ore."
+    },
+    {
+      "key": "card.ent.desc_granary",
+      "value": "Stores seasonal wheat & barley tithes against drought and famine."
+    },
+    {
+      "key": "card.ent.desc_harbor",
+      "value": "Loads Nile grain barges and receives timber ships from Byblos."
+    },
+    {
+      "key": "card.ent.desc_temple",
+      "value": "Upholds cosmic Ma'at, royal legitimacy, and priestly grain stores."
+    },
+    {
+      "key": "card.ent.fayum",
+      "value": "Fayum Lush Oasis Basin"
+    },
+    {
+      "key": "card.ent.fayum_desc",
+      "value": "Lake Moeris overflow basin feeding lush reeds, figs, and royal irrigated grain estates."
+    },
+    {
+      "key": "card.ent.horse_desc",
+      "value": "Noble warhorse trained for light bronze-rimmed pharaonic chariots."
+    },
+    {
+      "key": "card.ent.infra_desc",
+      "value": "Nile ferry hub and royal storehouse linking urban markets with surrounding irrigation basins."
+    },
+    {
+      "key": "card.ent.landmark",
+      "value": "Nile Landmark"
+    },
+    {
+      "key": "card.ent.maritime_vessel",
+      "value": "Royal Nile & Sea Vessel"
+    },
+    {
+      "key": "card.ent.mil_warn",
+      "value": "Cohesion or readiness is below campaign standard. Drill this regiment in camp before deployment."
+    },
+    {
+      "key": "card.ent.oasis_fert",
+      "value": "Rich Silt"
+    },
+    {
+      "key": "card.ent.open_build",
+      "value": "Open Construction"
+    },
+    {
+      "key": "card.ent.open_mil",
+      "value": "Open Military"
+    },
+    {
+      "key": "card.ent.open_realm",
+      "value": "Open Court & People"
+    },
+    {
+      "key": "card.ent.open_trade",
+      "value": "Open Trade"
+    },
+    {
+      "key": "card.ent.overlay_infra",
+      "value": "Irrigation Lens"
+    },
+    {
+      "key": "card.ent.ox_desc",
+      "value": "Draft ox ploughing silt furrows to prepare Nile fields for autumn sowing."
+    },
+    {
+      "key": "card.ent.parcel_warn",
+      "value": "Basin soil is dry or fallow. Open sluice gates or sow Emmer Wheat before the inundation recedes."
+    },
+    {
+      "key": "card.ent.return_est",
+      "value": "Net Return"
+    },
+    {
+      "key": "card.ent.sacred_quarry",
+      "value": "Sacred Stone"
+    },
+    {
+      "key": "card.ent.saqqara",
+      "value": "Memphis & Saqqara Necropolis"
+    },
+    {
+      "key": "card.ent.saqqara_desc",
+      "value": "Step Pyramid stoneworking precinct and white-wall administrative heritage site near Memphis."
+    },
+    {
+      "key": "card.ent.sheep_desc",
+      "value": "Pastoral flock supplying temple wool, dairy, and natural manure fertilization."
+    },
+    {
+      "key": "card.ent.vessel_desc",
+      "value": "Flat-bottomed cedar cargo barge ferrying Egyptian emmer grain to Byblos and returning with silver & timber."
+    },
+    {
+      "key": "card.ent.workshops",
+      "value": "Workshops"
+    },
+    {
+      "key": "card.evt.desc",
+      "value": "Urgent dispatch requiring a sovereign decision."
+    },
+    {
+      "key": "card.evt.royal_petition",
+      "value": "Royal Petition"
+    },
+    {
+      "key": "card.evt.tag",
+      "value": "Royal Event"
+    },
+    {
+      "key": "card.evt.urgent",
+      "value": "Awaiting Seal"
+    },
+    {
+      "key": "card.focus_city",
+      "value": "Focus"
+    },
+    {
+      "key": "card.goal.current",
+      "value": "Current"
+    },
+    {
+      "key": "card.goal.done",
+      "value": "Complete"
+    },
+    {
+      "key": "card.goal.failed",
+      "value": "Failed"
+    },
+    {
+      "key": "card.goal.open_advisor",
+      "value": "Open Relevant Domain"
+    },
+    {
+      "key": "card.goal.royal_mandate",
+      "value": "Dynastic Mandate"
+    },
+    {
+      "key": "card.goal.target",
+      "value": "Target"
+    },
+    {
+      "key": "card.locate_map",
+      "value": "Focus on Map"
+    },
+    {
+      "key": "card.mil.chain_desc",
+      "value": "Municipal population supplies recruits; Sinai bronze equips spears; grain granaries sustain full mobilization."
+    },
+    {
+      "key": "card.mil.chain_title",
+      "value": "Levy -> Drill -> Garrison -> Border"
+    },
+    {
+      "key": "card.mil.chariot_desc",
+      "value": "Fast horse-drawn reconnaissance detachments shielding caravan routes and border passes."
+    },
+    {
+      "key": "card.mil.chariot_title",
+      "value": "Chariotry & Desert Scouts"
+    },
+    {
+      "key": "card.mil.chariots",
+      "value": "Chariots"
+    },
+    {
+      "key": "card.mil.cohesion",
+      "value": "Cohesion"
+    },
+    {
+      "key": "card.mil.combat_ready",
+      "value": "Combat Ready"
+    },
+    {
+      "key": "card.mil.drill_cost",
+      "value": "14-Day Drill"
+    },
+    {
+      "key": "card.mil.drill_desc",
+      "value": "Fourteen-day shield wall and spear maneuvers improving unit cohesion and discipline."
+    },
+    {
+      "key": "card.mil.field_camp",
+      "value": "Open Camp"
+    },
+    {
+      "key": "card.mil.fort_desc",
+      "value": "Raise fortified mudbrick towers and defensive ditches along Sinai and river approaches."
+    },
+    {
+      "key": "card.mil.fortified",
+      "value": "Fortified"
+    },
+    {
+      "key": "card.mil.gear",
+      "value": "Bronze Arms"
+    },
+    {
+      "key": "card.mil.guard_desc",
+      "value": "Standing Medjay and royal household detachment protecting Nile strongholds."
+    },
+    {
+      "key": "card.mil.guard_title",
+      "value": "Royal Guard & Command"
+    },
+    {
+      "key": "card.mil.infantry_desc",
+      "value": "Enlist Bronze-tipped spearmen and shield bearers into active service from city levies."
+    },
+    {
+      "key": "card.mil.mobilize",
+      "value": "Mobilize Garrison"
+    },
+    {
+      "key": "card.mil.next_regiment",
+      "value": "Next Regiment"
+    },
+    {
+      "key": "card.mil.power",
+      "value": "Power"
+    },
+    {
+      "key": "card.mil.regiment_desc",
+      "value": "Primary field regiment standing guard over the Upper Nile border and trade caravans."
+    },
+    {
+      "key": "card.need_100_deben",
+      "value": "Requires 100 Deben"
+    },
+    {
+      "key": "card.need_120_deben",
+      "value": "Requires 120 Deben for sluice maintenance"
+    },
+    {
+      "key": "card.need_40_deben",
+      "value": "Requires 40 Deben seed treasury"
+    },
+    {
+      "key": "card.need_50t_grain",
+      "value": "Requires 50t Royal Granary Reserve"
+    },
+    {
+      "key": "card.need_75_deben",
+      "value": "Requires 75 Deben"
+    },
+    {
+      "key": "card.need_authority_70",
+      "value": "Requires 70% Royal Authority"
+    },
+    {
+      "key": "card.need_treasury",
+      "value": "Needs"
+    },
+    {
+      "key": "card.needs.gap_prefix",
+      "value": "Primary unmet household need"
+    },
+    {
+      "key": "card.needs.goods",
+      "value": "Household"
+    },
+    {
+      "key": "card.needs.literacy",
+      "value": "Literacy"
+    },
+    {
+      "key": "card.needs.ok_desc",
+      "value": "Bread, housing, linen garments, pottery, tools, and sanctuaries keep households content and lower unrest."
+    },
+    {
+      "key": "card.needs.satisfied",
+      "value": "Satisfied"
+    },
+    {
+      "key": "card.needs.title",
+      "value": "Household Needs & Literacy"
+    },
+    {
+      "key": "card.needs.tools",
+      "value": "Tools/Linen"
+    },
+    {
+      "key": "card.next_city",
+      "value": "Next City"
+    },
+    {
+      "key": "card.prod.blocked",
+      "value": "Blocked"
+    },
+    {
+      "key": "card.prod.ok_desc",
+      "value": "Grain->Flour->Bread, Flax->Linen, Copper->Bronze, Clay->Pottery & Joinery chains operating cleanly."
+    },
+    {
+      "key": "card.prod.operating",
+      "value": "Running"
+    },
+    {
+      "key": "card.prod.stalled",
+      "value": "Stalled"
+    },
+    {
+      "key": "card.prod.title",
+      "value": "Production Chains & Bottlenecks"
+    },
+    {
+      "key": "card.realm.admin_desc",
+      "value": "Regional administrative reach, tax registry accuracy, and royal judicial predictability."
+    },
+    {
+      "key": "card.realm.admin_title",
+      "value": "Nomarch Bureaucracy"
+    },
+    {
+      "key": "card.realm.artisan_desc",
+      "value": "Potters, weavers, bronzesmiths, and stone cutters raising civic wealth."
+    },
+    {
+      "key": "card.realm.artisan_title",
+      "value": "Artisans & Guilds"
+    },
+    {
+      "key": "card.realm.capacity",
+      "value": "Capacity"
+    },
+    {
+      "key": "card.realm.herds_desc",
+      "value": "Delta and oasis herds supplying wool, leather, and sacrificial temple offerings."
+    },
+    {
+      "key": "card.realm.herds_title",
+      "value": "Pastoral Flocks"
+    },
+    {
+      "key": "card.realm.housing_desc",
+      "value": "City residential quarters and Medjay watch balancing crowding and municipal calm."
+    },
+    {
+      "key": "card.realm.housing_title",
+      "value": "Mudbrick Quarters & Order"
+    },
+    {
+      "key": "card.realm.metal_desc",
+      "value": "Standardizes bellows furnaces and tin-bronze alloys for stronger chisels and spears."
+    },
+    {
+      "key": "card.realm.metallurgy",
+      "value": "Metallurgy"
+    },
+    {
+      "key": "card.realm.peasant_desc",
+      "value": "Backbone of Nile basin irrigation and harvests. Emergency grain prevents hunger."
+    },
+    {
+      "key": "card.realm.peasant_title",
+      "value": "Fellahin & Farmhands"
+    },
+    {
+      "key": "card.realm.reform_desc",
+      "value": "Dispatch royal nomarch surveyors to curb provincial graft and strengthen court stability."
+    },
+    {
+      "key": "card.realm.research_desc",
+      "value": "Advances theoretical texts and practical trials across hydrology, astronomy, and law."
+    },
+    {
+      "key": "card.realm.school_desc",
+      "value": "Educates junior scribes in hieratic accounting, land surveying, and medicine."
+    },
+    {
+      "key": "card.realm.skill",
+      "value": "Skill"
+    },
+    {
+      "key": "card.realm.tab_people",
+      "value": "People"
+    },
+    {
+      "key": "card.realm.tab_scribes",
+      "value": "Scribes"
+    },
+    {
+      "key": "card.realm.tax_gentle",
+      "value": "Low Unrest"
+    },
+    {
+      "key": "card.realm.tax_high_desc",
+      "value": "Maximizes royal silver levies for great monuments and armies while testing local order."
+    },
+    {
+      "key": "card.realm.tax_low_desc",
+      "value": "Favors farmer prosperity and marketplace trade growth at modest treasury receipts."
+    },
+    {
+      "key": "card.realm.tax_royal",
+      "value": "High Revenue"
+    },
+    {
+      "key": "card.realm.trust",
+      "value": "Trust"
+    },
+    {
+      "key": "card.region.crown",
+      "value": "Royal Crown"
+    },
+    {
+      "key": "card.region.foreign_desc",
+      "value": "Trade partner city holding vital cedar, tin, or Sinai copper resources."
+    },
+    {
+      "key": "card.region.home_desc",
+      "value": "Core Egyptian Nome under your direct administration, taxation, and irrigation."
+    },
+    {
+      "key": "card.region.neighbor",
+      "value": "Neighboring Realm"
+    },
+    {
+      "key": "card.set.audio_desc",
+      "value": "Ambient Nile soundscape, ceremonial drums, and construction UI feedback cues."
+    },
+    {
+      "key": "card.set.audio_tag",
+      "value": "Sound"
+    },
+    {
+      "key": "card.set.cam_desc",
+      "value": "Adjusts pan drag speed and two-finger pinch zoom responsiveness."
+    },
+    {
+      "key": "card.set.cam_tag",
+      "value": "Navigation"
+    },
+    {
+      "key": "card.set.haptics_desc",
+      "value": "Subtle device vibration on royal decrees, construction completion, and battle alerts."
+    },
+    {
+      "key": "card.set.haptics_tag",
+      "value": "Feedback"
+    },
+    {
+      "key": "card.set.lang_desc",
+      "value": "Switch between English and Arabic script with mirrored RTL panels."
+    },
+    {
+      "key": "card.set.lang_tag",
+      "value": "Script"
+    },
+    {
+      "key": "card.set.layout_tag",
+      "value": "Readability"
+    },
+    {
+      "key": "card.set.notif_desc",
+      "value": "Choose whether the Royal Advisor surfaces all opportunities or urgent crises only."
+    },
+    {
+      "key": "card.set.notif_tag",
+      "value": "Alerts"
+    },
+    {
+      "key": "card.set.pause_desc",
+      "value": "Automatically pauses simulation speed when critical crises strike your realm."
+    },
+    {
+      "key": "card.set.pause_tag",
+      "value": "Safety"
+    },
+    {
+      "key": "card.set.qual_desc",
+      "value": "Adjust terrain LOD, shader complexity, and mobile battery efficiency."
+    },
+    {
+      "key": "card.set.qual_tag",
+      "value": "Engine"
+    },
+    {
+      "key": "card.set.save_desc",
+      "value": "Preserve deterministic world state to local device storage or restore immediately."
+    },
+    {
+      "key": "card.set.save_tag",
+      "value": "Archive"
+    },
+    {
+      "key": "card.set.shad_desc",
+      "value": "Real-time directional shadows across pyramids, obelisks, and Nile palm groves."
+    },
+    {
+      "key": "card.set.shad_tag",
+      "value": "Light"
+    },
+    {
+      "key": "card.set.slot1",
+      "value": "Slot 1"
+    },
+    {
+      "key": "card.set.switch_lang",
+      "value": "Switch Language"
+    },
+    {
+      "key": "card.set.uiscale_desc",
+      "value": "Scales HUD bars, card decks, and portraits for tablet or compact phone comfort."
+    },
+    {
+      "key": "card.status.active",
+      "value": "Active"
+    },
+    {
+      "key": "card.status.chartered",
+      "value": "Chartered"
+    },
+    {
+      "key": "card.status.content",
+      "value": "Content"
+    },
+    {
+      "key": "card.status.healthy",
+      "value": "Vital"
+    },
+    {
+      "key": "card.status.idle",
+      "value": "Docked"
+    },
+    {
+      "key": "card.status.low_funds",
+      "value": "Low Silver"
+    },
+    {
+      "key": "card.status.ok",
+      "value": "OK"
+    },
+    {
+      "key": "card.status.operational",
+      "value": "Operational"
+    },
+    {
+      "key": "card.status.ready",
+      "value": "Available"
+    },
+    {
+      "key": "card.status.sailing",
+      "value": "Nile Corridor"
+    },
+    {
+      "key": "card.tech.active_bonus",
+      "value": "Active Bonus"
+    },
+    {
+      "key": "card.tech.commission",
+      "value": "Research"
+    },
+    {
+      "key": "card.tech.locked",
+      "value": "Prereq Locked"
+    },
+    {
+      "key": "card.tech.requires",
+      "value": "Requires"
+    },
+    {
+      "key": "card.tech.unlocked",
+      "value": "Unlocked"
+    },
+    {
+      "key": "card.trd.avail_orig",
+      "value": "Avail"
+    },
+    {
+      "key": "card.trd.byblos_desc",
+      "value": "Dispatch sea-going merchant fleet to Byblos trading surplus Nile wheat for prized Levant cedar."
+    },
+    {
+      "key": "card.trd.cedar",
+      "value": "Cedar"
+    },
+    {
+      "key": "card.trd.compare_desc",
+      "value": "Byblos Sea Fleet brings +540d per 220t grain (2.45 d/t, high bulk). Sinai Caravan earns +280d per 80t (3.50 d/t, low reserve risk)."
+    },
+    {
+      "key": "card.trd.compare_title",
+      "value": "Trade Corridors Comparison"
+    },
+    {
+      "key": "card.trd.copper",
+      "value": "Copper"
+    },
+    {
+      "key": "card.trd.cost_risk",
+      "value": "Cost/Risk"
+    },
+    {
+      "key": "card.trd.cycle_route",
+      "value": "Change Corridor / Load"
+    },
+    {
+      "key": "card.trd.deben_per_ton",
+      "value": "d/t"
+    },
+    {
+      "key": "card.trd.dispatch_byblos",
+      "value": "Byblos Grain Fleet"
+    },
+    {
+      "key": "card.trd.dispatch_route",
+      "value": "Launch Route"
+    },
+    {
+      "key": "card.trd.expected_gain",
+      "value": "Return"
+    },
+    {
+      "key": "card.trd.fleet_desc",
+      "value": "Feluccas, grain barges, and warships ferrying cargo between Thebes, Memphis, and Per-Ramses."
+    },
+    {
+      "key": "card.trd.fleet_title",
+      "value": "Royal Nile River Fleet"
+    },
+    {
+      "key": "card.trd.focus_byblos",
+      "value": "View Coast"
+    },
+    {
+      "key": "card.trd.focus_sinai",
+      "value": "View Timna"
+    },
+    {
+      "key": "card.trd.gdp",
+      "value": "GDP"
+    },
+    {
+      "key": "card.trd.in_transit",
+      "value": "In Transit"
+    },
+    {
+      "key": "card.trd.need_220t",
+      "value": "Needs 220t Emmer Grain surplus"
+    },
+    {
+      "key": "card.trd.need_80t",
+      "value": "Needs 80t Emmer Grain"
+    },
+    {
+      "key": "card.trd.no_transit",
+      "value": "No player or merchant shipments currently crossing Nile corridors."
+    },
+    {
+      "key": "card.trd.on_arrival",
+      "value": "on arrival"
+    },
+    {
+      "key": "card.trd.open_commerce",
+      "value": "View Trade Fleets"
+    },
+    {
+      "key": "card.trd.origin_silo",
+      "value": "Crown Silo"
+    },
+    {
+      "key": "card.trd.risk_lbl",
+      "value": "risk"
+    },
+    {
+      "key": "card.trd.river_active",
+      "value": "Cruising"
+    },
+    {
+      "key": "card.trd.sail_byblos",
+      "value": "Sail to Byblos"
+    },
+    {
+      "key": "card.trd.send_sinai",
+      "value": "Send Caravan"
+    },
+    {
+      "key": "card.trd.sinai_desc",
+      "value": "Overland desert caravan provisioning Timna miners with grain in exchange for smelted copper."
+    },
+    {
+      "key": "card.trd.step_cargo",
+      "value": "4.Cargo"
+    },
+    {
+      "key": "card.trd.step_dest",
+      "value": "2.Dest"
+    },
+    {
+      "key": "card.trd.step_orig",
+      "value": "1.Origin"
+    },
+    {
+      "key": "card.trd.step_trans",
+      "value": "3.Transport"
+    },
+    {
+      "key": "card.trd.tracker_title",
+      "value": "Active Logistics & Shipments"
+    },
+    {
+      "key": "card.trd.transport_barge",
+      "value": "Nile River Barge"
+    },
+    {
+      "key": "card.trd.transport_land",
+      "value": "Sinai Donkey Caravan"
+    },
+    {
+      "key": "card.trd.transport_ox",
+      "value": "Heavy Ox Cart"
+    },
+    {
+      "key": "card.trd.transport_sea",
+      "value": "Cedar Barge Fleet"
+    },
+    {
+      "key": "card.trd.vessels",
+      "value": "Vessels"
+    },
+    {
+      "key": "card.trd.voyage_tag",
+      "value": "Maritime Route"
+    },
+    {
+      "key": "card.trd.vs",
+      "value": "vs"
+    },
+    {
+      "key": "card.trd.wheat_price",
+      "value": "Grain Spot"
+    },
+    {
+      "key": "card.trd.wizard_title",
+      "value": "Guided Trade Route Setup"
+    },
+    {
+      "key": "card.unit.ton",
+      "value": "t"
+    },
+    {
+      "key": "card.warn.bottleneck",
+      "value": "Material Bottleneck"
+    },
+    {
+      "key": "card.warn.low_silo",
+      "value": "Grain Bottleneck"
+    },
+    {
+      "key": "card.warn.needs_care",
+      "value": "Needs Water/Seed"
+    },
+    {
+      "key": "card.warn.needs_drill",
+      "value": "Needs Drill"
+    },
+    {
+      "key": "card.warn.silo_full",
+      "value": "Storage Near Full"
+    },
+    {
+      "key": "card.warn.unrest",
+      "value": "Low Order"
+    },
+    {
+      "key": "card.wf.crafts",
+      "value": "Craft"
+    },
+    {
+      "key": "card.wf.employed",
+      "value": "Employed"
+    },
+    {
+      "key": "card.wf.farms",
+      "value": "Farms"
+    },
+    {
+      "key": "card.wf.focus_agri",
+      "value": "Agrarian"
+    },
+    {
+      "key": "card.wf.focus_bal",
+      "value": "Balanced"
+    },
+    {
+      "key": "card.wf.focus_ind",
+      "value": "Industry"
+    },
+    {
+      "key": "card.wf.focus_mil",
+      "value": "Defense"
+    },
+    {
+      "key": "card.wf.focus_mon",
+      "value": "Works"
+    },
+    {
+      "key": "card.wf.focus_trd",
+      "value": "Trade"
+    },
+    {
+      "key": "card.wf.idle",
+      "value": "Free"
+    },
+    {
+      "key": "card.wf.priests",
+      "value": "Priests"
+    },
+    {
+      "key": "card.wf.scribes",
+      "value": "Scribes"
+    },
+    {
+      "key": "card.wf.scribes_priests",
+      "value": "Clergy/Scribe"
+    },
+    {
+      "key": "card.wf.shift_focus",
+      "value": "Priority"
+    },
+    {
+      "key": "card.wf.soldiers",
+      "value": "Army"
+    },
+    {
+      "key": "card.wf.title",
+      "value": "Royal Workforce Charter"
+    },
+    {
+      "key": "card.wf.trade_admin",
+      "value": "Trade/Admin"
+    },
+    {
+      "key": "card.wf.works",
+      "value": "Labor"
+    },
+    {
+      "key": "glossary.ar.Akhet",
+      "value": "موسم الفيضان (يوليو–أكتوبر): تغمر المياه السهول فتودع الطمي ويعمل الفلاحون في بناء الصروح."
+    },
+    {
+      "key": "glossary.ar.Corvée",
+      "value": "خدمة موسمية للري وشق الترع وصيانة المعابد مقابل حصص خبز وجعة ملكية يومية."
+    },
+    {
+      "key": "glossary.ar.Deben",
+      "value": "وحدة وزن وتبادل في المملكة الحديثة (~91 جم نحاس/فضة) لقياس قيم الحبوب والسلع."
+    },
+    {
+      "key": "glossary.ar.Fellah",
+      "value": "الفلاح المصري الذي يفلح أحواض النيل ويشكل العماد السكاني والغذائي للمملكة."
+    },
+    {
+      "key": "glossary.ar.Kemet",
+      "value": "الأرض السوداء: اسم مصر القديم نسبة إلى طمي النيل الخصيب في مقابل الأرض الحمراء الصحراوية."
+    },
+    {
+      "key": "glossary.ar.Ma'at",
+      "value": "العدل والحق والتوازن الكوني الذي يقوم الملك بصيانته ودفع الفوضى والقحط عن البلاد."
+    },
+    {
+      "key": "glossary.ar.Malqaf",
+      "value": "ملقف هوائي مائل على الأسطح لالتقاط نسيم الشمال اللطيف وتبريد المنازل صيفاً."
+    },
+    {
+      "key": "glossary.ar.Peret",
+      "value": "موسم الإنبات والزراعة (نوفمبر–فبراير): تنحسر المياه وتُحرث الأحواض لبذر قمح الإيمر والشعير."
+    },
+    {
+      "key": "glossary.ar.Shaduf",
+      "value": "رافعة يدوية لرفع مياه النيل إلى المدرجات والحقول المرتفعة باستخدام دلو وثقل موازن."
+    },
+    {
+      "key": "glossary.ar.Shemu",
+      "value": "موسم الحصاد وانخفاض النهر (مارس–يونيو): تُحصد الغلال بالمناجل وتُخزن في الصوامع الملكية."
+    },
+    {
+      "key": "glossary.ar.Tabun",
+      "value": "فرن طيني مخروطي في أفنية الدور لخبز الخبز البلدي المصنوع من قمح الإيمر."
+    },
+    {
+      "key": "prev.ag.barley_eff",
+      "value": "Sows resilient Barley in basin parcels."
+    },
+    {
+      "key": "prev.ag.barley_risk",
+      "value": "Better salt tolerance than wheat; steady rations."
+    },
+    {
+      "key": "prev.ag.relief_eff",
+      "value": "Disburses 50t from royal granary to calm city hunger."
+    },
+    {
+      "key": "prev.ag.relief_risk",
+      "value": "Reduces reserve grain available for caravan exports."
+    },
+    {
+      "key": "prev.ag.sluice_eff",
+      "value": "Raises basin water access & reduces salt."
+    },
+    {
+      "key": "prev.ag.sluice_risk",
+      "value": "Harvest boost takes effect next season."
+    },
+    {
+      "key": "prev.ag.sow_eff",
+      "value": "Allocates basin labor & emmer seed to yield grain at harvest."
+    },
+    {
+      "key": "prev.ag.sow_risk",
+      "value": "Low Nile moisture reduces yield without sluice irrigation."
+    },
+    {
+      "key": "prev.ag.wheat_eff",
+      "value": "Assigns farmhands & sows Emmer Wheat in fallow plots."
+    },
+    {
+      "key": "prev.ag.wheat_risk",
+      "value": "High yield in wet basins; sensitive to drought."
+    },
+    {
+      "key": "prev.con.civic_eff",
+      "value": "Expands urban workshop output & public order."
+    },
+    {
+      "key": "prev.con.eff",
+      "value": "Adds active construction & increases local infrastructure capacity."
+    },
+    {
+      "key": "prev.con.market_eff",
+      "value": "Boosts trade flow, tariff collection & urban price stability."
+    },
+    {
+      "key": "prev.con.masons_eff",
+      "value": "Assigns +50 corvee stoneworkers to accelerate construction."
+    },
+    {
+      "key": "prev.con.masons_risk",
+      "value": "Draws higher regional grain rations while active."
+    },
+    {
+      "key": "prev.con.risk",
+      "value": "Consumes silver treasury; masons require grain supply."
+    },
+    {
+      "key": "prev.cul.temple_eff",
+      "value": "Raises cultural prestige, priests, and tourism silver."
+    },
+    {
+      "key": "prev.cul.temple_risk",
+      "value": "Adds 8 Deben monthly temple upkeep."
+    },
+    {
+      "key": "prev.dip.envoy_eff",
+      "value": "Opens high-level diplomatic mission to strengthen trust & prestige."
+    },
+    {
+      "key": "prev.dip.gift_eff",
+      "value": "Dispatches 120 Deben goldwork gift to foreign court."
+    },
+    {
+      "key": "prev.dip.gift_risk",
+      "value": "Raises trust before negotiating treaties or alliances."
+    },
+    {
+      "key": "prev.dip.pact_eff",
+      "value": "Enters formal 180-day bilateral trade & 15% tariff reduction."
+    },
+    {
+      "key": "prev.dip.pact_risk",
+      "value": "Acceptance depends on bilateral trust and goodwill."
+    },
+    {
+      "key": "prev.mil.drill_eff",
+      "value": "Raises formation readiness and shield-wall cohesion."
+    },
+    {
+      "key": "prev.mil.drill_risk",
+      "value": "Tires unit briefly while drilling 14 days."
+    },
+    {
+      "key": "prev.mil.fort_eff",
+      "value": "Raises mudbrick watchtowers, defensive ditches & battle alert."
+    },
+    {
+      "key": "prev.mil.fort_risk",
+      "value": "Draws 140 Deben silver from royal vaults."
+    },
+    {
+      "key": "prev.mil.mob_eff",
+      "value": "Raises regional guard readiness and border patrol vigilance."
+    },
+    {
+      "key": "prev.mil.mob_risk",
+      "value": "Increases daily rations while garrison stands mobilized."
+    },
+    {
+      "key": "prev.mil.rec_eff",
+      "value": "Enlists +25 Bronze-tipped spearmen into garrison ranks."
+    },
+    {
+      "key": "prev.mil.rec_risk",
+      "value": "New levies lower average drill until trained."
+    },
+    {
+      "key": "prev.mil.recruit_eff",
+      "value": "+25 infantry into selected regiment."
+    },
+    {
+      "key": "prev.mil.recruit_risk",
+      "value": "Increases grain demand & lowers readiness."
+    },
+    {
+      "key": "prev.pol.reform_eff",
+      "value": "Strengthens bureaucratic stability and reduces provincial graft."
+    },
+    {
+      "key": "prev.pol.reform_risk",
+      "value": "Requires 70%+ authority; may draw conservative nomarch resistance."
+    },
+    {
+      "key": "prev.pol.tax15_eff",
+      "value": "Raises market tax rate to 15% for monument & defense silver."
+    },
+    {
+      "key": "prev.pol.tax15_risk",
+      "value": "Elevated taxes can increase unrest and slow trade."
+    },
+    {
+      "key": "prev.pol.tax6_eff",
+      "value": "Lowers local tax burden to 6%, boosting trade & merchant harmony."
+    },
+    {
+      "key": "prev.pol.tax6_risk",
+      "value": "Reduces daily silver tax receipts vs 15% levy."
+    },
+    {
+      "key": "prev.pop.relief_eff",
+      "value": "Distributes 50t wheat to citizens, lowering hunger & unrest."
+    },
+    {
+      "key": "prev.pop.relief_risk",
+      "value": "Reduces royal granary buffer by 50t."
+    },
+    {
+      "key": "prev.pop.school_eff",
+      "value": "Trains royal scribes, unlocking bronze & calendar research."
+    },
+    {
+      "key": "prev.pop.school_risk",
+      "value": "Requires sustained treasury upkeep."
+    },
+    {
+      "key": "prev.res.fund_eff",
+      "value": "Allocates 90 Deben endowment to advance Bronze Age treatises."
+    },
+    {
+      "key": "prev.res.fund_risk",
+      "value": "Translates into breakthroughs over upcoming months."
+    },
+    {
+      "key": "prev.res.school_eff",
+      "value": "Establishes permanent Scribal Chancery boosting literacy & research."
+    },
+    {
+      "key": "prev.res.school_risk",
+      "value": "Adds modest monthly administrative maintenance."
+    },
+    {
+      "key": "prev.time.10d",
+      "value": "~10 days overland"
+    },
+    {
+      "key": "prev.time.14d",
+      "value": "~14 days"
+    },
+    {
+      "key": "prev.time.15d",
+      "value": "~15 days voyage"
+    },
+    {
+      "key": "prev.time.30d",
+      "value": "~30 days"
+    },
+    {
+      "key": "prev.time.45d",
+      "value": "~45 days"
+    },
+    {
+      "key": "prev.time.60d",
+      "value": "~60 days"
+    },
+    {
+      "key": "prev.time.85d",
+      "value": "~85 days to harvest"
+    },
+    {
+      "key": "prev.time.90d",
+      "value": "~90 days to harvest"
+    },
+    {
+      "key": "prev.time.instant",
+      "value": "Immediate"
+    },
+    {
+      "key": "prev.time.now",
+      "value": "Immediate"
+    },
+    {
+      "key": "prev.trd.byblos_eff",
+      "value": "Exports 220t grain & imports +540 Deben silver value."
+    },
+    {
+      "key": "prev.trd.byblos_risk",
+      "value": "Check granary buffer before exporting large grain cargoes."
+    },
+    {
+      "key": "prev.trd.mkt_eff",
+      "value": "Expands waterfront merchant stalls & tariff receipts."
+    },
+    {
+      "key": "prev.trd.mkt_risk",
+      "value": "Deducts 100 Deben founding capital from treasury."
+    },
+    {
+      "key": "prev.trd.risk",
+      "value": "Lowers local grain reserves; check harvest forecast first."
+    },
+    {
+      "key": "prev.trd.sinai_eff",
+      "value": "Exports 80t grain to Timna miners for +280 Deben copper yield."
+    },
+    {
+      "key": "prev.trd.sinai_risk",
+      "value": "Smaller cargo load ideal when reserves are tight."
+    },
+    {
+      "key": "prev.wf.eff",
+      "value": "Reallocates available citizens without double-counting toward the chosen royal sector."
+    },
+    {
+      "key": "prev.wf.risk",
+      "value": "Low-priority sectors may run understaffed when population is scarce."
+    },
+    {
+      "key": "prog.banner.new_chapter",
+      "value": "New Chronicle Chapter"
+    },
+    {
+      "key": "prog.banner.relief",
+      "value": "Royal Relief"
+    },
+    {
+      "key": "prog.banner.task_done",
+      "value": "Task Completed"
+    },
+    {
+      "key": "prog.banner.unlocked",
+      "value": "Unlocked"
+    },
+    {
+      "key": "prog.btn.claim",
+      "value": "Claim Reward"
+    },
+    {
+      "key": "prog.btn.focus",
+      "value": "Go & Focus"
+    },
+    {
+      "key": "prog.btn.relief",
+      "value": "Royal Relief"
+    },
+    {
+      "key": "prog.ch1.sub",
+      "value": "Survey young Waset along the Nile banks and sow your first basin."
+    },
+    {
+      "key": "prog.ch1.title",
+      "value": "Ch 1: The First Settlement"
+    },
+    {
+      "key": "prog.ch1.village_title",
+      "value": "Waset Village — Nile Banks"
+    },
+    {
+      "key": "prog.ch10.sub",
+      "value": "Enlist, equip, drill, and fortify standing guards along the Nile frontier."
+    },
+    {
+      "key": "prog.ch10.title",
+      "value": "Ch 10: Security & Defense"
+    },
+    {
+      "key": "prog.ch11.sub",
+      "value": "Coordinate multiple workshops, expanding urban districts, and advanced crafts."
+    },
+    {
+      "key": "prog.ch11.title",
+      "value": "Ch 11: A Complex Realm"
+    },
+    {
+      "key": "prog.ch12.sub",
+      "value": "Raise enduring monuments and crown a prosperous Bronze Age civilization."
+    },
+    {
+      "key": "prog.ch12.title",
+      "value": "Ch 12: Growing Kingdom"
+    },
+    {
+      "key": "prog.ch2.sub",
+      "value": "Dredge irrigation channels, expand harvests, and raise a vaulted granary."
+    },
+    {
+      "key": "prog.ch2.title",
+      "value": "Ch 2: Food & Water"
+    },
+    {
+      "key": "prog.ch3.sub",
+      "value": "Shelter growing families and strengthen the agricultural and craft labor force."
+    },
+    {
+      "key": "prog.ch3.title",
+      "value": "Ch 3: Housing & People"
+    },
+    {
+      "key": "prog.ch4.sub",
+      "value": "Smelt copper tools and stockpile timber and limestone for civic works."
+    },
+    {
+      "key": "prog.ch4.title",
+      "value": "Ch 4: Wood, Stone & Tools"
+    },
+    {
+      "key": "prog.ch5.sub",
+      "value": "Charter a village bazaar and dispatch your first river or desert caravan."
+    },
+    {
+      "key": "prog.ch5.title",
+      "value": "Ch 5: Markets & Trade"
+    },
+    {
+      "key": "prog.ch6.sub",
+      "value": "Balance grain security, fair royal taxation, and public stability."
+    },
+    {
+      "key": "prog.ch6.title",
+      "value": "Ch 6: Civic Needs & Order"
+    },
+    {
+      "key": "prog.ch7.sub",
+      "value": "Charter the House of Life scribal school and master foundational technologies."
+    },
+    {
+      "key": "prog.ch7.title",
+      "value": "Ch 7: Education & Tech"
+    },
+    {
+      "key": "prog.ch8.sub",
+      "value": "Consecrate a temple sanctuary and unite the people in sacred festivals."
+    },
+    {
+      "key": "prog.ch8.title",
+      "value": "Ch 8: Culture & Temples"
+    },
+    {
+      "key": "prog.ch9.sub",
+      "value": "Dispatch royal envoys, forge pacts, and sail the Levant cedar corridor."
+    },
+    {
+      "key": "prog.ch9.title",
+      "value": "Ch 9: Trade & Diplomacy"
+    },
+    {
+      "key": "prog.chapter",
+      "value": "Chapter"
+    },
+    {
+      "key": "prog.chronicle_done",
+      "value": "All 12 Chapters Crowned!"
+    },
+    {
+      "key": "prog.chronicle_done_sub",
+      "value": "Enjoy free Bronze Age civilization rule."
+    },
+    {
+      "key": "prog.con.housing",
+      "value": "Mudbrick Housing"
+    },
+    {
+      "key": "prog.con.housing_desc",
+      "value": "Expands family housing capacity and prevents urban overcrowding."
+    },
+    {
+      "key": "prog.diff.challenging",
+      "value": "Challenging"
+    },
+    {
+      "key": "prog.diff.relaxed",
+      "value": "Relaxed"
+    },
+    {
+      "key": "prog.diff.standard",
+      "value": "Standard"
+    },
+    {
+      "key": "prog.feat.cul",
+      "value": "Temples & Festivals"
+    },
+    {
+      "key": "prog.feat.diplo",
+      "value": "Diplomacy & Envoys"
+    },
+    {
+      "key": "prog.feat.gov",
+      "value": "Royal Court & Taxes"
+    },
+    {
+      "key": "prog.feat.irrig",
+      "value": "Irrigation & Barley"
+    },
+    {
+      "key": "prog.feat.mon",
+      "value": "Royal Monuments"
+    },
+    {
+      "key": "prog.feat.res",
+      "value": "Scribes & Research"
+    },
+    {
+      "key": "prog.health.alert_body",
+      "value": "Settlement reserves fell into acute distress."
+    },
+    {
+      "key": "prog.health.alert_hdr",
+      "value": "Royal Economic Warning"
+    },
+    {
+      "key": "prog.health.l0",
+      "value": "Stable (Level 0)"
+    },
+    {
+      "key": "prog.health.l1",
+      "value": "Watch Needed (Level 1)"
+    },
+    {
+      "key": "prog.health.l2",
+      "value": "Guided Recovery (Level 2)"
+    },
+    {
+      "key": "prog.health.l3",
+      "value": "Emergency Relief (Level 3)"
+    },
+    {
+      "key": "prog.how_prefix",
+      "value": "Next"
+    },
+    {
+      "key": "prog.mode.guided",
+      "value": "Guided Chronicle"
+    },
+    {
+      "key": "prog.mode.guided_hint",
+      "value": "Begin as a modest Nile village and gradually unlock farming, crafts, trade, and diplomacy across 12 chapters."
+    },
+    {
+      "key": "prog.mode.guided_rec",
+      "value": "Guided Chronicle (Recommended)"
+    },
+    {
+      "key": "prog.mode.sandbox",
+      "value": "Sandbox Mode"
+    },
+    {
+      "key": "prog.mode.sandbox_hint",
+      "value": "Open bronze kingdom with all civic, trade, diplomatic, and military systems unlocked immediately."
+    },
+    {
+      "key": "prog.ms.commerce",
+      "value": "Nile Commerce Awakening"
+    },
+    {
+      "key": "prog.ms.culture",
+      "value": "Sacred Precincts of Waset"
+    },
+    {
+      "key": "prog.ms.defense",
+      "value": "Shield of the Nile Frontier"
+    },
+    {
+      "key": "prog.ms.governance",
+      "value": "Order of Ma'at Established"
+    },
+    {
+      "key": "prog.ms.granary",
+      "value": "Vaulted Granary Mastery"
+    },
+    {
+      "key": "prog.ms.sovereign",
+      "value": "Crown of the Two Lands"
+    },
+    {
+      "key": "prog.opt_barley.desc",
+      "value": "Plant Six-Row Barley on at least one drier parcel for drought insurance."
+    },
+    {
+      "key": "prog.opt_barley.how",
+      "value": "Sow Six-Row Barley in Farmland."
+    },
+    {
+      "key": "prog.opt_barley.title",
+      "value": "Optional: Plant Hardy Barley"
+    },
+    {
+      "key": "prog.opt_barley.why",
+      "value": "Barley survives dry sandy soils better than emmer wheat."
+    },
+    {
+      "key": "prog.opt_sothic.desc",
+      "value": "Fund multiple scribal sessions or adopt Hieroglyphic Administration / Sothic Calendar."
+    },
+    {
+      "key": "prog.opt_sothic.how",
+      "value": "Fund Research Sessions in Realm -> Scribes."
+    },
+    {
+      "key": "prog.opt_sothic.title",
+      "value": "Optional: 18%+ Literacy"
+    },
+    {
+      "key": "prog.opt_sothic.why",
+      "value": "Higher literacy accelerates future scientific research."
+    },
+    {
+      "key": "prog.opt_vault.desc",
+      "value": "Accumulate 400t stored grain and 400 Silver Deben simultaneously."
+    },
+    {
+      "key": "prog.opt_vault.how",
+      "value": "Hold 400t Grain and 400 Deben together."
+    },
+    {
+      "key": "prog.opt_vault.title",
+      "value": "Optional: Royal Reserve 400/400"
+    },
+    {
+      "key": "prog.opt_vault.why",
+      "value": "Deep grain & silver reserves shield against multi-year drought."
+    },
+    {
+      "key": "prog.optional",
+      "value": "Optional"
+    },
+    {
+      "key": "prog.path_title",
+      "value": "The Path of Civilization"
+    },
+    {
+      "key": "prog.rec_chain.desc",
+      "value": "Resupply stalled workshops with copper or timber via relief, extraction, or market inflow."
+    },
+    {
+      "key": "prog.rec_chain.how",
+      "value": "Summon Royal Relief or trade for ore and cedar."
+    },
+    {
+      "key": "prog.rec_chain.title",
+      "value": "Recovery: Unblock Workshops"
+    },
+    {
+      "key": "prog.rec_chain.why",
+      "value": "Stalled foundries halt tool and bronze production."
+    },
+    {
+      "key": "prog.rec_food.desc",
+      "value": "Sow fallow fields, request Royal Relief rations, or restore granary stock above 60t."
+    },
+    {
+      "key": "prog.rec_food.how",
+      "value": "Sow free wheat/barley or tap Royal Relief."
+    },
+    {
+      "key": "prog.rec_food.title",
+      "value": "Recovery: Emergency Food"
+    },
+    {
+      "key": "prog.rec_food.why",
+      "value": "Low granaries threaten hunger and falling order."
+    },
+    {
+      "key": "prog.rec_silver.desc",
+      "value": "Restore solvency above 60 Deben via caravan trade, taxation, or Royal Relief."
+    },
+    {
+      "key": "prog.rec_silver.how",
+      "value": "Tap Royal Relief or dispatch a grain caravan."
+    },
+    {
+      "key": "prog.rec_silver.title",
+      "value": "Recovery: Treasury Relief"
+    },
+    {
+      "key": "prog.rec_silver.why",
+      "value": "Empty coffers block canals, repairs, and research."
+    },
+    {
+      "key": "prog.rec_unrest.desc",
+      "value": "Lower public discontent below 35% through food relief, lower taxes, or festivals."
+    },
+    {
+      "key": "prog.rec_unrest.how",
+      "value": "Release granary relief or lower tax burden."
+    },
+    {
+      "key": "prog.rec_unrest.title",
+      "value": "Recovery: Calm Civic Unrest"
+    },
+    {
+      "key": "prog.rec_unrest.why",
+      "value": "High discontent weakens stability and workshops."
+    },
+    {
+      "key": "prog.relief.banner_body",
+      "value": "Emergency supplies delivered to stabilize village reserves."
+    },
+    {
+      "key": "prog.relief.card_title",
+      "value": "Economic Health & Royal Relief"
+    },
+    {
+      "key": "prog.relief.cd",
+      "value": "Relief"
+    },
+    {
+      "key": "prog.relief.delivered_title",
+      "value": "Royal Emergency Relief Delivered"
+    },
+    {
+      "key": "prog.relief.left",
+      "value": "Relief Grants"
+    },
+    {
+      "key": "prog.relief.ok_desc",
+      "value": "Food reserves, treasury, and local workshops are functioning steadily."
+    },
+    {
+      "key": "prog.relief.reserved",
+      "value": "Economy Stable"
+    },
+    {
+      "key": "prog.relief.toast_ok",
+      "value": "Royal emergency convoy arrived!"
+    },
+    {
+      "key": "prog.relief.urgent",
+      "value": "Recovery"
+    },
+    {
+      "key": "prog.relief.used",
+      "value": "Max Relief"
+    },
+    {
+      "key": "prog.relief.warn_desc",
+      "value": "Real shortages detected in grain, silver, or materials. Summon Royal Relief if needed."
+    },
+    {
+      "key": "prog.reward.artisans",
+      "value": "Artisans"
+    },
+    {
+      "key": "prog.reward.citizens",
+      "value": "Citizens"
+    },
+    {
+      "key": "prog.reward.crowned",
+      "value": "Sovereign Kingdom Crowned!"
+    },
+    {
+      "key": "prog.reward.legitimacy",
+      "value": "Legitimacy"
+    },
+    {
+      "key": "prog.reward.literacy",
+      "value": "Literacy"
+    },
+    {
+      "key": "prog.reward.research",
+      "value": "Research"
+    },
+    {
+      "key": "prog.reward.scribes",
+      "value": "Scribes"
+    },
+    {
+      "key": "prog.reward.stability",
+      "value": "Stability"
+    },
+    {
+      "key": "prog.reward.unlocks",
+      "value": "Unlocks"
+    },
+    {
+      "key": "prog.reward.unrest",
+      "value": "Unrest"
+    },
+    {
+      "key": "prog.runway",
+      "value": "Food Runway"
+    },
+    {
+      "key": "prog.set.mode_desc",
+      "value": "Start a fresh 12-chapter Guided Chronicle village or an open Sandbox kingdom."
+    },
+    {
+      "key": "prog.set.mode_title",
+      "value": "Campaign Mode & New Start"
+    },
+    {
+      "key": "prog.set.qa_desc",
+      "value": "Temporarily reveals locked tabs and map lenses for inspection without faking completion."
+    },
+    {
+      "key": "prog.set.qa_hide",
+      "value": "Restore Guided Lock"
+    },
+    {
+      "key": "prog.set.qa_show",
+      "value": "Reveal All Tabs"
+    },
+    {
+      "key": "prog.set.qa_tag",
+      "value": "Diagnostics"
+    },
+    {
+      "key": "prog.set.qa_title",
+      "value": "QA: Reveal All Systems"
+    },
+    {
+      "key": "prog.set.start_guided",
+      "value": "New Guided"
+    },
+    {
+      "key": "prog.set.start_sandbox",
+      "value": "New Sandbox"
+    },
+    {
+      "key": "prog.t10_1.desc",
+      "value": "Enlist additional spearmen to protect trade routes and reach 75+ soldiers."
+    },
+    {
+      "key": "prog.t10_1.how",
+      "value": "Open Military and Enlist Soldiers."
+    },
+    {
+      "key": "prog.t10_1.title",
+      "value": "Muster 75+ Standing Guards"
+    },
+    {
+      "key": "prog.t10_1.why",
+      "value": "Standing guards deter desert raiders and protect caravans."
+    },
+    {
+      "key": "prog.t10_2.desc",
+      "value": "Train your soldiers to 70%+ readiness and build frontier fortifications."
+    },
+    {
+      "key": "prog.t10_2.how",
+      "value": "Drill Regiment and Fortify Camp in Military."
+    },
+    {
+      "key": "prog.t10_2.title",
+      "value": "Drill & Fortify Frontier"
+    },
+    {
+      "key": "prog.t10_2.why",
+      "value": "Prepared fortified troops uphold border security."
+    },
+    {
+      "key": "prog.t11_1.desc",
+      "value": "Maintain 700+ citizens, 180t+ grain, and at least 2 operating craft/civic workshops."
+    },
+    {
+      "key": "prog.t11_1.how",
+      "value": "Reach 700+ population, 180t+ grain & active workshops."
+    },
+    {
+      "key": "prog.t11_1.title",
+      "value": "Sustain 700+ Citizens & Crafts"
+    },
+    {
+      "key": "prog.t11_1.why",
+      "value": "A balanced kingdom thrives across fields and workshops alike."
+    },
+    {
+      "key": "prog.t11_2.desc",
+      "value": "Complete at least 2 technologies and expand your civic works across districts."
+    },
+    {
+      "key": "prog.t11_2.how",
+      "value": "Research & adopt a second Bronze Age technology."
+    },
+    {
+      "key": "prog.t11_2.title",
+      "value": "Adopt 2+ Technologies"
+    },
+    {
+      "key": "prog.t11_2.why",
+      "value": "Scientific depth marks an advanced Bronze Age kingdom."
+    },
+    {
+      "key": "prog.t12_1.desc",
+      "value": "Commission or fund construction of an enduring royal monument or pylon complex."
+    },
+    {
+      "key": "prog.t12_1.how",
+      "value": "Open Build and fund Royal Monument works."
+    },
+    {
+      "key": "prog.t12_1.title",
+      "value": "Raise a Royal Monument"
+    },
+    {
+      "key": "prog.t12_1.why",
+      "value": "Monumental architecture unites labor, skill, and legacy."
+    },
+    {
+      "key": "prog.t12_2.desc",
+      "value": "Sustain 850+ citizens, 350+ Deben treasury, 70%+ stability, and active trade & defense."
+    },
+    {
+      "key": "prog.t12_2.how",
+      "value": "Hold 850+ pop, 350d treasury, 70%+ stability, 75+ troops."
+    },
+    {
+      "key": "prog.t12_2.title",
+      "value": "Crown of a Great Civilization"
+    },
+    {
+      "key": "prog.t12_2.why",
+      "value": "Your settlement has grown into an enduring Bronze Age power."
+    },
+    {
+      "key": "prog.t1_1.desc",
+      "value": "Inspect your settlement and let the Nile calendar turn for at least 1 day."
+    },
+    {
+      "key": "prog.t1_1.how",
+      "value": "Tap 1x or +1 Day on the top bar."
+    },
+    {
+      "key": "prog.t1_1.title",
+      "value": "Survey Waset & Begin Chronicle"
+    },
+    {
+      "key": "prog.t1_1.why",
+      "value": "Pharaoh must observe seasonal flood timing and village stores."
+    },
+    {
+      "key": "prog.t1_2.desc",
+      "value": "Assign villagers to plant Emmer Wheat on a fertile Nile floodplain parcel."
+    },
+    {
+      "key": "prog.t1_2.how",
+      "value": "Open Farmland and tap Sow Emmer Wheat."
+    },
+    {
+      "key": "prog.t1_2.title",
+      "value": "Sow Your First Emmer Field"
+    },
+    {
+      "key": "prog.t1_2.why",
+      "value": "Uncultivated silt yields nothing; early sowing prevents famine."
+    },
+    {
+      "key": "prog.t2_1.desc",
+      "value": "Ensure at least 2 floodplain parcels are actively planted with crops."
+    },
+    {
+      "key": "prog.t2_1.how",
+      "value": "Cycle to Basin #2 in Farmland and sow crops."
+    },
+    {
+      "key": "prog.t2_1.title",
+      "value": "Cultivate 2 Active Nile Basins"
+    },
+    {
+      "key": "prog.t2_1.why",
+      "value": "A single plot cannot sustain the settlement through low floods."
+    },
+    {
+      "key": "prog.t2_2.desc",
+      "value": "Open a basin feeder sluice or elevate parcel irrigation access to retain silt moisture."
+    },
+    {
+      "key": "prog.t2_2.how",
+      "value": "Open Farmland and tap Open Sluice."
+    },
+    {
+      "key": "prog.t2_2.title",
+      "value": "Dredge Basin Irrigation Sluice"
+    },
+    {
+      "key": "prog.t2_2.why",
+      "value": "Controlled water channels double harvest reliability."
+    },
+    {
+      "key": "prog.t2_3.desc",
+      "value": "Construct or expand granary storage in Construction so harvests do not spoil."
+    },
+    {
+      "key": "prog.t2_3.how",
+      "value": "Open Build and construct Municipal Granary."
+    },
+    {
+      "key": "prog.t2_3.title",
+      "value": "Raise a Vaulted Granary"
+    },
+    {
+      "key": "prog.t2_3.why",
+      "value": "Vaulted granaries shield surplus wheat from decay and drought."
+    },
+    {
+      "key": "prog.t3_1.desc",
+      "value": "Commission civic housing quarters in Construction to house incoming families."
+    },
+    {
+      "key": "prog.t3_1.how",
+      "value": "Open Build and build Mudbrick Housing Quarters."
+    },
+    {
+      "key": "prog.t3_1.title",
+      "value": "Expand Mudbrick Housing"
+    },
+    {
+      "key": "prog.t3_1.why",
+      "value": "Adequate housing enables family growth and worker vitality."
+    },
+    {
+      "key": "prog.t3_2.desc",
+      "value": "Grow your village population and stabilize daily grain rations."
+    },
+    {
+      "key": "prog.t3_2.how",
+      "value": "Sustain food reserves and inspect People growth."
+    },
+    {
+      "key": "prog.t3_2.title",
+      "value": "Reach 560+ Citizens"
+    },
+    {
+      "key": "prog.t3_2.why",
+      "value": "A larger populace staffs farms and bronze workshops together."
+    },
+    {
+      "key": "prog.t4_1.desc",
+      "value": "Support workshop crafting or accumulate at least 15t Bronze Tools / Ingots."
+    },
+    {
+      "key": "prog.t4_1.how",
+      "value": "Commission or support Bronze Foundry in Build."
+    },
+    {
+      "key": "prog.t4_1.title",
+      "value": "Provision Copper Foundry"
+    },
+    {
+      "key": "prog.t4_1.why",
+      "value": "Bronze tools boost artisan productivity and stonework."
+    },
+    {
+      "key": "prog.t4_2.desc",
+      "value": "Stockpile at least 45t Timber and 45t Limestone across your local market."
+    },
+    {
+      "key": "prog.t4_2.how",
+      "value": "Accumulate 45t Timber and 45t Limestone stock."
+    },
+    {
+      "key": "prog.t4_2.title",
+      "value": "Stockpile Timber & Stone"
+    },
+    {
+      "key": "prog.t4_2.why",
+      "value": "Markets, docks, and temples need cedar beams and limestone."
+    },
+    {
+      "key": "prog.t5_1.desc",
+      "value": "Establish an organized urban bazaar in Commerce or Build."
+    },
+    {
+      "key": "prog.t5_1.how",
+      "value": "Open Commerce and tap Charter City Bazaar."
+    },
+    {
+      "key": "prog.t5_1.title",
+      "value": "Charter Village Marketplace"
+    },
+    {
+      "key": "prog.t5_1.why",
+      "value": "Organized stalls circulate goods and raise market tariffs."
+    },
+    {
+      "key": "prog.t5_2.desc",
+      "value": "Send grain or regional goods along the Nile or Sinai corridor."
+    },
+    {
+      "key": "prog.t5_2.how",
+      "value": "Send a Sinai Caravan or cargo in Commerce."
+    },
+    {
+      "key": "prog.t5_2.title",
+      "value": "Dispatch First Trade Caravan"
+    },
+    {
+      "key": "prog.t5_2.why",
+      "value": "Caravans convert grain surpluses into silver deben and copper ore."
+    },
+    {
+      "key": "prog.t6_1.desc",
+      "value": "Keep citizen unrest low and royal granary reserves above 120 tons."
+    },
+    {
+      "key": "prog.t6_1.how",
+      "value": "Keep Stability >= 68% and Granary >= 120t."
+    },
+    {
+      "key": "prog.t6_1.title",
+      "value": "Sustain Stability & Food"
+    },
+    {
+      "key": "prog.t6_1.why",
+      "value": "Content households pay taxes reliably without unrest."
+    },
+    {
+      "key": "prog.t6_2.desc",
+      "value": "Adjust tax policy or enact an administrative reform in the Royal Court."
+    },
+    {
+      "key": "prog.t6_2.how",
+      "value": "Open Realm -> Court and adjust Tax or Enact Reform."
+    },
+    {
+      "key": "prog.t6_2.title",
+      "value": "Enact Fiscal Policy or Reform"
+    },
+    {
+      "key": "prog.t6_2.why",
+      "value": "Wise taxation sustains state works without crushing peasants."
+    },
+    {
+      "key": "prog.t7_1.desc",
+      "value": "Establish a House of Life scribal academy to train administrators and researchers."
+    },
+    {
+      "key": "prog.t7_1.how",
+      "value": "Open Realm -> Scribes and Charter Scribal School."
+    },
+    {
+      "key": "prog.t7_1.title",
+      "value": "Charter House of Life School"
+    },
+    {
+      "key": "prog.t7_1.why",
+      "value": "Scribes accelerate technology and audit state granaries."
+    },
+    {
+      "key": "prog.t7_2.desc",
+      "value": "Fund and complete theoretical and practical adoption of any Bronze Age technology."
+    },
+    {
+      "key": "prog.t7_2.how",
+      "value": "Open Realm -> Scribes, fund research & adopt tech."
+    },
+    {
+      "key": "prog.t7_2.title",
+      "value": "Adopt First Bronze Technology"
+    },
+    {
+      "key": "prog.t7_2.why",
+      "value": "Adopted technologies permanently improve yields and crafts."
+    },
+    {
+      "key": "prog.t8_1.desc",
+      "value": "Found a temple sanctuary in Construction or Realm Culture to anchor civic devotion."
+    },
+    {
+      "key": "prog.t8_1.how",
+      "value": "Open Build or Court to consecrate a Temple."
+    },
+    {
+      "key": "prog.t8_1.title",
+      "value": "Consecrate Cult Temple"
+    },
+    {
+      "key": "prog.t8_1.why",
+      "value": "Temples uplift royal legitimacy and spiritual cohesion."
+    },
+    {
+      "key": "prog.t8_2.desc",
+      "value": "Sponsor a sacred Nile or Harvest festival to uplift citizens across the realm."
+    },
+    {
+      "key": "prog.t8_2.how",
+      "value": "Open Realm -> Court and sponsor Festival."
+    },
+    {
+      "key": "prog.t8_2.title",
+      "value": "Sponsor Sacred Festival"
+    },
+    {
+      "key": "prog.t8_2.why",
+      "value": "Festivals ease civic discontent and inspire cultural prestige."
+    },
+    {
+      "key": "prog.t9_1.desc",
+      "value": "Open foreign diplomacy with Byblos, Per-Ramses, or Timna via envoy or diplomatic gift."
+    },
+    {
+      "key": "prog.t9_1.how",
+      "value": "Open Commerce -> Courts and dispatch Envoy."
+    },
+    {
+      "key": "prog.t9_1.title",
+      "value": "Dispatch Foreign Envoy"
+    },
+    {
+      "key": "prog.t9_1.why",
+      "value": "Friendly neighbors protect sea corridors and copper routes."
+    },
+    {
+      "key": "prog.t9_2.desc",
+      "value": "Propose a bilateral trade pact and dispatch a second maritime/caravan shipment."
+    },
+    {
+      "key": "prog.t9_2.how",
+      "value": "Propose Trade Pact and dispatch 2+ trade shipments."
+    },
+    {
+      "key": "prog.t9_2.title",
+      "value": "Sign Trade Accord & Sail"
+    },
+    {
+      "key": "prog.t9_2.why",
+      "value": "Bilateral accords cut customs tariffs and expand cedar inflow."
+    },
+    {
+      "key": "prog.tasks",
+      "value": "Tasks"
+    },
+    {
+      "key": "prog.toast.claimed",
+      "value": "Task reward claimed!"
+    },
+    {
+      "key": "prog.toast.guided_started",
+      "value": "Started Guided Chronicle."
+    },
+    {
+      "key": "prog.toast.qa_toggled",
+      "value": "Feature visibility toggled."
+    },
+    {
+      "key": "prog.toast.sandbox_started",
+      "value": "Started Sandbox Kingdom."
+    },
+    {
+      "key": "prog.unit.day_short",
+      "value": "d"
+    },
+    {
+      "key": "prog.unit.meter_short",
+      "value": "m"
+    },
+    {
+      "key": "prog.unlocked_lbl",
+      "value": "Systems"
+    },
+    {
+      "key": "ui.adv.bottleneck_title",
+      "value": "Workshop Supply Bottleneck"
+    },
+    {
+      "key": "ui.adv.diplo_opp",
+      "value": "Diplomacy: Strengthen Levant Accord"
+    },
+    {
+      "key": "ui.adv.dry_title",
+      "value": "Low Soil Moisture in Basin"
+    },
+    {
+      "key": "ui.adv.famine_title",
+      "value": "Crisis: Grain Reserves Depleted"
+    },
+    {
+      "key": "ui.adv.food_low_title",
+      "value": "Food Reserve Warning"
+    },
+    {
+      "key": "ui.adv.high_flood",
+      "value": "High Nile Crest Alert"
+    },
+    {
+      "key": "ui.adv.infra_title",
+      "value": "Sluice & Canal Maintenance Needed"
+    },
+    {
+      "key": "ui.adv.inspect_btn",
+      "value": "Inspect & Act"
+    },
+    {
+      "key": "ui.adv.low_flood",
+      "value": "Warning: Shallow Nile Flood"
+    },
+    {
+      "key": "ui.adv.mil_ready_title",
+      "value": "Regimental Drill & Levy Notice"
+    },
+    {
+      "key": "ui.adv.mil_threat_title",
+      "value": "Frontier Border Vulnerability"
+    },
+    {
+      "key": "ui.adv.needs_gap",
+      "value": "Household Needs Require Attention"
+    },
+    {
+      "key": "ui.adv.next_btn",
+      "value": "Next / Skip"
+    },
+    {
+      "key": "ui.adv.opp_badge",
+      "value": "OPPORTUNITY"
+    },
+    {
+      "key": "ui.adv.pending_dec_title",
+      "value": "Royal Petition Awaiting Seal"
+    },
+    {
+      "key": "ui.adv.royal_relief_title",
+      "value": "Royal Emergency Relief Available"
+    },
+    {
+      "key": "ui.adv.settlement_evol",
+      "value": "Urban Evolution Milestone"
+    },
+    {
+      "key": "ui.adv.sinai_opp",
+      "value": "Opportunity: Sinai Copper Caravan"
+    },
+    {
+      "key": "ui.adv.tech_idle",
+      "value": "House of Life Awaits Decree"
+    },
+    {
+      "key": "ui.adv.unrest_title",
+      "value": "Domestic Unrest & Civic Pressure"
+    },
+    {
+      "key": "ui.adv.urgent_badge",
+      "value": "URGENT"
+    },
+    {
+      "key": "ui.adv.watch_badge",
+      "value": "ADVISORY"
+    },
+    {
+      "key": "ui.advisor.construct_btn",
+      "value": "Build Granary"
+    },
+    {
+      "key": "ui.advisor.construct_obj",
+      "value": "Expand storage capacity to safeguard harvest surplus."
+    },
+    {
+      "key": "ui.advisor.construct_title",
+      "value": "2. CIVIC EXPANSION: Commission Royal Granary Expansion"
+    },
+    {
+      "key": "ui.advisor.farmland_btn",
+      "value": "Cultivate Land"
+    },
+    {
+      "key": "ui.advisor.farmland_obj",
+      "value": "Tap a Nile field or open Farmland to sow wheat or barley."
+    },
+    {
+      "key": "ui.advisor.farmland_title",
+      "value": "1. NILE FARMLAND: Cultivate Basins Before Floodwaters Recede"
+    },
+    {
+      "key": "ui.advisor.pop_btn",
+      "value": "Scribal School"
+    },
+    {
+      "key": "ui.advisor.pop_obj",
+      "value": "Inspect Thebes citizenry and train administrators."
+    },
+    {
+      "key": "ui.advisor.pop_title",
+      "value": "3. CITIZENRY & SCRIBES: Charter House of Life Scribal School"
+    },
+    {
+      "key": "ui.advisor.sandbox_obj",
+      "value": "Granaries stocked · Nile irrigation flowing · Full command unlocked"
+    },
+    {
+      "key": "ui.advisor.sandbox_title",
+      "value": "Sovereign Command — Thebes · Sandbox Mode Active"
+    },
+    {
+      "key": "ui.advisor.skip",
+      "value": "Free Play"
+    },
+    {
+      "key": "ui.advisor.trade_btn",
+      "value": "Nile Trade"
+    },
+    {
+      "key": "ui.advisor.trade_obj",
+      "value": "Export grain downriver to Byblos for copper and cedar."
+    },
+    {
+      "key": "ui.advisor.trade_title",
+      "value": "4. COMMERCE & TRADE: Dispatch Nile Trade Expedition"
+    },
+    {
+      "key": "ui.cam.home",
+      "value": "H"
+    },
+    {
+      "key": "ui.cam.rotate",
+      "value": "R"
+    },
+    {
+      "key": "ui.chron.tab_goals",
+      "value": "Goals & Regions"
+    },
+    {
+      "key": "ui.chron.tab_history",
+      "value": "Chronicle & Why"
+    },
+    {
+      "key": "ui.chronicle.empty",
+      "value": "Royal annals await decrees, caravans, and seasonal floods."
+    },
+    {
+      "key": "ui.chronicle.recent_hdr",
+      "value": "Recent Annals"
+    },
+    {
+      "key": "ui.chronicle.title",
+      "value": "Royal Chronicle & Causal Inquiry"
+    },
+    {
+      "key": "ui.chronicle.why_grain",
+      "value": "Why? Grain & Flood"
+    },
+    {
+      "key": "ui.chronicle.why_grain_btn",
+      "value": "Why? Grain Price"
+    },
+    {
+      "key": "ui.chronicle.why_hdr",
+      "value": "Causal Why?"
+    },
+    {
+      "key": "ui.chronicle.why_legit",
+      "value": "Why? Crown Legitimacy"
+    },
+    {
+      "key": "ui.chronicle.why_legit_btn",
+      "value": "Why? Legitimacy"
+    },
+    {
+      "key": "ui.city.byblos",
+      "value": "Byblos (Gubla)"
+    },
+    {
+      "key": "ui.city.byblos_full",
+      "value": "Byblos (Cedar Port)"
+    },
+    {
+      "key": "ui.city.fayum",
+      "value": "Fayum Oasis"
+    },
+    {
+      "key": "ui.city.fayum_full",
+      "value": "Fayum (Lake Moeris)"
+    },
+    {
+      "key": "ui.city.memphis",
+      "value": "Memphis"
+    },
+    {
+      "key": "ui.city.memphis_full",
+      "value": "Memphis & Saqqara"
+    },
+    {
+      "key": "ui.city.ramses",
+      "value": "Per-Ramses"
+    },
+    {
+      "key": "ui.city.ramses_full",
+      "value": "Per-Ramses (Delta)"
+    },
+    {
+      "key": "ui.city.thebes",
+      "value": "Thebes (Waset)"
+    },
+    {
+      "key": "ui.city.timna",
+      "value": "Timna"
+    },
+    {
+      "key": "ui.city.timna_full",
+      "value": "Timna (Sinai Mines)"
+    },
+    {
+      "key": "ui.commerce.grain_price",
+      "value": "Grain Spot Price"
+    },
+    {
+      "key": "ui.commerce.market_btn",
+      "value": "Charter District Marketplace (100 Deben)"
+    },
+    {
+      "key": "ui.commerce.market_short",
+      "value": "City Marketplace"
+    },
+    {
+      "key": "ui.commerce.sub_diplo",
+      "value": "Diplomacy & Treaties"
+    },
+    {
+      "key": "ui.commerce.sub_trade",
+      "value": "Caravans & Markets"
+    },
+    {
+      "key": "ui.commerce.tab_diplo",
+      "value": "Foreign Diplomacy"
+    },
+    {
+      "key": "ui.commerce.tab_trade",
+      "value": "Trade & Market"
+    },
+    {
+      "key": "ui.commerce.title",
+      "value": "Nile Commerce & Foreign Courts"
+    },
+    {
+      "key": "ui.common.active",
+      "value": "Active"
+    },
+    {
+      "key": "ui.common.causal",
+      "value": "Why?"
+    },
+    {
+      "key": "ui.common.close",
+      "value": "Close"
+    },
+    {
+      "key": "ui.common.confirm",
+      "value": "Confirm"
+    },
+    {
+      "key": "ui.common.decrees",
+      "value": "Decrees"
+    },
+    {
+      "key": "ui.common.done",
+      "value": "Completed"
+    },
+    {
+      "key": "ui.common.guide",
+      "value": "Guide"
+    },
+    {
+      "key": "ui.common.load",
+      "value": "Load"
+    },
+    {
+      "key": "ui.common.menu",
+      "value": "Menu"
+    },
+    {
+      "key": "ui.common.realm",
+      "value": "Realm"
+    },
+    {
+      "key": "ui.common.resume",
+      "value": "Resume Game"
+    },
+    {
+      "key": "ui.common.save",
+      "value": "Save"
+    },
+    {
+      "key": "ui.common.settings",
+      "value": "Settings"
+    },
+    {
+      "key": "ui.con.condition",
+      "value": "Stone Integrity"
+    },
+    {
+      "key": "ui.con.phase",
+      "value": "Stage"
+    },
+    {
+      "key": "ui.con.stone_stock",
+      "value": "Stone"
+    },
+    {
+      "key": "ui.con.workers",
+      "value": "Masons"
+    },
+    {
+      "key": "ui.construction.desc",
+      "value": "Assigns masons and timber to raise monumental stone and brick works in the province."
+    },
+    {
+      "key": "ui.construction.foundry",
+      "value": "Bronze Foundry"
+    },
+    {
+      "key": "ui.construction.foundry_btn",
+      "value": "Commission Bronze Foundry (180 Deben)"
+    },
+    {
+      "key": "ui.construction.granary",
+      "value": "Municipal Granary"
+    },
+    {
+      "key": "ui.construction.granary_btn",
+      "value": "Commission Royal Granary Expansion (150 Deben)"
+    },
+    {
+      "key": "ui.construction.granary_done",
+      "value": "Royal Granary Commissioned"
+    },
+    {
+      "key": "ui.construction.grand_monument_btn",
+      "value": "Commission Royal Sanctuary Monument (250 Deben)"
+    },
+    {
+      "key": "ui.construction.monuments_hdr",
+      "value": "Great Works"
+    },
+    {
+      "key": "ui.construction.obelisk_btn",
+      "value": "Erect Solar Obelisk Monument (250 Deben)"
+    },
+    {
+      "key": "ui.construction.sanctuary",
+      "value": "Royal Sanctuary Pavilion"
+    },
+    {
+      "key": "ui.construction.title",
+      "value": "Civic & Monument Projects"
+    },
+    {
+      "key": "ui.date.bce",
+      "value": "BCE"
+    },
+    {
+      "key": "ui.diplo.alliance_btn",
+      "value": "Propose Defensive Alliance (360d)"
+    },
+    {
+      "key": "ui.diplo.gift",
+      "value": "Send Gift"
+    },
+    {
+      "key": "ui.diplo.gift_btn",
+      "value": "Send Royal Gold Gift (120 Deben)"
+    },
+    {
+      "key": "ui.diplo.hostility",
+      "value": "Hostile"
+    },
+    {
+      "key": "ui.diplo.propose_pact",
+      "value": "Propose Trade Pact"
+    },
+    {
+      "key": "ui.diplo.renew_pact",
+      "value": "Expand Trade Accord"
+    },
+    {
+      "key": "ui.diplo.respect",
+      "value": "Respect"
+    },
+    {
+      "key": "ui.diplo.standing",
+      "value": "Trust / Respect / Hostility"
+    },
+    {
+      "key": "ui.diplo.trade_pact_btn",
+      "value": "Propose Trade Tariff Pact (180d)"
+    },
+    {
+      "key": "ui.diplo.treaties",
+      "value": "Active Treaties"
+    },
+    {
+      "key": "ui.diplo.trust",
+      "value": "Trust"
+    },
+    {
+      "key": "ui.farmland.actions",
+      "value": "Cultivation Actions"
+    },
+    {
+      "key": "ui.farmland.barley",
+      "value": "Six-Row Barley"
+    },
+    {
+      "key": "ui.farmland.close",
+      "value": "Close Parcel"
+    },
+    {
+      "key": "ui.farmland.conditions",
+      "value": "Field Conditions"
+    },
+    {
+      "key": "ui.farmland.consequence",
+      "value": "Expected Consequence"
+    },
+    {
+      "key": "ui.farmland.consequence_body",
+      "value": "Mobilizes peasant laborers and moves basin from Fallow to Seed Sown. Yield matures across Peret into Shemu harvest."
+    },
+    {
+      "key": "ui.farmland.crop",
+      "value": "Crop"
+    },
+    {
+      "key": "ui.farmland.fallow",
+      "value": "Fallow"
+    },
+    {
+      "key": "ui.farmland.fertility",
+      "value": "Fertility"
+    },
+    {
+      "key": "ui.farmland.flood",
+      "value": "Flood Silt"
+    },
+    {
+      "key": "ui.farmland.granary",
+      "value": "Crown Granary"
+    },
+    {
+      "key": "ui.farmland.irrig_access",
+      "value": "Canal Reach"
+    },
+    {
+      "key": "ui.farmland.irrigate",
+      "value": "Open Sluice"
+    },
+    {
+      "key": "ui.farmland.irrigation",
+      "value": "Dig Basin Irrigation Sluice (120 Deben)"
+    },
+    {
+      "key": "ui.farmland.irrigation_short",
+      "value": "Irrigation"
+    },
+    {
+      "key": "ui.farmland.moisture",
+      "value": "Moisture"
+    },
+    {
+      "key": "ui.farmland.parcel",
+      "value": "Parcel"
+    },
+    {
+      "key": "ui.farmland.plant_barley",
+      "value": "Plant Six-Row Barley"
+    },
+    {
+      "key": "ui.farmland.plant_barley_done",
+      "value": "Six-Row Barley Sown"
+    },
+    {
+      "key": "ui.farmland.plant_wheat",
+      "value": "Plant Emmer Wheat"
+    },
+    {
+      "key": "ui.farmland.plant_wheat_done",
+      "value": "Emmer Wheat Sown"
+    },
+    {
+      "key": "ui.farmland.salinity",
+      "value": "Salinity"
+    },
+    {
+      "key": "ui.farmland.season",
+      "value": "Season"
+    },
+    {
+      "key": "ui.farmland.sow_barley",
+      "value": "Sow Barley"
+    },
+    {
+      "key": "ui.farmland.sow_wheat",
+      "value": "Sow Emmer Wheat"
+    },
+    {
+      "key": "ui.farmland.stage",
+      "value": "Stage"
+    },
+    {
+      "key": "ui.farmland.title",
+      "value": "Nile Basin Parcel"
+    },
+    {
+      "key": "ui.farmland.wheat",
+      "value": "Emmer Wheat"
+    },
+    {
+      "key": "ui.gov.discontent",
+      "value": "Discontent"
+    },
+    {
+      "key": "ui.gov.stability",
+      "value": "Stability"
+    },
+    {
+      "key": "ui.hud.armed",
+      "value": "Armed"
+    },
+    {
+      "key": "ui.hud.date_fmt",
+      "value": "{0} BCE · Month {1}, Day {2}"
+    },
+    {
+      "key": "ui.hud.deben",
+      "value": "Deben"
+    },
+    {
+      "key": "ui.hud.deben_short",
+      "value": "d"
+    },
+    {
+      "key": "ui.hud.food",
+      "value": "Granary"
+    },
+    {
+      "key": "ui.hud.kingdom_title",
+      "value": "Kingdom of Kemet — Thebes"
+    },
+    {
+      "key": "ui.hud.pop",
+      "value": "Population"
+    },
+    {
+      "key": "ui.hud.stability",
+      "value": "Stability"
+    },
+    {
+      "key": "ui.hud.tons",
+      "value": "t"
+    },
+    {
+      "key": "ui.hud.treasury",
+      "value": "Treasury"
+    },
+    {
+      "key": "ui.hud.troops",
+      "value": "Troops"
+    },
+    {
+      "key": "ui.inspector.title",
+      "value": "World Entity Inspector"
+    },
+    {
+      "key": "ui.inspector.world_entity",
+      "value": "World Entity Inspector"
+    },
+    {
+      "key": "ui.irrig.canalditch",
+      "value": "Canal Sluice"
+    },
+    {
+      "key": "ui.irrig.canalditchnetwork",
+      "value": "Canal Network"
+    },
+    {
+      "key": "ui.irrig.naturalbasin",
+      "value": "Natural Basin"
+    },
+    {
+      "key": "ui.irrig.none",
+      "value": "Rain/Dry"
+    },
+    {
+      "key": "ui.irrig.shadoof",
+      "value": "Shaduf Lift"
+    },
+    {
+      "key": "ui.kingdom.kemet_short",
+      "value": "Kingdom of Kemet"
+    },
+    {
+      "key": "ui.lang.arabic",
+      "value": "العربية"
+    },
+    {
+      "key": "ui.lang.confirm",
+      "value": "Confirm & Enter Kingdom"
+    },
+    {
+      "key": "ui.lang.current",
+      "value": "Language"
+    },
+    {
+      "key": "ui.lang.english",
+      "value": "English"
+    },
+    {
+      "key": "ui.lang.subtitle",
+      "value": "Select your preferred language before entering Egypt"
+    },
+    {
+      "key": "ui.lang.title",
+      "value": "Language / اللغة"
+    },
+    {
+      "key": "ui.layers.agriculture",
+      "value": "Crops"
+    },
+    {
+      "key": "ui.layers.citizens_short",
+      "value": "Citizens"
+    },
+    {
+      "key": "ui.layers.environment",
+      "value": "Nature"
+    },
+    {
+      "key": "ui.layers.mil_short",
+      "value": "Army"
+    },
+    {
+      "key": "ui.layers.military",
+      "value": "Military"
+    },
+    {
+      "key": "ui.layers.population",
+      "value": "Citizenry"
+    },
+    {
+      "key": "ui.layers.title",
+      "value": "Map Overlays"
+    },
+    {
+      "key": "ui.layers.trade",
+      "value": "Trade"
+    },
+    {
+      "key": "ui.mil.cohesion",
+      "value": "Cohesion"
+    },
+    {
+      "key": "ui.mil.drill",
+      "value": "Drill"
+    },
+    {
+      "key": "ui.mil.morale",
+      "value": "Morale"
+    },
+    {
+      "key": "ui.mil.readiness",
+      "value": "Readiness"
+    },
+    {
+      "key": "ui.mil.recruit",
+      "value": "Enlist +25"
+    },
+    {
+      "key": "ui.mil.strength",
+      "value": "Strength"
+    },
+    {
+      "key": "ui.military.drill",
+      "value": "Regimental Drill Grounds"
+    },
+    {
+      "key": "ui.military.drill_btn",
+      "value": "14-Day Shield & Spear Drill (+15%)"
+    },
+    {
+      "key": "ui.military.focus",
+      "value": "Focus Camp"
+    },
+    {
+      "key": "ui.military.focus_btn",
+      "value": "Focus Camera on Regiment"
+    },
+    {
+      "key": "ui.military.fortified",
+      "value": "Fortified Camp"
+    },
+    {
+      "key": "ui.military.fortify",
+      "value": "Border Palisade & Watch"
+    },
+    {
+      "key": "ui.military.fortify_btn",
+      "value": "Fortify Camp & Issue Orders (140 Deben)"
+    },
+    {
+      "key": "ui.military.headcount",
+      "value": "Strength"
+    },
+    {
+      "key": "ui.military.morale",
+      "value": "Morale"
+    },
+    {
+      "key": "ui.military.open_field",
+      "value": "Field Camp"
+    },
+    {
+      "key": "ui.military.readiness",
+      "value": "Readiness"
+    },
+    {
+      "key": "ui.military.recruit",
+      "value": "Recruit Spearmen (+25)"
+    },
+    {
+      "key": "ui.military.recruit_btn",
+      "value": "Enlist +25 Spearmen (100 Deben)"
+    },
+    {
+      "key": "ui.military.recruits",
+      "value": "Recruits"
+    },
+    {
+      "key": "ui.military.soldiers",
+      "value": "Troops"
+    },
+    {
+      "key": "ui.military.supply",
+      "value": "Supply"
+    },
+    {
+      "key": "ui.military.title",
+      "value": "Medjay & Royal Armies"
+    },
+    {
+      "key": "ui.military.trained",
+      "value": "Trained"
+    },
+    {
+      "key": "ui.military.veterans",
+      "value": "Vets"
+    },
+    {
+      "key": "ui.nav.chronicle",
+      "value": "Chronicle"
+    },
+    {
+      "key": "ui.nav.commerce",
+      "value": "Commerce"
+    },
+    {
+      "key": "ui.nav.construction",
+      "value": "Construction"
+    },
+    {
+      "key": "ui.nav.farmland",
+      "value": "Farmland"
+    },
+    {
+      "key": "ui.nav.military",
+      "value": "Military"
+    },
+    {
+      "key": "ui.nav.population",
+      "value": "Population"
+    },
+    {
+      "key": "ui.nav.realm",
+      "value": "Realm"
+    },
+    {
+      "key": "ui.nav.trade",
+      "value": "Nile Trade"
+    },
+    {
+      "key": "ui.overlay.btn",
+      "value": "Layers"
+    },
+    {
+      "key": "ui.overlay.build",
+      "value": "Projects"
+    },
+    {
+      "key": "ui.overlay.clear",
+      "value": "Clear"
+    },
+    {
+      "key": "ui.overlay.crops",
+      "value": "Crops"
+    },
+    {
+      "key": "ui.overlay.culture",
+      "value": "Culture"
+    },
+    {
+      "key": "ui.overlay.diplo",
+      "value": "Diplomacy"
+    },
+    {
+      "key": "ui.overlay.econ",
+      "value": "Economy"
+    },
+    {
+      "key": "ui.overlay.legend_build",
+      "value": "Turquoise Halo: Active Royal Monument Construction Sites"
+    },
+    {
+      "key": "ui.overlay.legend_crops",
+      "value": "Green: Fertile Crops · Gold: Growing · Amber: Fallow"
+    },
+    {
+      "key": "ui.overlay.legend_culture",
+      "value": "Gold Halo: Consecrated Temples & Regional Cultural Prestige"
+    },
+    {
+      "key": "ui.overlay.legend_diplo",
+      "value": "Green Pact Ribbon: Trade Accord · Cyan: Warm · Amber: Neutral"
+    },
+    {
+      "key": "ui.overlay.legend_econ",
+      "value": "Gold: Strong Grain Market · Amber: Low Market Reserve"
+    },
+    {
+      "key": "ui.overlay.legend_mil",
+      "value": "Crimson Ring: Army Power & Fortified Readiness Perimeter"
+    },
+    {
+      "key": "ui.overlay.legend_none",
+      "value": "Select a strategic lens to inspect live Nile telemetry."
+    },
+    {
+      "key": "ui.overlay.legend_pop",
+      "value": "Ring Size: City Population · Green: Calm · Amber: Unrest"
+    },
+    {
+      "key": "ui.overlay.legend_trade",
+      "value": "Gold: Nile Barge Lane · Cyan: Byblos · Amber: Sinai Caravan"
+    },
+    {
+      "key": "ui.overlay.legend_water",
+      "value": "Cyan: Irrigated Basin · Red: Dry · Blue: City Depot"
+    },
+    {
+      "key": "ui.overlay.mil",
+      "value": "Military"
+    },
+    {
+      "key": "ui.overlay.off",
+      "value": "None"
+    },
+    {
+      "key": "ui.overlay.pop",
+      "value": "People"
+    },
+    {
+      "key": "ui.overlay.trade",
+      "value": "Trade"
+    },
+    {
+      "key": "ui.overlay.water",
+      "value": "Irrigation"
+    },
+    {
+      "key": "ui.place.confirm",
+      "value": "Build Here"
+    },
+    {
+      "key": "ui.place.err_bounds",
+      "value": "Blocked: Outside surveyed terrain bounds"
+    },
+    {
+      "key": "ui.place.err_funds",
+      "value": "Blocked: Insufficient Silver Deben"
+    },
+    {
+      "key": "ui.place.err_struct",
+      "value": "Blocked: Overlaps existing building or wall"
+    },
+    {
+      "key": "ui.place.err_water",
+      "value": "Blocked: Too close to Nile / Sea water"
+    },
+    {
+      "key": "ui.place.grid_off",
+      "value": "Grid: Off"
+    },
+    {
+      "key": "ui.place.grid_on",
+      "value": "Grid: On"
+    },
+    {
+      "key": "ui.place.rotate",
+      "value": "Rotate 45°"
+    },
+    {
+      "key": "ui.place.valid",
+      "value": "Valid Site · Drag or tap soil to position"
+    },
+    {
+      "key": "ui.policy.edicts",
+      "value": "Edicts"
+    },
+    {
+      "key": "ui.policy.legitimacy",
+      "value": "Legitimacy"
+    },
+    {
+      "key": "ui.policy.reform",
+      "value": "Enact Royal Reform"
+    },
+    {
+      "key": "ui.policy.stability",
+      "value": "Stability"
+    },
+    {
+      "key": "ui.policy.tax_high",
+      "value": "Royal Levy Tax (15%)"
+    },
+    {
+      "key": "ui.policy.tax_low",
+      "value": "Light Grain Tax (6%)"
+    },
+    {
+      "key": "ui.preview.blocked",
+      "value": "Blocked"
+    },
+    {
+      "key": "ui.preview.cancel_btn",
+      "value": "Cancel"
+    },
+    {
+      "key": "ui.preview.confirm_btn",
+      "value": "Confirm Order"
+    },
+    {
+      "key": "ui.preview.confirm_hint",
+      "value": "Verify costs & effects, then Confirm or Cancel."
+    },
+    {
+      "key": "ui.preview.estimate",
+      "value": "Estimate"
+    },
+    {
+      "key": "ui.preview.guaranteed",
+      "value": "Guaranteed"
+    },
+    {
+      "key": "ui.preview.header",
+      "value": "Preview"
+    },
+    {
+      "key": "ui.preview.ready",
+      "value": "Valid Decree"
+    },
+    {
+      "key": "ui.preview.resources",
+      "value": "Resources"
+    },
+    {
+      "key": "ui.preview.time",
+      "value": "Time"
+    },
+    {
+      "key": "ui.realm.adopt_tech_btn",
+      "value": "Mandate Bronze Casting Standard"
+    },
+    {
+      "key": "ui.realm.authority",
+      "value": "Decree Authority"
+    },
+    {
+      "key": "ui.realm.fund_research_btn",
+      "value": "Fund Metallurgy Study (90 Deben)"
+    },
+    {
+      "key": "ui.realm.legitimacy",
+      "value": "Legitimacy"
+    },
+    {
+      "key": "ui.realm.officials",
+      "value": "Officials"
+    },
+    {
+      "key": "ui.realm.progress",
+      "value": "Study"
+    },
+    {
+      "key": "ui.realm.reach",
+      "value": "Admin Reach"
+    },
+    {
+      "key": "ui.realm.reform_btn",
+      "value": "Royal Nomarch Census (+8% Authority)"
+    },
+    {
+      "key": "ui.realm.research_bronze",
+      "value": "Bronze Metallurgy"
+    },
+    {
+      "key": "ui.realm.sovereign",
+      "value": "Sovereign"
+    },
+    {
+      "key": "ui.realm.sub_gov",
+      "value": "Court & Tax"
+    },
+    {
+      "key": "ui.realm.sub_res",
+      "value": "Citizens & Research"
+    },
+    {
+      "key": "ui.realm.tab_gov",
+      "value": "Court"
+    },
+    {
+      "key": "ui.realm.tax_high_btn",
+      "value": "Royal Levy (15%)"
+    },
+    {
+      "key": "ui.realm.tax_low_btn",
+      "value": "Relief Levy (6%)"
+    },
+    {
+      "key": "ui.realm.tax_rate",
+      "value": "Market Tax"
+    },
+    {
+      "key": "ui.realm.title",
+      "value": "Royal Court, Citizens & Scholars"
+    },
+    {
+      "key": "ui.region.byblos",
+      "value": "Byblos Coast"
+    },
+    {
+      "key": "ui.region.per_ramses",
+      "value": "Per-Ramses"
+    },
+    {
+      "key": "ui.region.thebes",
+      "value": "Thebes (Waset)"
+    },
+    {
+      "key": "ui.region.timna",
+      "value": "Sinai Timna"
+    },
+    {
+      "key": "ui.research.adopt_tech",
+      "value": "Bronze Casting Standard"
+    },
+    {
+      "key": "ui.research.fund",
+      "value": "Royal Papyrus Research"
+    },
+    {
+      "key": "ui.research.practice",
+      "value": "Trial"
+    },
+    {
+      "key": "ui.research.theory",
+      "value": "Theory"
+    },
+    {
+      "key": "ui.school.charter",
+      "value": "House of Life Scribal School"
+    },
+    {
+      "key": "ui.season.akhet",
+      "value": "Akhet (Inundation)"
+    },
+    {
+      "key": "ui.season.peret",
+      "value": "Peret (Growing)"
+    },
+    {
+      "key": "ui.season.shemu",
+      "value": "Shemu (Harvest)"
+    },
+    {
+      "key": "ui.settings.advisor_mode",
+      "value": "Advisor Notifications"
+    },
+    {
+      "key": "ui.settings.audio",
+      "value": "Royal Soundscape"
+    },
+    {
+      "key": "ui.settings.autopause",
+      "value": "Crisis Auto-Pause"
+    },
+    {
+      "key": "ui.settings.balanced",
+      "value": "Balanced"
+    },
+    {
+      "key": "ui.settings.cam_sens",
+      "value": "Camera Touch Sensitivity"
+    },
+    {
+      "key": "ui.settings.cam_sens_btn",
+      "value": "Touch Speed"
+    },
+    {
+      "key": "ui.settings.haptics",
+      "value": "Tactile Haptics"
+    },
+    {
+      "key": "ui.settings.high",
+      "value": "High"
+    },
+    {
+      "key": "ui.settings.low",
+      "value": "Low"
+    },
+    {
+      "key": "ui.settings.mode_btn",
+      "value": "Filter"
+    },
+    {
+      "key": "ui.settings.notif_all",
+      "value": "All Briefings"
+    },
+    {
+      "key": "ui.settings.notif_crit",
+      "value": "Urgent Only"
+    },
+    {
+      "key": "ui.settings.off",
+      "value": "Off"
+    },
+    {
+      "key": "ui.settings.on",
+      "value": "On"
+    },
+    {
+      "key": "ui.settings.quality",
+      "value": "Graphics Quality"
+    },
+    {
+      "key": "ui.settings.restore_guide",
+      "value": "Restart Guide"
+    },
+    {
+      "key": "ui.settings.scale_lg",
+      "value": "Large 1.1x"
+    },
+    {
+      "key": "ui.settings.scale_md",
+      "value": "Standard 1.0x"
+    },
+    {
+      "key": "ui.settings.scale_sm",
+      "value": "Compact 0.9x"
+    },
+    {
+      "key": "ui.settings.sens_high",
+      "value": "Swift (1.5x)"
+    },
+    {
+      "key": "ui.settings.sens_low",
+      "value": "Gentle (0.7x)"
+    },
+    {
+      "key": "ui.settings.sens_med",
+      "value": "Standard (1.0x)"
+    },
+    {
+      "key": "ui.settings.shadows",
+      "value": "Dynamic Sun Shadows"
+    },
+    {
+      "key": "ui.settings.speed",
+      "value": "Auto-Pause on Crisis"
+    },
+    {
+      "key": "ui.settings.title",
+      "value": "Kingdom Settings"
+    },
+    {
+      "key": "ui.settings.ui_scale",
+      "value": "HUD Interface Scale"
+    },
+    {
+      "key": "ui.settings.ui_scale_btn",
+      "value": "Scale"
+    },
+    {
+      "key": "ui.settlement.city",
+      "value": "City"
+    },
+    {
+      "key": "ui.settlement.days",
+      "value": "days"
+    },
+    {
+      "key": "ui.settlement.dredge_btn",
+      "value": "Dredge Canals (250 Deben)"
+    },
+    {
+      "key": "ui.settlement.granary",
+      "value": "Granary"
+    },
+    {
+      "key": "ui.settlement.grievance",
+      "value": "Grievance"
+    },
+    {
+      "key": "ui.settlement.housing",
+      "value": "Housing"
+    },
+    {
+      "key": "ui.settlement.laborers",
+      "value": "Laborers"
+    },
+    {
+      "key": "ui.settlement.order",
+      "value": "Order"
+    },
+    {
+      "key": "ui.settlement.pop",
+      "value": "Pop"
+    },
+    {
+      "key": "ui.settlement.relief_btn",
+      "value": "Grain Relief (50t)"
+    },
+    {
+      "key": "ui.settlement.runway",
+      "value": "Food Runway"
+    },
+    {
+      "key": "ui.settlement.sanitation",
+      "value": "Sanitation"
+    },
+    {
+      "key": "ui.settlement.satisfaction",
+      "value": "Satisfaction"
+    },
+    {
+      "key": "ui.settlement.school_btn",
+      "value": "Charter House of Life Scribal School (120 Deben)"
+    },
+    {
+      "key": "ui.settlement.school_done",
+      "value": "Scribal School Chartered (Active)"
+    },
+    {
+      "key": "ui.settlement.title",
+      "value": "Provincial Governance"
+    },
+    {
+      "key": "ui.settlement.treasury",
+      "value": "Treasury"
+    },
+    {
+      "key": "ui.settlement.unrest",
+      "value": "Unrest"
+    },
+    {
+      "key": "ui.settlement.workshops",
+      "value": "Workshops"
+    },
+    {
+      "key": "ui.soil.alluvialsilt",
+      "value": "Rich Nile Silt"
+    },
+    {
+      "key": "ui.soil.clayloam",
+      "value": "Alluvial Clay Loam"
+    },
+    {
+      "key": "ui.soil.desertsand",
+      "value": "Desert Sand"
+    },
+    {
+      "key": "ui.soil.sandyloam",
+      "value": "Sandy Margin"
+    },
+    {
+      "key": "ui.speed.1x",
+      "value": "1x"
+    },
+    {
+      "key": "ui.speed.2x",
+      "value": "2x"
+    },
+    {
+      "key": "ui.speed.5x",
+      "value": "5x"
+    },
+    {
+      "key": "ui.speed.day",
+      "value": "+1 Day"
+    },
+    {
+      "key": "ui.speed.month",
+      "value": "+1 Mo"
+    },
+    {
+      "key": "ui.speed.pause",
+      "value": "Pause"
+    },
+    {
+      "key": "ui.stage.fallow",
+      "value": "Fallow"
+    },
+    {
+      "key": "ui.stage.flowering",
+      "value": "Flowering"
+    },
+    {
+      "key": "ui.stage.germination",
+      "value": "Germination"
+    },
+    {
+      "key": "ui.stage.harvested",
+      "value": "Harvested"
+    },
+    {
+      "key": "ui.stage.harvestready",
+      "value": "Harvest Ready"
+    },
+    {
+      "key": "ui.stage.ripening",
+      "value": "Ripening"
+    },
+    {
+      "key": "ui.stage.seedling",
+      "value": "Sprouting"
+    },
+    {
+      "key": "ui.stage.seedsown",
+      "value": "Seed Sown"
+    },
+    {
+      "key": "ui.stage.vegetativegrowth",
+      "value": "Lush Growth"
+    },
+    {
+      "key": "ui.status.paused",
+      "value": "Paused"
+    },
+    {
+      "key": "ui.status.running",
+      "value": "Running"
+    },
+    {
+      "key": "ui.tech.charter_school",
+      "value": "Scribal School"
+    },
+    {
+      "key": "ui.toast.alerts_restored",
+      "value": "Advisor alerts restored."
+    },
+    {
+      "key": "ui.toast.autopause_crisis",
+      "value": "Paused on Critical Alert: "
+    },
+    {
+      "key": "ui.toast.cam_reset",
+      "value": "Centered on Thebes."
+    },
+    {
+      "key": "ui.toast.cargo_in_transit",
+      "value": "Cargo dispatched onto logistics corridor."
+    },
+    {
+      "key": "ui.toast.drilled",
+      "value": "Regiment completed 14-day drill."
+    },
+    {
+      "key": "ui.toast.envoy_sent",
+      "value": "Royal envoy dispatched."
+    },
+    {
+      "key": "ui.toast.feature_locked",
+      "value": "System locked — advance the Guided Chronicle to unlock."
+    },
+    {
+      "key": "ui.toast.festival_held",
+      "value": "Seasonal Nile festival celebrated."
+    },
+    {
+      "key": "ui.toast.fortified",
+      "value": "Regiment camp fortified and ordered."
+    },
+    {
+      "key": "ui.toast.garrison_mobilized",
+      "value": "Garrison mobilized to high alert."
+    },
+    {
+      "key": "ui.toast.gift_sent",
+      "value": "Royal gift delivered to foreign court."
+    },
+    {
+      "key": "ui.toast.granary_built",
+      "value": "Royal Granary Expansion commissioned."
+    },
+    {
+      "key": "ui.toast.insufficient_auth",
+      "value": "Insufficient Royal Authority"
+    },
+    {
+      "key": "ui.toast.insufficient_res",
+      "value": "Insufficient Treasury or Granary"
+    },
+    {
+      "key": "ui.toast.invalid_target",
+      "value": "Target Unavailable"
+    },
+    {
+      "key": "ui.toast.language_set",
+      "value": "Language set to English."
+    },
+    {
+      "key": "ui.toast.load_failed",
+      "value": "No saved kingdom found in Slot 1."
+    },
+    {
+      "key": "ui.toast.loaded",
+      "value": "Kingdom restored from Slot 1."
+    },
+    {
+      "key": "ui.toast.market_built",
+      "value": "District marketplace chartered."
+    },
+    {
+      "key": "ui.toast.masons_added",
+      "value": "Corvee masons assigned to monument."
+    },
+    {
+      "key": "ui.toast.monument_started",
+      "value": "Grand sanctuary monument commissioned."
+    },
+    {
+      "key": "ui.toast.recruited",
+      "value": "25 Spearmen enlisted into regiment."
+    },
+    {
+      "key": "ui.toast.reform_enacted",
+      "value": "Nomarch Census & Reform enacted."
+    },
+    {
+      "key": "ui.toast.region_focus",
+      "value": "Surveyed region: "
+    },
+    {
+      "key": "ui.toast.rejected",
+      "value": "Order Rejected: "
+    },
+    {
+      "key": "ui.toast.research_funded",
+      "value": "House of Life research funded."
+    },
+    {
+      "key": "ui.toast.save_failed",
+      "value": "Save failed."
+    },
+    {
+      "key": "ui.toast.saved",
+      "value": "Kingdom saved to Slot 1."
+    },
+    {
+      "key": "ui.toast.school_chartered",
+      "value": "House of Life Scribal School chartered."
+    },
+    {
+      "key": "ui.toast.tax_set",
+      "value": "Royal market tax decree issued."
+    },
+    {
+      "key": "ui.toast.tech_adopted",
+      "value": "Bronze casting standard mandated."
+    },
+    {
+      "key": "ui.toast.tech_commissioned",
+      "value": "House of Life scholars commissioned for technology research."
+    },
+    {
+      "key": "ui.toast.temple_founded",
+      "value": "Sacred temple complex consecrated."
+    },
+    {
+      "key": "ui.toast.trade_dispatched",
+      "value": "Nile Trade Caravan dispatched."
+    },
+    {
+      "key": "ui.toast.trade_pact_signed",
+      "value": "Bilateral commerce tariff accord ratified."
+    },
+    {
+      "key": "ui.toast.treaty_proposed",
+      "value": "Diplomatic treaty envoy dispatched."
+    },
+    {
+      "key": "ui.toast.workforce_shifted",
+      "value": "Royal labor charter updated."
+    },
+    {
+      "key": "ui.trade.byblos_btn",
+      "value": "Sail to Byblos: Export 100t Grain (+350 Deben)"
+    },
+    {
+      "key": "ui.trade.byblos_short",
+      "value": "Byblos Cedar Fleet"
+    },
+    {
+      "key": "ui.trade.desc",
+      "value": "Loads river barges at the royal quay to trade Nile grain surplus for bronze, copper, and cedar timber."
+    },
+    {
+      "key": "ui.trade.sinai_btn",
+      "value": "Dispatch Sinai Copper Caravan: 80t Grain (+280 Deben)"
+    },
+    {
+      "key": "ui.trade.sinai_short",
+      "value": "Sinai Copper Caravan"
+    },
+    {
+      "key": "ui.trade.title",
+      "value": "Royal Nile Harbor & Trade Wharf"
+    }
+  ]
+}

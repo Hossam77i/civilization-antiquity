@@ -1,0 +1,130 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="CivilizationStyles.uss" />
+    <ui:VisualElement name="RootScreen" class="screen-root">
+        
+        <!-- TOP BAR: Primary Civilization HUD -->
+        <ui:VisualElement name="TopBar" class="top-bar-container">
+            <ui:VisualElement name="KingdomIdentitySection" class="top-bar-section">
+                <ui:Label name="KingdomNameLabel" text="Kingdom of Kemet (Thebes)" class="header-title" />
+                <ui:Label name="RulerNameLabel" text="Pharaoh Sobekhotep IV" class="sub-title" />
+            </ui:VisualElement>
+
+            <ui:VisualElement name="CalendarSection" class="top-bar-section">
+                <ui:Label name="DateLabel" text="-1250 BCE · Month 1, Day 1" class="metric-value highlight" />
+                <ui:Label name="SeasonLabel" text="Inundation (Akhet)" class="metric-label" />
+            </ui:VisualElement>
+
+            <ui:VisualElement name="DemographicsSection" class="top-bar-section">
+                <ui:Label name="PopulationLabel" text="12,400" class="metric-value" />
+                <ui:Label text="Population" class="metric-label" />
+            </ui:VisualElement>
+
+            <ui:VisualElement name="TreasurySection" class="top-bar-section">
+                <ui:Label name="TreasuryLabel" text="1,200 Silver" class="metric-value gold" />
+                <ui:Label text="Treasury" class="metric-label" />
+            </ui:VisualElement>
+
+            <ui:VisualElement name="GranarySection" class="top-bar-section">
+                <ui:Label name="FoodLabel" text="8,400 T Grain" class="metric-value green" />
+                <ui:Label text="Food Security" class="metric-label" />
+            </ui:VisualElement>
+
+            <ui:VisualElement name="StabilitySection" class="top-bar-section">
+                <ui:Label name="StabilityLabel" text="85.0%" class="metric-value" />
+                <ui:Label text="Stability" class="metric-label" />
+            </ui:VisualElement>
+
+            <ui:VisualElement name="MilitarySection" class="top-bar-section">
+                <ui:Label name="MilitaryLabel" text="Ready (100%)" class="metric-value" />
+                <ui:Label text="Readiness" class="metric-label" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <!-- TIME CONTROLS BAR -->
+        <ui:VisualElement name="TimeControlsBar" class="time-controls-container">
+            <ui:Button name="BtnPause" text="⏸" class="time-btn" />
+            <ui:Button name="BtnPlay1x" text="▶ 1x" class="time-btn active-speed" />
+            <ui:Button name="BtnPlay2x" text="⏩ 2x" class="time-btn" />
+            <ui:Button name="BtnPlay5x" text="⏩ 5x" class="time-btn" />
+            <ui:Button name="BtnPlay10x" text="⚡ 10x" class="time-btn" />
+            <ui:VisualElement class="spacer" />
+            <ui:Button name="BtnStepDay" text="Step Day" class="time-btn action" />
+            <ui:Button name="BtnStepMonth" text="Step Month" class="time-btn action" />
+        </ui:VisualElement>
+
+        <!-- MAIN NAVIGATION DOCK (Bottom / Left) -->
+        <ui:VisualElement name="NavigationDock" class="nav-dock-container">
+            <ui:Button name="BtnNavSettlements" text="🏛 Settlements" class="nav-btn" />
+            <ui:Button name="BtnNavProvinces" text="🗺 Provinces" class="nav-btn" />
+            <ui:Button name="BtnNavPolicies" text="📜 Royal Decrees" class="nav-btn" />
+            <ui:Button name="BtnNavProjects" text="🔨 Construction" class="nav-btn" />
+            <ui:Button name="BtnNavChronicle" text="📖 Chronicle" class="nav-btn" />
+            <ui:Button name="BtnNavWhy" text="❓ Causal Why" class="nav-btn highlight-btn" />
+        </ui:VisualElement>
+
+        <!-- NOTIFICATION TOAST CONTAINER -->
+        <ui:VisualElement name="NotificationContainer" class="notification-container" />
+
+        <!-- MODAL OVERLAYS (Default Hidden) -->
+        
+        <!-- 1. Settlement Inspector Panel -->
+        <ui:VisualElement name="SettlementInspectorPanel" class="modal-panel inspector-panel hidden">
+            <ui:VisualElement class="panel-header">
+                <ui:Label name="SettlementNameLabel" text="Memphis (Mennufer)" class="panel-title" />
+                <ui:Button name="BtnCloseSettlementInspector" text="✕" class="close-btn" />
+            </ui:VisualElement>
+            <ui:ScrollView class="panel-scroll-content">
+                <ui:Label name="SettlementDetailsLabel" text="Population, industry, and agriculture details..." class="panel-body-text" />
+            </ui:ScrollView>
+        </ui:VisualElement>
+
+        <!-- 2. Royal Policies & Decrees Panel -->
+        <ui:VisualElement name="PolicyPanel" class="modal-panel policy-panel hidden">
+            <ui:VisualElement class="panel-header">
+                <ui:Label text="Royal Governance & Decrees" class="panel-title" />
+                <ui:Button name="BtnClosePolicyPanel" text="✕" class="close-btn" />
+            </ui:VisualElement>
+            <ui:ScrollView class="panel-scroll-content">
+                <ui:VisualElement class="policy-section">
+                    <ui:Label text="Tax Extraction Rate" class="section-title" />
+                    <ui:VisualElement class="button-row">
+                        <ui:Button name="BtnTaxLow" text="Light (10%)" class="policy-action-btn" />
+                        <ui:Button name="BtnTaxNormal" text="Standard (20%)" class="policy-action-btn" />
+                        <ui:Button name="BtnTaxHigh" text="Heavy (35%)" class="policy-action-btn" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <ui:VisualElement class="policy-section">
+                    <ui:Label text="Royal Granary Grain Policy" class="section-title" />
+                    <ui:VisualElement class="button-row">
+                        <ui:Button name="BtnGrainRation" text="Rationing (-20% Cons)" class="policy-action-btn" />
+                        <ui:Button name="BtnGrainNormal" text="Open Supply" class="policy-action-btn" />
+                        <ui:Button name="BtnGrainEmergencyRelease" text="Emergency Relief" class="policy-action-btn" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <ui:VisualElement class="policy-section">
+                    <ui:Label text="Sovereign Priority Decrees" class="section-title" />
+                    <ui:VisualElement class="button-row">
+                        <ui:Button name="BtnDecreeIrrigation" text="Dredge Inundation Canals" class="policy-action-btn" />
+                        <ui:Button name="BtnDecreeDefense" text="Frontier Bastion Vigilance" class="policy-action-btn" />
+                        <ui:Button name="BtnDecreeTrade" text="Encourage Merchant Guilds" class="policy-action-btn" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:ScrollView>
+        </ui:VisualElement>
+
+        <!-- 3. Causal Explanation "WHY?" Panel -->
+        <ui:VisualElement name="CausalExplanationPanel" class="modal-panel causal-panel hidden">
+            <ui:VisualElement class="panel-header">
+                <ui:Label name="CausalMetricTitle" text="Causal Investigation: Why Did This Happen?" class="panel-title" />
+                <ui:Button name="BtnCloseCausalPanel" text="✕" class="close-btn" />
+            </ui:VisualElement>
+            <ui:ScrollView class="panel-scroll-content">
+                <ui:Label name="CausalSummaryLabel" text="Historical causal chain and contributing factors..." class="panel-body-text" />
+                <ui:VisualElement name="CausalFactorsContainer" class="causal-factor-list" />
+            </ui:ScrollView>
+        </ui:VisualElement>
+
+    </ui:VisualElement>
+</ui:UXML>

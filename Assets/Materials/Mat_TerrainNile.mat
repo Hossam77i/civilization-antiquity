@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Mat_TerrainNile
+  m_Shader: {fileID: 4800000, guid: 12f7409eada0cef2f85f19653dc4b1be, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 1
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _GrassTex:
+        m_Texture: {fileID: 2800000, guid: 39505ccff964fd2e2b1e9ba8e47624fe, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _RockTex:
+        m_Texture: {fileID: 2800000, guid: b586aee20043594c28b32d4a7acf93c4, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SandTex:
+        m_Texture: {fileID: 2800000, guid: 75986540eb014348cb628116faf2e29f, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SiltTex:
+        m_Texture: {fileID: 2800000, guid: 3eac090db0dc6bf66bb0aa0de1ffd364, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SoilTex:
+        m_Texture: {fileID: 2800000, guid: 43bcc5de8adac9121939e305137acff3, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _TileScale: 0.075
+    m_Colors:
+    - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _FertileColor: {r: 0.44, g: 0.64, b: 0.34, a: 1}
+    - _RockColor: {r: 0.76, g: 0.66, b: 0.54, a: 1}
+    - _SandColor: {r: 0.94, g: 0.84, b: 0.66, a: 1}
+    - _SiltColor: {r: 0.48, g: 0.38, b: 0.28, a: 1}
+  m_BuildTextureStacks: []

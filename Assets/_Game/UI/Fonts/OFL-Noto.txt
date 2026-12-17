@@ -1,0 +1,6 @@
+Noto Naskh Arabic and Noto Sans fonts
+Copyright 2012 Google Inc. All Rights Reserved.
+Licensed under the SIL Open Font License, Version 1.1.
+https://scripts.sil.org/OFL
+
+These font files were copied from the system-installed fonts-noto-core package for bundling in this Unity project. Verify the packaged license text matches your distribution requirements before release.
